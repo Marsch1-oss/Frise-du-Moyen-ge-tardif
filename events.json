@@ -647,7 +647,7 @@
       "Pologne"
     ],
     "type": 1,
-    "description": "Prince de la dynastie des Přemyslides, le fils du roi Ottokar II de Bohême et de Cunégonde de Slavonie. L'avant-dernier souverain de la dynastie, il est roi de Bohême de 1278 et roi de Pologne de 1300 à sa mort., né en 1271, est le fils du roi Ottokar II Přemysl. Son enfance est marquée par la chute brutale de son père, tué lors de la bataille de Marchfeld face à Rodolphe de Habsbourg. Encore enfant, Venceslas est placé sous régence, puis emprisonné plusieurs années, avant d’être libéré en 1283 et de reprendre progressivement le pouvoir en Bohême.\n\nDevenu majeur, il consolide son autorité en éliminant son ancien tuteur Záviš de Falkenstein et mène une politique d’expansion vers le nord, notamment en Silésie et en Pologne. Il renonce en revanche aux territoires alpins de son père. Grâce à des alliances et à l’appui des élites locales, il étend son influence sur la Petite-Pologne et affaiblit ses rivaux, dont Ladislas Ier le Bref.\n\nÀ partir de 1291, Venceslas s’impose progressivement en Pologne, jusqu’à être couronné roi en 1300. Il parvient alors à réunifier une grande partie du territoire polonais et renforce sa puissance en Europe centrale. Il tente également d’étendre l’influence de sa dynastie en Hongrie en y faisant couronner son fils.\n\nSon règne suscite cependant des oppositions, notamment de la part du pape Boniface VIII et de Albert Ier de Habsbourg. Affaibli par la maladie, il doit renoncer à certaines conquêtes à la fin de sa vie.\n\nSur le plan intérieur, Venceslas mène une politique de centralisation, développe les villes, réforme la monnaie et organise l’exploitation minière. Il meurt en 1305 de la tuberculose, laissant un royaume puissant mais contesté.",
+    "description": "Couronnement de Venceslas II de Bohême comme roi de Pologne à Gniezno.\nPrince de la dynastie des Přemyslides, le fils du roi Ottokar II de Bohême et de Cunégonde de Slavonie. L'avant-dernier souverain de la dynastie, il est roi de Bohême de 1278 et roi de Pologne de 1300 à sa mort., né en 1271, est le fils du roi Ottokar II Přemysl. Son enfance est marquée par la chute brutale de son père, tué lors de la bataille de Marchfeld face à Rodolphe de Habsbourg. Encore enfant, Venceslas est placé sous régence, puis emprisonné plusieurs années, avant d’être libéré en 1283 et de reprendre progressivement le pouvoir en Bohême.\n\nDevenu majeur, il consolide son autorité en éliminant son ancien tuteur Záviš de Falkenstein et mène une politique d’expansion vers le nord, notamment en Silésie et en Pologne. Il renonce en revanche aux territoires alpins de son père. Grâce à des alliances et à l’appui des élites locales, il étend son influence sur la Petite-Pologne et affaiblit ses rivaux, dont Ladislas Ier le Bref.\n\nÀ partir de 1291, Venceslas s’impose progressivement en Pologne, jusqu’à être couronné roi en 1300. Il parvient alors à réunifier une grande partie du territoire polonais et renforce sa puissance en Europe centrale. Il tente également d’étendre l’influence de sa dynastie en Hongrie en y faisant couronner son fils.\n\nSon règne suscite cependant des oppositions, notamment de la part du pape Boniface VIII et de Albert Ier de Habsbourg. Affaibli par la maladie, il doit renoncer à certaines conquêtes à la fin de sa vie.\n\nSur le plan intérieur, Venceslas mène une politique de centralisation, développe les villes, réforme la monnaie et organise l’exploitation minière. Il meurt en 1305 de la tuberculose, laissant un royaume puissant mais contesté.",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Codex_Manesse_Wenzel_II._von_B%C3%B6hmen.jpg/960px-Codex_Manesse_Wenzel_II._von_B%C3%B6hmen.jpg",
     "themes": [
       "politique"
@@ -941,7 +941,6 @@
     "date_fin": 1305,
     "mois_fin": 8,
     "zones": [
-      "Pologne",
       "Hongrie",
       "Europe C. & Or."
     ],
@@ -2782,6 +2781,26 @@
     "lng": -8.8071
   },
   {
+    "id": 3342,
+    "titre": "Ladislas le Bref revient d'exil, reprend Cracovie et relance la dynastie des Piast",
+    "date": 1306,
+    "mois": 5,
+    "zones": [
+      "Pologne"
+    ],
+    "type": 3,
+    "description": "Au tournant du XIVᵉ siècle, le royaume de Pologne — morcelé depuis près de deux siècles en duchés apanagés rivaux — semblait sur le point d'être absorbé dans un vaste empire centre-européen dominé par la dynastie bohémienne des Přemyslides. En 1300, le roi de Bohême Venceslas II avait envahi la Pologne, contraint à l'exil le principal champion de la dynastie nationale des Piast, le duc Ladislas Iᵉʳ le Bref (Władysław I Łokietek, surnommé « le Bref » ou « d'une coudée » en raison de sa petite taille), et ceint la couronne polonaise à Gniezno.\n\nPourtant, entre 1304 et 1306, l'énergie indomptable de Ladislas le Bref inverse le destin de la Pologne :\n\nLe retour depuis la Hongrie et l'insurrection de Petite-Pologne (automne 1304 – 1305) : Réfugié en Haute-Hongrie après avoir sollicité à Rome l'appui du pape Boniface VIII (hostile à la mainmise bohémienne sur un royaume tributaire du Saint-Siège), Ladislas franchit les Carpates à l'automne 1304 avec un contingent fourni par le magnat hongrois Amadé Aba. Il enlève les places de Pełczyska et Wiślica, puis s'empare de Sandomierz et de Lelów, ralliant autour de lui la chevalerie et les paysans de Petite-Pologne (Małopolska), lassés de l'administration fiscale et des officiers étrangers des Přemyslides.\n\nLa reprise de Cracovie et de la forteresse du Wawel (mai 1306) : La mort du roi Venceslas II à Prague en juin 1305 désorganise la défense bohémienne. En mai 1306, Ladislas le Bref pénètre dans l'ancienne capitale polonaise de Cracovie et contraint la garnison du château royal du Wawel à capituler, malgré la résistance sourde du patriciat germanophone de la ville et de l'évêque francophile/bohémophile Jan Muskata.\n\nL'extinction des Přemyslides et la consécration de Cracovie (août – septembre 1306) : Lorsque le jeune roi Venceslas III est assassiné à Olomouc le 4 août 1306 au moment où il marchait sur Cracovie, toute résistance bohémienne s'effondre : le 1ᵉʳ septembre 1306, Ladislas le Bref reçoit l'hommage solennel de la cité de Cracovie et étend aussitôt son autorité à la Cujavie et à la Poméranie orientale (Gdańsk), jetant les bases de la restauration du royaume unifié de Pologne couronnée à Cracovie en janvier 1320.\n\nla reprise de Cracovie par Ladislas Iᵉʳ le Bref en 1306 constitue l'acte fondateur de la Pologne moderne unifiée et le basculement définitif du centre de gravité du royaume de la Grande-Pologne (Gniezno, Poznań) vers la Petite-Pologne (Cracovie). Comme l'ont démontré Oskar Halecki, Jan Baszkiewicz, Jerzy Wyrozumski et Paul W. Knoll, alors que la Grande-Pologne demeura jusqu'en 1314 fidèle au duc Henri III de Głogów (héritier désigné par les Přemyslides), c'est autour de Cracovie et du château du Wawel — devenus désormais la capitale permanente et le lieu exclusif du sacre des rois de Pologne — que s'opéra le rassemblement national des terres polonaises.\n\nSur le plan social et urbain, l'opposition rencontrée par Ladislas auprès de l'évêque Jan Muskata et des riches bourgeois allemands de Cracovie en 1306 annonçait déjà la célèbre révolte du maire Albert (bunt wójta Alberta) de 1311–1312, dont l'écrasement consolida l'alliance entre la royauté piast et l'aristocratie polonaise.\n\nL'articulation critique entre le soutien pontifical de Boniface VIII (mort en octobre 1303) et le retour de 1304 : Les historiens polonais modernes (Jan Baszkiewicz, Powstanie zjednoczonego państwa polskiego na przełomie XIII i XIV wieku, 1954 ; Jerzy Wyrozumski) précisent un point chronologique essentiel : si Boniface VIII (mort à Rome le 11 octobre 1303) avait effectivement contesté la légitimité de la couronne polonaise de Venceslas II et encouragé les droits de Ladislas le Bref lors de son séjour à Rome vers 1300–1302, l'expédition militaire concrète de l'automne 1304 fut rendue possible avant tout par l'appui militaire et financier du palatin hongrois Amadé Aba (partisan de Charles Robert d'Anjou contre les Přemyslides en Hongrie).",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Church_of_St._Stanislaus_and_St._Wenceslaus%2C_Wawel_1%2C_Old_Town%2C_Krakow%2C_Poland.jpg/960px-Church_of_St._Stanislaus_and_St._Wenceslaus%2C_Wawel_1%2C_Old_Town%2C_Krakow%2C_Poland.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "themes": [
+      "politique",
+      "guerre",
+      "revolte"
+    ],
+    "legende": "photographie du château royal et de la cathédrale fortifiée sur la colline du Wawel dominant la Vistule à Cracovie (Petite-Pologne, Pologne), siège historique de la monarchie des Piast repris par Ladislas Iᵉʳ le Bref en mai 1306.",
+    "lat": 50.0619,
+    "lng": 19.9369
+  },
+  {
     "id": 1647,
     "titre": "1er exil de Pierre Gaveston",
     "date": 1307,
@@ -4119,6 +4138,27 @@
     "lng": 14.27
   },
   {
+    "id": 3343,
+    "titre": "Baltique : l'Ordre teutonique achète Gdańsk au Brandebourg à Soldin et s'installe à Marienbourg",
+    "date": 1309,
+    "mois": 9,
+    "zones": [
+      "St Empire",
+      "Pologne"
+    ],
+    "type": 4,
+    "description": "L'année 1309 marque un tournant décisif dans l'histoire de l'Europe centrale et du bassin de la mer Baltique. En 1308, alors que le duc polonais Ladislas Iᵉʳ le Bref consolidait son pouvoir à Cracovie, les margraves ascaniens de Brandebourg avaient envahi la Poméranie orientale (Pomérélie) et mis le siège devant le grand port de Gdańsk (Danzig). Appelés en renfort par le commandant polonais du château, les chevaliers de l'Ordre teutonique — déjà solidement implantés en Prusse à l'est de la Vistule depuis le XIIIᵉ siècle — avaient chassé les Brandebourgeois en novembre 1308, mais s'étaient aussitôt emparés de la ville par la force au prix d'un massacre sanglant, avant d'occuper les places de Tczew et Świecie en 1309.\n\nDès le mois de septembre 1309, le grand maître Siegfried von Feuchtwangen accomplit deux actes majeurs qui scellent la mutation de l'Ordre teutonique en une redoutable puissance territoriale baltique :\n\nLe rachat juridique de la Pomérélie à Soldin (13 septembre 1309) : Conscient que la conquête armée de 1308–1309 constituait une spoliation manifeste envers la Pologne, l'Ordre négocie avec son ancien adversaire, le margrave Valdemar de Brandebourg, le traité de Soldin (Myślibórz) signé le 13 septembre 1309. Moyennant le versement de dix mille marcs d'argent pur, le margrave cède formellement à l'Ordre teutonique tous ses droits prétendus sur Gdańsk, Tczew et Świecie (un titre pourtant contestable, les margraves n'ayant jamais possédé légitimement la Pomérélie, mais suffisant pour obtenir la confirmation impériale d'Henri VII de Luxembourg en 1311).\n\nLe transfert de la capitale de l'Ordre de Venise à Marienbourg (septembre 1309) : Au même moment, en septembre 1309 (deux ans après l'arrestation brutale des Templiers en France par Philippe le Bel, qui avertissait les ordres militaires du danger de demeurer sans base territoriale souveraine), le grand maître Siegfried von Feuchtwangen quitte Venise et installe définitivement le siège central de l'Ordre teutonique dans l'immense forteresse de briques de Marienbourg (Malbork), située idéalement entre la Prusse ancienne et la Pomérélie nouvellement annexée.\n\nL'encerclement maritime de la Pologne : En annexant l'embouchure de la Vistule et Gdańsk, l'Ordre teutonique prive le royaume de Pologne de son débouché naturel sur la mer Baltique, ouvrant un conflit séculaire entre la Pologne et l'Ordre (procès pontificaux de 1320–1339, bataille de Płowce en 1331, victoire polono-lituanienne de Grunwald/Tannenberg en 1410 et seconde paix de Thorn en 1466).\nl'année 1309 représente la métamorphose structurelle de l'Ordre teutonique : d'un ordre hospitalier et militaire universel tourné vers la Terre sainte, il devient un véritable État territorial souverain et centralisé ancré sur la mer Baltique. Comme l'ont démontré Hartmut Boockmann, Marian Biskup, Gerard Labuda et Sylvain Gouguenheim, le transfert de la résidence magistrale de Venise à Marienbourg (Malbork) en septembre 1309 répondait à une double nécessité : administrer directement l'empire prusso-livonien agrandi de la Pomérélie, et mettre l'Ordre à l'abri d'une saisie pontificale ou royale semblable à celle qui frappait alors l'Ordre du Temple (1307–1312).\n\nSur le plan économique, le contrôle simultané des bouches de la Vistule (Gdańsk) et de la Nogat (Marienbourg) permit à l'Ordre teutonique de monopoliser les exportations céréalières et forestières de l'arrière-pays polonais, faisant de la Prusse teutonique l'une des puissances financières les plus riches d'Europe au XIVᵉ siècle.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Zesp%C3%B3%C5%82_Zamku_Krzy%C5%BCackiego_MALBORK_01.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "themes": [
+      "politique",
+      "guerre",
+      "economie"
+    ],
+    "legende": "vue extérieure monumentale du château fort en brique rouge de Marienbourg (Malbork) au bord de la rivière Nogat (Poméranie, Pologne), devenu en septembre 1309 le siège central du grand maître de l'Ordre teutonique et la plus vaste forteresse médiévale en brique d'Europe.",
+    "lat": 54.0358,
+    "lng": 19.0368
+  },
+  {
     "id": 211,
     "titre": "Persécution des coptes par le sultan Mamelouk",
     "date": 1310,
@@ -5272,6 +5312,24 @@
     "lng": 10.739
   },
   {
+    "id": 3344,
+    "titre": "Cracovie : Ladislas le Bref écrase la révolte du maire Albert et soumet le patriciat",
+    "date": 1312,
+    "mois": 6,
+    "zones": [
+      "Pologne"
+    ],
+    "type": 3,
+    "description": "Au printemps 1311, cinq ans après avoir repris Cracovie aux garnisons bohémiens, le duc Ladislas Iᵉʳ le Bref (Władysław I Łokietek) affronte une rébellion urbaine qui manque de ruiner son œuvre de restauration nationale. À cette époque, le patriciat marchand qui dirige les conseils municipaux des grandes villes de Petite-Pologne — Cracovie, Sandomierz et Wieliczka — est en grande partie composé de colons et marchands germanophones installés depuis la reconstruction consécutive aux invasions mongoles de 1241, orientés économiquement vers Breslau (Wrocław) et Prague et hostiles à l'autorité centralisatrice du prince piast.\n\nSous l'impulsion du puissant maire héréditaire (wójt) de Cracovie, Albert, et avec le soutien occulte ou ouvert de l'évêque Jan Muskata, les bourgeois de Cracovie se soulèvent en 1311 en faveur du nouveau roi de Bohême, Jean de Luxembourg, prétendant au trône de Pologne :\n\nLa sécession des villes et l'intervention de Bolko Iᵉʳ d'Opole (1311 – avril 1312) : Tandis que la garnison fidèle à Ladislas résiste dans l'enceinte fortifiée du Wawel, Albert et les conseils municipaux de Cracovie, Sandomierz et Wieliczka proclament la déchéance de Ladislas le Bref et appellent le roi Jean de Luxembourg. En avril 1312, celui-ci dépêche à Cracovie son lieutenant le duc silésien Bolko Iᵉʳ d'Opole, accueilli triomphalement par le patriciat révolté.\n\nL'échec du blocus et la capitulation de Cracovie (14 juin 1312) : Isolé dans une cité encerclée par les troupes de Ladislas et confronté à l'hostilité unanime de la chevalerie et des campagnes polonaises, Bolko d'Opole négocie sa retraite dès mai 1312, abandonnant la ville à son sort et emmenant avec lui le maire Albert. Le 14 juin 1312, Cracovie ouvre ses portes à Ladislas le Bref.\n\nLa refonte autoritaire du statut municipal de Cracovie : Décidé à briser à jamais la puissance politique autonome du patriciat urbain, Ladislas fait exécuter les meneurs restés sur place, confisque les biens considérables d'Albert, supprime l'hérédité de la fonction de maire (wójt) — désormais attribuée à un administrateur révocable désigné par le souverain — et impose l'usage exclusif du latin à la place de l'allemand dans les registres et actes de la municipalité cracovienne.\nl'écrasement du bunt wójta Alberta en juin 1312 constitue un tournant décisif qui mit fin aux velléités d'autonomie politique quasi souveraine des grandes cités marchandes en Pologne, à l'opposé de l'évolution des villes libres d'Empire ou des communes de Flandre. Comme l'ont démontré Jan Ptaśnik, Jan Baszkiewicz, Jerzy Wyrozumski et Paul W. Knoll, bien que les villes polonaises aient conservé leur droit municipal allemand (droit de Magdebourg) sur le plan économique et judiciaire privé, la réforme de 1312 subordonna définitivement la bourgeoisie urbaine à la monarchie des Piast et à l'aristocratie terrienne (szlachta), ouvrant la voie à une polonisation progressive du patriciat cracovien au cours des XIVᵉ et XVᵉ siècles.\n\nSur le plan géopolitique, cette victoire décisive en Petite-Pologne permit à Ladislas le Bref de disposer d'une base territoriale et financière inébranlable pour entreprendre deux ans plus tard la réunification de la Grande-Pologne (1314).",
+    "image": "",
+    "themes": [
+      "politique",
+      "revolte"
+    ],
+    "lat": 50.0619,
+    "lng": 19.9369
+  },
+  {
     "id": 245,
     "titre": "Simone Martini chapelle Saint-Martin Assise",
     "date": 1313,
@@ -5905,6 +5963,25 @@
     "lng": 10.739
   },
   {
+    "id": 3345,
+    "titre": "Ladislas le Bref reprend Poznań et Gniezno et réunifie les berceaux du royaume",
+    "date": 1314,
+    "mois": 11,
+    "zones": [
+      "Pologne"
+    ],
+    "type": 3,
+    "description": "Après avoir assuré sa maîtrise sur Cracovie et la Petite-Pologne en 1312, le duc Ladislas Iᵉʳ le Bref (Władysław I Łokietek) tourne son regard vers le nord-ouest, où s'étend la Grande-Pologne (Wielkopolska), berceau historique de la nation polonaise et de la dynastie des Piast autour des cités ancestrales de Gniezno et de Poznań. Depuis 1306, cette riche province échappait à Ladislas : elle était tombée aux mains du duc silésien Henri III de Głogów, puis, après la mort de celui-ci en décembre 1309, avait été partagée entre ses cinq fils qui s'appuyaient presque exclusivement sur des fonctionnaires allemands venus de Silésie.\n\nEn 1314, l'exaspération des élites polonaises de Grande-Pologne offre à Ladislas le Bref une victoire décisive qui refait l'unité du cœur historique de la Pologne :\n\nL'insurrection de la noblesse grande-polonaise (1313–1314) : Menés par le voïvode Dobrogost de Szamotuły et soutenus par le clergé du diocèse de Gniezno, les chevaliers de Grande-Pologne se soulèvent contre les ducs de Głogów, écrasent leurs troupes silésiennes près de Kłecko et appellent Ladislas le Bref à prendre possession de la province.\n\nL'entrée à Gniezno et le siège victorieux de Poznań (été – automne 1314) : À la tête de ses forces de Petite-Pologne et de Cujavie, Ladislas pénètre en Grande-Pologne à l'été 1314, est accueilli avec enthousiasme dans la cité archiépiscopale de Gniezno et met le siège devant Poznań, où les troupes silésiennes et le patriciat germanophone de la ville résistent farouchement jusqu'à leur capitulation à l'automne 1314.\n\nLa reconstitution du noyau territorial du royaume de Pologne : Pour la première fois depuis le démembrement féodal entamé en 1138 par le testament de Boleslas Bouche-Torse, les deux provinces mères de Grande-Pologne et de Petite-Pologne sont réunies sous un seul sceptre. La possession de Gniezno — siège de l'archevêque primat de Pologne — lève en outre le principal obstacle ecclésiastique à la restauration de la dignité royale polonaise.\nSur le plan de la formation territoriale de l'État polonais au XIVᵉ siècle, l'annexion de la Grande-Pologne en 1314 constitue le tournant irréversible qui transforma le principat régional de Ladislas le Bref en un véritable royaume restauré (le Regnum Poloniae). Comme l'ont démontré Jan Baszkiewicz, Tomasz Jurek, Jerzy Wyrozumski et Paul W. Knoll, l'intégration de la Wielkopolska créa une dualité structurelle durable au sein de la monarchie polonaise : tandis que la Petite-Pologne (Cracovie) conservait le siège de la cour royale et l'initiative politique, la Grande-Pologne (Poznań, Gniezno, Kalisz) affirmait une forte identité nobiliaire provinciale (starosta generalny Wielkopolski — institution du capitaine général de Grande-Pologne créée par Ladislas dès 1314–1315 pour administrer la province en son nom).\n\nSur le plan géopolitique, la réunification de 1314 établit une frontière directe entre la Pologne des Piast, la Nouvelle-Marche de Brandebourg et l'État de l'Ordre teutonique, plaçant la question de la récupération de la Poméranie de Gdańsk au centre de la politique étrangère polonaise.\n\nL'analyse critique du rôle du patriciat urbain de Poznań (Jan Długosz et Tomasz Jurek) : Les Annales de Jan Długosz (livre IX) et les recherches critiques de l'historien médiéviste polonais Tomasz Jurek (Dziedzic Królestwa Polskiego : Książę głogowski Henryk (1274–1309), 1993) montrent que le scénario cracovien de 1311–1312 se reproduisit à Poznań en 1314 : le maire héréditaire de Poznań, Przemko, et les bourgeois germanophones barricadèrent la ville et la cathédrale fortifiée de Poznań (Ostrów Tumski) pour les ducs de Głogów avant d'être contraints de capituler devant l'alliance de Ladislas le Bref et de la noblesse grande-polonaise, entraînant là aussi le déclin politique du patriciat allemand et le remplacement progressif de l'allemand par le latin dans les actes municipaux de Poznań.",
+    "image": "",
+    "themes": [
+      "politique",
+      "guerre",
+      "revolte"
+    ],
+    "lat": 52.536,
+    "lng": 17.5959
+  },
+  {
     "id": 261,
     "titre": "Construction de la synagogue de Cordoue",
     "date": 1315,
@@ -6312,6 +6389,25 @@
     "legende": "Guillaume Ier de Hainaut représenté dans un ouvrage du XVIe siècle.",
     "lat": 52.08,
     "lng": 4.3113
+  },
+  {
+    "id": 3346,
+    "titre": "Ladislas le Bref scelle l'alliance avec la Hongrie angevine",
+    "date": 1315,
+    "mois": 6,
+    "zones": [
+      "Pologne",
+      "Hongrie"
+    ],
+    "type": 3,
+    "description": "À peine achevée la réunification de la Petite-Pologne et de la Grande-Pologne en 1314, le duc Ladislas Iᵉʳ le Bref (Władysław I Łokietek) mesure l'extrême vulnérabilité diplomatique et militaire de son État : sur presque toutes ses frontières, il est encerclé par des adversaires puissants — l'Ordre teutonique en Prusse et Pomérélie, le margrave Valdemar de Brandebourg à l'ouest et le roi de Bohême Jean de Luxembourg au sud-ouest, qui refuse de renoncer au titre de roi de Pologne. Pour rompre cet isolement, Ladislas déploie entre 1315 et 1320 une diplomatie d'alliance européenne de grande envergure centrée sur la Hongrie angevine.\n\nConclue par un traité formel en 1315 et scellée par un mariage royal en 1320, cette alliance devient la pierre angulaire de la sécurité polonaise au XIVᵉ siècle :\n\nLe pacte militaire de Cracovie (27 juin 1315) : Le 27 juin 1315, Ladislas Iᵉʳ le Bref et le roi de Hongrie Charles Robert d'Anjou signent à Cracovie un traité d'alliance défensive et offensive. Les deux souverains unissent leurs forces contre leurs ennemis communs : le roi Jean de Luxembourg, les margraves de Brandebourg et les magnats rebelles de Haute-Hongrie (notamment le puissant seigneur Matthieu Csák). Ce rapprochement s'accompagne d'un système d'alliances élargi vers la Baltique (traité d'alliance conclu en 1315 avec les rois scandinaves de Danemark, Suède et Norvège et les ducs de Mecklembourg et de Poméranie).\n\nLe mariage royal d'Élisabeth de Pologne et de Charles Robert d'Anjou (6 juillet 1320) : Aussitôt après que Ladislas le Bref eut restauré la couronne royale de Pologne lors de son sacre à Cracovie en janvier 1320, l'alliance est scellée par les noces célébrées à Buda le 6 juillet 1320 entre le roi Charles Robert d'Anjou et la fille aînée de Ladislas, la princesse Élisabeth de Pologne (Elżbieta Łokietkówna, âgée de quinze ans).\n\nUn axe géopolitique durable et la succession angevine de 1370 : Soutien militaire indéfectible de Ladislas le Bref puis de son fils Casimir III le Grand (notamment lors des campagnes contre la Bohême et l'Ordre teutonique et lors du congrès de Visegrád de 1335), l'alliance hongroise conduira, faute d'héritier mâle légitime à Casimir III, à l'avènement sur le trône de Pologne en 1370 du fils d'Élisabeth et de Charles Robert, le roi Louis Iᵉʳ d'Anjou.\n\nSur le plan de la géopolitique de l'Europe centre-orientale au XIVᵉ siècle, l'alliance nouée entre 1315 et 1320 par Ladislas Iᵉʳ le Bref et Charles Robert d'Anjou créa l'axe structurant Cracovie–Buda/Visegrád, contrepoids indispensable à l'hégémonie de la maison de Luxembourg (Bohême-Empire) et de l'Ordre teutonique. Comme l'ont démontré Oskar Halecki, Pál Engel, Henryk Łowmiański et Paul W. Knoll, cette entente reposait sur une complémentarité économique et stratégique profonde : la Hongrie angevine (riche en mines d'or et d'argent de Kremnica et Banská Štiavnica) fournissait à la Pologne un soutien militaire, financier et diplomatique auprès de la papauté d'Avignon, tandis que la Pologne protégeait le flanc septentrional des Carpates et ouvrait aux marchands hongrois les routes commerciales de la Vistule.\n\nSur le plan biographique et politique, la reine Élisabeth de Pologne (Erzsébet / Elżbieta Łokietkówna, 1305–1380) exerça pendant plus d'un demi-siècle à la cour de Visegrád et de Buda une influence diplomatique et culturelle de premier plan, servant d'intermédiaire permanente entre son frère Casimir III le Grand, son époux Charles Robert et son fils Louis Iᵉʳ d'Anjou, avant d'exercer elle-même la régence de Pologne en 1370–1375.",
+    "image": "",
+    "themes": [
+      "diplomatie",
+      "politique"
+    ],
+    "lat": 50.0619,
+    "lng": 19.9369
   },
   {
     "id": 281,
@@ -7239,6 +7335,24 @@
     ],
     "lat": 43.9185,
     "lng": 5.0515
+  },
+  {
+    "id": 3347,
+    "titre": "L'assemblée de Sulejów demande la couronne royale et saisit le pape contre les Teutoniques",
+    "date": 1318,
+    "mois": 6,
+    "zones": [
+      "Papaute",
+      "Pologne"
+    ],
+    "type": 4,
+    "description": "Au printemps 1318, fort de la réunification de la Petite-Pologne et de la Grande-Pologne et de son alliance avec la Hongrie angevine, Ladislas Iᵉʳ le Bref (Władysław I Łokietek) décide de franchir l'étape suprême de sa restauration nationale : obtenir du pape d'Avignon Jean XXII la reconnaissance officielle du rétablissement de la couronne royale de Pologne et la condamnation juridique de l'Ordre teutonique pour l'annexion de Gdańsk et de la Poméranie orientale (1308–1309).\n\nEntre juin 1318 et septembre 1319, cette double offensive politique et diplomatique remporte un succès décisif auprès du Saint-Siège :\n\nLa supplique nationale de l'assemblée de Sulejów (18 – 23 juin 1318) : Réunis dans la grande abbaye cistercienne de Sulejów (au cœur géographique des terres polonaises réunifiées), l'archevêque élu de Gniezno Janisław, les évêques, les grands barons et la noblesse des provinces polonaises adoptent une supplique solennelle demandant au pape Jean XXII d'autoriser le couronnement royal de Ladislas le Bref — invoquant le lien direct unissant la Pologne au Saint-Siège par le paiement du denier de Saint-Pierre — et de citer les Chevaliers teutoniques en justice pour leur spoliation de la Poméranie de Gdańsk.\n\nL'habile arbitrage du pape Jean XXII à Avignon (août – septembre 1319) : Malgré l'opposition acharnée des envoyés du roi de Bohême Jean de Luxembourg (qui prétendait porter seul le titre de roi de Pologne), l'ambassadeur polonais Gerward d'Ostrów, évêque de Cujavie, obtient du pape Jean XXII deux décisions capitales : le 20 août 1319, le pontife donne son feu vert diplomatique au couronnement de Ladislas (célébré à Cracovie le 20 janvier 1320), et le 11 septembre 1319, il institue un tribunal apostolique chargé de juger le litige territorial polono-teutonique.\n\nLe procès d'Inowrocław et la condamnation de l'Ordre teutonique (1320–1321) : Installé à Inowrocław (en Cujavie), le tribunal pontifical présidé par l'archevêque Janisław recueille les dépositions détaillées de vingt-cinq témoins et prononce le 10 février 1321 une sentence historique ordonnant à l'Ordre teutonique de restituer Gdańsk et toute la Pomérélie au roi de Pologne — offrant à la monarchie polonaise un titre moral et juridique européen imprescriptible malgré le refus des Chevaliers teutoniques d'exécuter le jugement.\n\nl'assemblée de Sulejów (juin 1318) et le procès d'Inowrocław (1319–1321) illustrent l'utilisation magistrale de la juridiction pontificale et de l'instrument fiscal du denier de Saint-Pierre par la monarchie polonaise restaurée pour fonder sa souveraineté internationale. Comme l'ont démontré Oskar Halecki, Helena Chłopocka, Jan Baszkiewicz et Paul W. Knoll, en acceptant de réorganiser la collecte du denier de Saint-Pierre (denarius Sancti Petri) par tête d'habitant dans l'ensemble des provinces réunies — y compris dans le diocèse de Cujavie et en Poméranie —, Ladislas le Bref et l'épiscopat polonais lièrent directement les intérêts financiers de la Chambre apostolique d'Avignon à l'intégrité territoriale du royaume de Pologne face à l'Ordre teutonique et à la Bohême.\n\nSur le plan institutionnel intérieur, le rassemblement de Sulejów de juin 1318 marque également l'une des premières manifestations solennelles d'une assemblée représentative commune (colloquium generale) de la communauté politique du royaume (Corona Regni Poloniae), préfigurant les diètes générales (sejm) de la Pologne des XIVᵉ et XVᵉ siècles.",
+    "image": "",
+    "themes": [
+      "diplomatie"
+    ],
+    "lat": 51.3549,
+    "lng": 19.8891
   },
   {
     "id": 307,
@@ -8264,6 +8378,26 @@
     "legende": "Château médiéval de Pombal, lieu de la première trêve de mai 1322.",
     "lat": 39.9162,
     "lng": -8.6279
+  },
+  {
+    "id": 3348,
+    "titre": "Inowrocław : le tribunal du pape condamne l'Ordre teutonique à rendre Gdańsk",
+    "date": 1321,
+    "mois": 2,
+    "zones": [
+      "Papaute",
+      "Pologne"
+    ],
+    "type": 4,
+    "description": "Au lendemain de son couronnement royal à Cracovie (20 janvier 1320), le roi Ladislas Iᵉʳ le Bref (Władysław I Łokietek) engage l'offensive juridique prévue par l'assemblée de Sulejów (1318) pour recouvrer la Poméranie orientale (Pomérélie) et le port de Gdańsk, occupés par les Chevaliers teutoniques en 1308–1309 et couverts par leur achat fictif aux margraves de Brandebourg à Soldin (13 septembre 1309). Mandatés par le pape Jean XXII, l'archevêque de Gniezno Janisław, l'évêque de Poznań Domarat et l'abbé de Mogilno Nicolas instruisent la cause à Inowrocław (en Cujavie) en entendant vingt-cinq témoins sous serment.\n\nLe 10 février 1321, le tribunal apostolique rend un jugement retentissant en faveur de la couronne de Pologne :\n\nL'ordre de restitution de la Poméranie de Gdańsk : La sentence reconnaît les droits historiques et souverains du roi Ladislas Iᵉʳ le Bref sur la Poméranie orientale et ordonne à l'Ordre teutonique d'évacuer les châteaux et territoires occupés (notamment Gdańsk, Tczew et Świecie) et de les remettre au roi de Pologne.\n\nLa condamnation à 30 000 marcs d'indemnités : Les juges condamnent l'Ordre teutonique à payer au souverain polonais trente mille marcs de réparation financière pour les dévastations de 1308–1309 et les revenus retenus depuis lors, ainsi qu'à couvrir les dépens de la procédure.\n\nLe rejet de la sentence et l'engrenage vers la guerre ouverte : Refusant de reconnaître l'autorité d'un tribunal composé de prélats polonais qu'il juge partiaux, l'Ordre teutonique interjette appel à Avignon, s'appuie sur ses privilèges pontificaux et impériaux et défie la sentence (ce qui lui vaut d'être frappé d'excommunication locale). L'impuissance pratique de la voie judiciaire face au refus des Chevaliers teutoniques convainc Ladislas le Bref que seule la force des armes et un jeu d'alliances régionales (avec la Lituanie de Gediminas dès 1325) pourront briser l'Ordre, menant à la guerre polono-teutonique des années 1326–1332.\n\nla sentence d'Inowrocław du 10 février 1321 illustre la puissance symbolique et juridique de l'argumentation canonique et coutumière dans les conflits territoriaux européens, mais aussi ses limites face à un État militaire solidement retranché. Comme l'ont démontré Helena Chłopocka, Paul W. Knoll, Marian Biskup et Sylvain Gouguenheim, ce procès fut le premier d'une longue série de confrontations juridiques (suivi par le procès de Varsovie en 1339 et par les débats du concile de Constance en 1414–1418) où la monarchie polonaise chercha à mobiliser le droit canonique, le droit naturel et le témoignage de la communauté du pays (terra) contre la logique de conquête et d'inféodation impériale de l'Ordre teutonique.\n\nSur le plan géopolitique, l'échec de l'exécution immédiate de la sentence de 1321 poussa Ladislas le Bref à sortir du cadre strictement catholique et impérial en scellant en 1325 une alliance stratégique avec le grand-duc païen de Lituanie Gediminas — renversement géopolitique majeur en Europe centre-orientale qui précipita l'entrée en guerre ouverte contre l'Ordre teutonique.\n\nLa nuance chronologique et procédurale sur la guerre de 1326–1332 (Helena Chłopocka et Marian Biskup) : Les historiens spécialistes des procès polono-teutoniques (Helena Chłopocka, Marian Biskup) soulignent que la guerre ouverte entre la Pologne et l'Ordre teutonique ne s'est pas déclenchée automatiquement le lendemain du 10 février 1321 : l'appel de l'Ordre à Avignon suspendit en partie les effets immédiats de la sentence, tandis que le véritable embrasement militaire intervint à partir de 1326–1327 (lorsque l'alliance polono-lituanienne de 1325 et les tensions entre la Pologne, la Bohême de Jean de Luxembourg et l'Ordre teutonique débouchèrent sur des raids croisés en Prusse, Mazovie et Cujavie entre 1327 et 1332).",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Inowroclaw_kosciol_NMP.jpg/1280px-Inowroclaw_kosciol_NMP.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "themes": [
+      "diplomatie",
+      "politique"
+    ],
+    "legende": "Basilique mineure sous l'invocation de la Vierge Marie à Inowrocław XVe",
+    "lat": 52.7952,
+    "lng": 18.2596
   },
   {
     "id": 344,
@@ -10506,6 +10640,25 @@
     ],
     "lat": 60.9891,
     "lng": -45.421
+  },
+  {
+    "id": 3349,
+    "titre": "Silésie : Jean de Luxembourg vassalise les ducs Piast et détache la province de la Pologne",
+    "date": 1327,
+    "mois": 2,
+    "zones": [
+      "Pologne"
+    ],
+    "type": 4,
+    "description": "Au cours des années 1327–1329, la carte politique de l'Europe centrale est profondément remodelée par l'offensive diplomatique et militaire du roi de Bohême Jean de Luxembourg. Bien que le roi de Pologne Ladislas Iᵉʳ le Bref ait restauré la couronne royale polonaise à Cracovie en 1320 et réunifié la Petite-Pologne et la Grande-Pologne, la Silésie — bassin fluvial de l'Oder riche en villes marchandes, en mines et en principautés morcelées — demeurait divisée entre une quinzaine de ducs issus de la branche silésienne des Piast, souvent en conflit entre eux et menacés par le Brandebourg ou par les ambitions de la couronne de Bohême.\n\nProfitant de l'engagement militaire de Ladislas le Bref dans le nord de la Pologne face à l'Ordre teutonique et à la Mazovie, Jean de Luxembourg mène en 1327 puis en 1329 deux campagnes foudroyantes qui font basculer la majeure partie de la Silésie dans l'orbite de la couronne de Bohême :\n\nLa vague d'hommages d'Opava et de Wrocław (février – avril 1327) : Marchant en direction de Cracovie au début de l'année 1327, Jean de Luxembourg reçoit à Opava puis à Wrocław (Breslau) l'hommage féodal de la quasi-totalité des ducs de Haute-Silésie (Cieszyn, Oświęcim, Niemodlin, Ziębice, Racibórz, Bytom, Opole) et obtient le 6 avril 1327 du duc Henri VI de Wrocław un traité promettant à la couronne de Bohême la succession de Wrocław et de son duché.\n\nL'extension de la vassalisation en Basse-Silésie (avril – mai 1329) : De retour d'une expédition hivernale en Lituanie au printemps 1329, Jean de Luxembourg obtient à Wrocław et dans l'ouest silésien l'hommage de nouveaux princes piast, dont Boleslas III de Legnica-Brzeg (9 mai 1329), Jean de Ścinawa (29 avril 1329) et les héritiers de Głogów.\n\nLe détachement politique durable de la Silésie : À l'exception notable de la principauté de Świdnica-Jawor (qui résistera jusqu'en 1368), la Silésie passe ainsi sous la suzeraineté féodale de la couronne de Bohême — une rupture historique qui détachera durablement la Silésie du royaume de Pologne pendant plus de six siècles (jusqu'en 1945), après avoir déjà traversé les dominations bohémienne, habsbourgeoise, prussienne et allemande.\n\nSur le plan de la géopolitique de l'Europe centrale au XIVᵉ siècle, les actes d'hommage de 1327–1329 accomplis à Opava et Wrocław constituent l'un des déplacements de frontières politiques les plus durables de l'histoire européenne. Comme l'ont démontré Roman Grodecki, Tomasz Jurek, Jerzy Wyrozumski et Piotr Górecki, le morcellement féodal des duchés piast de Silésie et la rivalité constante opposant Ladislas le Bref à Jean de Luxembourg (qui se posait en protecteur des princes silésiens menacés par le Brandebourg ou par la centralisation de Cracovie) permirent à la couronne de Bohême d'intégrer la vallée de l'Oder dans son système féodal et économique, renforçant considérablement la puissance de la maison de Luxembourg face aux Piast de Pologne.\n\nSur le plan des identités régionales, la vassalisation bohémienne de 1327–1329 accéléra la germanisation culturelle et économique des villes silésiennes (Wrocław, Legnica, Opole) et créa une frontière politique durable entre la Silésie et le royaume de Pologne, entérinée diplomatiquement par le roi Casimir III le Grand lors du traité de Trentschin / Trenčín (1335) et du traité de Namslau / Namysłów (1348).\n\nLa nuance historiographique sur le caractère « progressif » du détachement de la Silésie (1327–1368) : Les médiévistes polonais et tchèques (Roman Grodecki, Dzieje polityczne Śląska do roku 1290 / études sur le XIVᵉ siècle ; Tomasz Jurek ; Jaroslav Mezník) soulignent que les hommages de 1327–1329 ne firent pas disparaître aussitôt les liens dynastiques, ecclésiastiques (le diocèse de Wrocław relevant toujours de la province archiépiscopale polonaise de Gniezno) ou linguistiques entre la Silésie et la Pologne, mais qu'ils ancrèrent la Silésie dans l'orbite politique et féodale de la Bohême et du Saint-Empire, rendant impossible sa réintégration dans le royaume de Pologne restauré par Ladislas le Bref et Casimir III le Grand.",
+    "image": "",
+    "themes": [
+      "politique",
+      "diplomatie",
+      "guerre"
+    ],
+    "lat": 50.9206,
+    "lng": 16.4946
   },
   {
     "id": 140,
@@ -14589,6 +14742,44 @@
     "lng": 12.0137
   },
   {
+    "id": 3350,
+    "titre": "Varsovie : les juges du pape condamnent l'Ordre teutonique à rendre toutes ses conquêtes polonaises",
+    "date": 1339,
+    "mois": 9,
+    "zones": [
+      "Papaute",
+      "Pologne"
+    ],
+    "type": 4,
+    "description": "Au printemps 1338, le roi de Pologne Casimir III le Grand (Kazimierz III Wielki) décide de relancer l'offensive judiciaire contre l'Ordre teutonique afin d'effacer les clauses trop favorables aux Chevaliers de l'arbitrage royal de Visegrád de novembre 1335. Non seulement l'arbitrage de 1335 avait entériné l'abandon à l'Ordre de Gdańsk et de la Pomérélie, mais les Chevaliers teutoniques continuaient en outre d'occuper militairement la Cujavie (Kujawy) et la terre de Dobrzyń conquises pendant la guerre de 1327–1332. Saisi par Casimir III et par l'archevêque de Gniezno Janisław, le pape d'Avignon Benoît XII institue le 4 mai 1338 un tribunal pontifical dirigé par deux légats-collecteurs réputés pour leur rigueur juridique : Galhard de Carcès et Pierre Gervais.\n\nSiégeant en terrain neutre à Varsovie (alors petite capitale ducale de Mazovie) du 4 février au 15 septembre 1339, ce procès constitue l'une des plus vastes enquêtes judiciaires de tout le Moyen Âge européen :\n\nL'audition monumentale de cent vingt-six témoins : Malgré la protestation et le départ du représentant de l'Ordre teutonique (qui invoque ses privilèges impériaux et conteste la juridiction pontificale), les juges apostoliques entendent sous serment cent vingt-six témoins de toutes conditions — évêques, abbés, moines, chevaliers, maires et bourgeois polonais comme allemands — qui reconstituent en détail l'histoire de l'appartenance polonaise des terres disputées et les dévastations commises par l'Ordre depuis 1308.\n\nLa condamnation intégrale de l'Ordre teutonique (15 septembre 1339) : Le 15 septembre 1339, les juges rendent une sentence d'une sévérité historique : ils ordonnent à l'Ordre teutonique de restituer au roi de Pologne la Poméranie de Gdańsk, la Cujavie, la terre de Dobrzyń, la terre de Chełmno (occupée dès le XIIIᵉ siècle) et celle de Michałowo, et le condamnent à payer 194 500 marcs d'argent de dommages et intérêts.\n\nUn levier diplomatique décisif vers la paix de Kalisz (1343) : Bien que l'Ordre teutonique ait fait appel à Avignon (où Benoît XII, influencé par les procureurs teutoniques et les princes allemands, refusa de ratifier intégralement les volets les plus radicaux de la sentence en 1341), la victoire morale et juridique remportée à Varsovie fournit à Casimir III le Grand l'argument de force indispensable pour contraindre l'Ordre à évacuer effectivement la Cujavie et la terre de Dobrzyń lors de la paix de Kalisz du 8 juillet 1343.\n\nSur le plan de l'histoire du droit, de la mémoire collective et de l'émergence de la conscience nationale en Europe centrale au XIVᵉ siècle, les actes du procès de Varsovie de 1339 représentent un monument documentaire exceptionnel. Comme l'ont démontré Helena Chłopocka, Stanisław Zajączkowski, Gerard Labuda et Paul W. Knoll, les dépositions détaillées des 126 témoins révèlent la cristallisation d'une idéologie juridique cohérente de la Couronne du Royaume de Pologne (Corona Regni Poloniae) : les témoins polonais y invoquent systématiquement l'unité linguistique (lingua Polonica), l'unité ecclésiastique (l'appartenance à l'archidiocèse de Gniezno et le paiement du denier de Saint-Pierre) et la souveraineté imprescriptible du roi de Pologne sur toutes les terres jadis soumises aux Piast.\n\nSur le plan urbain et régional, la tenue de cette assise internationale à Varsovie (Warszawa) marque également la toute première apparition de Varsovie sur la grande scène diplomatique et judiciaire européenne, plus de deux siècles avant qu'elle ne devienne la capitale politique de la République des Deux Nations.\n\nL'évaluation réaliste des objectifs de Casimir III (Helena Chłopocka et Jerzy Wyrozumski) : Les médiévistes polonais contemporains (Helena Chłopocka, Procesy Polski z Zakonem Krzyżackim w XIV wieku, 1967 ; Jerzy Wyrozumski, Kazimierz Wielki, 1982) soulignent que l'inclusion de la terre de Chełmno (Culmerland, cédée régulièrement à l'Ordre par Conrad de Mazovie dès 1226–1230) et le montant astronomique de 194 500 marcs relevaient d'une stratégie maximaliste de négociation conçue par les conseillers cracoviens de Casimir III afin de disposer d'une monnaie d'échange écrasante face à l'Ordre teutonique et d'obtenir, à défaut de la récupération immédiate de Gdańsk, l'évacuation rapide et incontestable de la Cujavie et de la terre de Dobrzyń en 1343.",
+    "image": "",
+    "themes": [
+      "politique",
+      "diplomatie"
+    ],
+    "lat": 52.2334,
+    "lng": 21.0711
+  },
+  {
+    "id": 3351,
+    "titre": "Visegrád : Casimir III désigne Louis d'Anjou de Hongrie comme héritier de la Pologne",
+    "date": 1339,
+    "mois": 7,
+    "zones": [
+      "Pologne",
+      "Hongrie"
+    ],
+    "type": 3,
+    "description": "Au mois de juillet 1339, quatre ans après le premier grand congrès de Visegrád de novembre 1335 qui avait réglé le contentieux avec Jean de Luxembourg, le roi de Pologne Casimir III le Grand (Kazimierz III Wielki) retrouve à Visegrád (résidence royale hongroise dominant le coude du Danube) son beau-frère le roi de Hongrie Charles Robert d'Anjou et sa sœur aînée la reine Élisabeth de Pologne. Veuf depuis quelques semaines de la reine Aldona de Lituanie (décédée en mai 1339) dont il n'avait eu que deux filles, Casimir III — alors engagé dans l'épreuve de force judiciaire de Varsovie contre l'Ordre teutonique et sur le point d'intervenir en Ruthénie rouge — décide de mettre la question de sa succession au service d'une grande alliance stratégique avec la Hongrie angevine.\n\nL'accord conclu à Visegrád en juillet 1339 scelle un pacte dynastique majeur qui déterminera l'avenir politique de l'Europe centre-orientale :\n\nLa désignation de Louis d'Anjou comme héritier éventuel de la Pologne : En l'absence de fils légitime de Casimir III, les deux souverains — avec le consentement des magnats de Petite-Pologne présents — conviennent que le neveu du roi de Pologne, le jeune prince Louis d'Anjou (fils de Charles Robert et d'Élisabeth Łokietkówna), héritera de la couronne de Pologne.\n\nL'engagement militaire et financier de la Hongrie : En contrepartie de cette perspective successorale prestigieuse, la maison d'Anjou de Hongrie s'engage à fournir à Casimir III un appui militaire et financier sans réserve pour recouvrer les provinces arrachées à la Pologne (en premier lieu la Poméranie teutonique) et défendre l'intégrité du royaume face à ses voisins.\n\nLa genèse de l'union personnelle de 1370 et des grands privilèges nobiliaires : Bien que Casimir III se soit remarié à trois reprises par la suite dans l'espoir d'engendrer un héritier mâle (Adélaïde de Hesse, Krystyna Rokiczana, Hedwige de Żagań), il mourra sans fils légitime en novembre 1370 : l'accord de Visegrád de juillet 1339 (confirmé à Buda en 1350 et 1355) produira alors son plein effet avec l'avènement de Louis Iᵉʳ d'Anjou sur le trône de Pologne, inaugurant une union dynastique polono-hongroise qui obligera la royauté à concéder à la noblesse polonaise le célèbre privilège de Koszyce (1374) et débouchera sur le règne de la reine Edwige d'Anjou (Jadwiga).\nSur le plan de l'histoire constitutionnelle et dynastique de l'Europe centrale, le second congrès de Visegrád de juillet 1339 constitue un pivot décisif qui fit passer la monarchie polonaise d'une logique patrimoniale piast à un système contractuel négocié avec les grands barons du royaume. Comme l'ont démontré Jan Dąbrowski, Oskar Halecki, Pál Engel et Jerzy Wyrozumski, en écartant de la succession royale les branches cadettes des Piast de Silésie (devenues vassales du roi de Bohême en 1327–1329) et de Mazovie au profit d'un prince étranger (son neveu hongrois Louis d'Anjou), Casimir III le Grand et les magnats de Petite-Pologne affirmèrent la primauté de la raison d'État et de l'intérêt de la Couronne (Corona Regni Poloniae) sur le droit successoral dynastique traditionnel.\n\nSur le plan constitutionnel, cette opération eut toutefois une contrepartie majeure : pour faire ratifier la succession angevine par la noblesse polonaise (notamment lors des traités de Buda en 1355 et de Koszyce en 1374), les Angevins durent accorder à la szlachta polonaise des privilèges fiscaux et politiques décisifs, fondant la future « démocratie nobiliaire » polonaise.\nLa nuance historiographique sur le caractère conditionnel et évolutif de l'accord de 1339 (Jan Dąbrowski et Jerzy Wyrozumski) : Les historiens spécialistes des relations polono-hongroises (Jan Dąbrowski, Ostatnie lata Ludwika Wielkiego, 1918 ; Jerzy Wyrozumski, Kazimierz Wielki, 1982 ; Pál Engel) soulignent que l'accord de juillet 1339 n'était qu'un pacte éventuel subordonné à l'absence d'héritier mâle légitime de Casimir III (qui n'avait alors que vingt-neuf ans et espérait encore avoir un fils d'un second mariage) et qu'il ne fut d'abord négocié qu'avec les magnats de Petite-Pologne — ce qui expliquera plus tard la nécessité pour Louis Iᵉʳ d'Anjou de négocier de nouveaux accords en 1350 et 1355 afin d'obtenir le ralliement de la Grande-Pologne et l'ensemble des États du royaume.",
+    "image": "",
+    "themes": [
+      "politique",
+      "diplomatie"
+    ],
+    "lat": 47.7846,
+    "lng": 18.9703
+  },
+  {
     "id": 572,
     "titre": "Palais des Doges",
     "date": 1340,
@@ -16193,23 +16384,6 @@
     "lng": 2.8911
   },
   {
-    "id": 644,
-    "titre": "Louis Ier de Hongrie intervient en Pologne",
-    "date": 1344,
-    "zones": [
-      "Pologne",
-      "Hongrie"
-    ],
-    "type": 4,
-    "description": "Le roi Louis Ier de Hongrie intervient en Pologne contre Jean Ier de Bohême qui menace son oncle Casimir le Grand. Ensemble, ils lèvent le siège de Cracovie.\n\nVarsovie devient capitale de la Mazovie",
-    "image": "",
-    "themes": [
-      "guerre"
-    ],
-    "lat": 50.06,
-    "lng": 19.94
-  },
-  {
     "id": 3157,
     "titre": "Promulgation des Ordinacions de Cort par Pierre IV",
     "date": 1344,
@@ -16243,6 +16417,24 @@
     "legende": "murailles médiévales et la porte fortifiée en pierre de Kadifekale (l'antique acropole du mont Pagos) surplombant la baie d'İzmir (Smyrne), position haute conservée par les troupes d'Umur Bey d'Aydin face à la citadelle maritime basse tenue par les croisés à partir d'octobre 1344.  Cette topographie escarpée illustre la configuration singulière du siège permanent de Smyrne durant près de soixante ans : tandis que les galères hospitalières et vénitiennes tenaient le fort du port en contrebas, les guerriers turkmènes d'Aydin contrôlaient ces remparts sommitaux dominant l'ensemble du golfe.",
     "lat": 38.4193,
     "lng": 27.1285
+  },
+  {
+    "id": 644,
+    "titre": "Louis Ier de Hongrie intervient en Pologne",
+    "date": 1345,
+    "mois": 6,
+    "zones": [
+      "Pologne",
+      "Hongrie"
+    ],
+    "type": 4,
+    "description": "Le roi Louis Ier de Hongrie intervient en Pologne contre Jean Ier de Bohême qui menace son oncle Casimir le Grand. Ensemble, ils lèvent le siège de Cracovie.\n\nVarsovie devient capitale de la Mazovie",
+    "image": "",
+    "themes": [
+      "guerre"
+    ],
+    "lat": 50.06,
+    "lng": 19.94
   },
   {
     "id": 643,
@@ -17652,19 +17844,20 @@
   },
   {
     "id": 704,
-    "titre": "Dernier voyage viking connu vers le Groenland",
+    "titre": "Atlantique Nord : des Groenlandais reviennent d'Amérique du Nord (Markland) et échouent en Islande",
     "date": 1347,
     "zones": [
       "Scandinavie"
     ],
     "type": 4,
-    "description": "Dernier voyage viking connu en Amérique avant l'arrivée de Christophe Colomb.\n\nDernière mention historique de Markland, la côte du Labrador au sud de l'île de Baffin, visitée par les Vikings de la colonie du Groenland tout au long du Moyen Âge .",
-    "image": "",
+    "description": "Au milieu du XIVᵉ siècle — près de trois siècles et demi après les premières explorations de Leif Erikson vers l'an mille et un siècle et demi avant les traversées de Christophe Colomb (1492) et de Jean Cabot (1497) —, les communautés nordiques chrétiennes établies sur la côte sud-occidentale du Groenland (sujets du roi de Norvège et fidèles du diocèse catholique de Garðar) maintenaient encore une navigation hauturière audacieuse vers les côtes orientales de l'Amérique du Nord.\n\nÀ l'automne 1347, un incident maritime consigné avec précision par les annalistes islandais révèle la continuité de ces voyages transatlantiques :\n\nUne expédition forestière du Groenland vers le Markland (Labrador) : Dépourvus de forêts sur le sol arctique du Groenland, les colons nordiques avaient besoin de bois d'œuvre pour bâtir leurs charpentes, leurs fermes et leurs navires. Plutôt que de dépendre uniquement des cargaisons coûteuses importées de Norvège, un équipage de dix-sept ou dix-huit marins groenlandais fait voile à l'été 1347 vers l'ouest, traversant le détroit de Davis jusqu'au Markland (« Terre des Forêts », identifiée par les historiens et archéologues à la côte boisée du Labrador, au sud de la Terre de Baffin / Helluland).\n\nLa tempête et le naufrage évité à Straumfjörður en Islande (automne 1347) : Sur le chemin du retour vers le Groenland, leur navire est pris dans une violente tempête atlantique, perd son ancre et dérive sur plus de mille cinq cents kilomètres vers l'est, parvenant finalement à gagner la côte occidentale de l'Islande dans la baie de Straumfjörður (péninsule de Snæfellsnes).\n\nLe témoignage consigné à Skálholt et le passage à Bergen (1347–1348) : Après avoir hiverné en Islande, les marins groenlandais poursuivent leur voyage jusqu'à Bergen en Norvège en 1348 pour y réparer leur embarcation ou regagner leur terre natale. Leur passage en Islande est immédiatement noté par les annalistes de l'évêché de Skálholt : cette brève notice constitue la toute dernière attestation historique écrite du Markland nord-américain dans les archives médiévales, tandis que les liaisons entre la Norvège, l'Islande et le Groenland lui-même se poursuivront encore jusqu'au début du XVᵉ siècle (1408–1410).  \n\n, la mention annalistique islandaise de 1347 revêt une portée historique capitale : contrairement aux grandes sagas du Vinland (Grœnlendinga saga et Eiríks saga rauða), qui furent couchées par écrit au XIIIᵉ siècle pour narrer des événements vieux de plus de deux cents ans (autour de l'an 1000), l'entrée des Annales de Skálholt pour 1347 est un témoignage contemporain immédiat, sobre et dépourvu de toute amplification légendaire, prouvant que la route maritime entre le Groenland et le Labrador (Markland) demeurait connue et pratiquée par les marins nordiques au cœur du XIVᵉ siècle.\n\nSur le plan économique et écologique, cet épisode met en lumière la stratégie d'approvisionnement en ressources critiques (le bois d'œuvre) des colonies nordiques du Groenland, confrontées à partir du milieu du XIVᵉ siècle au refroidissement climatique du Petit Âge glaciaire, à la raréfaction des navires marchands venus de Norvège (aggravée par la Peste noire de 1349–1350) et aux tensions croissantes avec les populations inuites (Thulé / Skrælingar) descendant vers le sud le long de la côte groenlandaise.\n\nL'analyse comparée des trois manuscrits annalistiques islandais (Skálholtsannáll, Flateyjarannáll et Lögmannsannáll) : Éditées de manière critique par Gustav Storm (Islandske Annaler indtil 1578, 1888), trois recensions annalistiques indépendantes rapportent l'événement sous l'année 1347 :\n\nLe Skálholtsannáll (rédigé vers 1362 à l'évêché de Skálholt en Islande méridionale, donc quasi contemporain des faits) note précisément : « Þá kom ok skip af Grœnlandi þat er farit hafði til Marklands, ok váru á .xviij. menn » (« Alors vint aussi du Groenland un navire qui était allé au Markland, et il y avait dix-huit hommes à bord »), précisant leur arrivée à Straumfjörður sans ancre.\n\nLe Lögmannsannáll (rédigé vers 1362–1390 par Einarr Hafliðason) et le Flateyjarannáll (fin du XIVᵉ siècle) confirment le fait en mentionnant « dix-sept hommes » (xvij. menn) ayant hiverné en Islande avant de gagner la Norvège en 1348 (« sigldu til Nóregs »).\n\nDouble rectification historiographique (ni « Vikings », ni « dernier voyage vers le Groenland ») : Comme le soulignent Kirsten A. Seaver (The Frozen Echo, 1996), Gwyn Jones (The Norse Atlantic Saga, 1986) et Helge Ingstad, il est scientifiquement impropre de qualifier ces marins chrétiens de 1347 de « Vikings » (terme réservé aux expéditions scandinaves des VIIIᵉ–XIᵉ siècles), et tout aussi erroné de présenter ce voyage comme « le dernier voyage vers le Groenland » : il s'agit d'un voyage du Groenland vers le Markland (Labrador), et les voyages entre la Norvège, l'Islande et le Groenland se poursuivirent encore plus de soixante ans après 1347 — jusqu'au célèbre mariage célébré dans l'église de Hvalsey au Groenland en septembre 1408 (attesté par des lettres officielles rédigées en Islande en 1409–1414 et 1424).\n\nRepères chronologiques détaillés de l'expédition de 1347–1348 :\n\nDépart d'un navire monté par dix-sept (ou dix-huit) marins et bûcherons de la colonie nordique du Groenland (Établissement oriental / Eystribyggð ou Établissement occidental / Vestribyggð) en direction du Markland (côte boisée du Labrador, au sud de l'île de Baffin / Helluland), afin d'y abattre du bois de construction et de charpente navale — ressource vitale totalement absente de la toundra groenlandaise (en dehors du bois flotté sibérien) : Été 1347 (année 6855 de l'Ère du Monde à Byzance ; année 748 de l'Hégire).\n\nTempête automnale en mer du Labrador et dans l'Atlantique Nord lors du voyage de retour du Markland vers le Groenland : privé de son ancre, le navire groenlandais est poussé par les vents à travers tout l'Atlantique Nord jusqu'en Islande, où il parvient à aborder sain et sauf dans le fjord de Straumfjörður (Snæfellsnes) à l'automne 1347 : Automne 1347 (année 6856 de l'Ère du Monde ; année 748 de l'Hégire).\n\nHivernage des dix-sept marins groenlandais en Islande durant l'hiver 1347–1348, puis embarquement au printemps – été 1348 vers Bergen en Norvège (port royal et métropole commerciale de l'Atlantique Nord, un an avant l'irruption de la Peste noire à Bergen en 1349) — événement consigné par les chroniqueurs contemporains de l'évêché de Skálholt en Islande, constituant la dernière trace écrite européenne d'une traversée médiévale vers le continent américain avant la fin du XVᵉ siècle : Hiver 1347 – 1348",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Hvalsey_Church.jpg/1280px-Hvalsey_Church.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "themes": [
       "sciences"
     ],
-    "lat": 69.449,
-    "lng": -25.6048
+    "legende": "Les ruines de l'église de Hvalsey au Groenland.",
+    "lat": 60.8293,
+    "lng": -45.7827
   },
   {
     "id": 705,
@@ -17931,6 +18124,24 @@
     ],
     "lat": 48.5846,
     "lng": 7.7507
+  },
+  {
+    "id": 3337,
+    "titre": "Suède : Magnus Eriksson unifie le droit du royaume avec le Landslag",
+    "date": 1347,
+    "mois": 3,
+    "zones": [
+      "Scandinavie"
+    ],
+    "type": 4,
+    "description": "Au milieu du XIVᵉ siècle, alors que la Scandinavie est ravagée par l'irruption de la Peste noire (1349–1350), le roi Magnus Eriksson mène à bien l'œuvre législative la plus ambitieuse de tout le Moyen Âge suédois : la remise en ordre et l'unification juridique complète du royaume de Suède. Jusque-là, chaque province (landskap) obéissait à ses propres lois coutumières (landskapslagar), créant d'incessants conflits de compétence à mesure que se développaient la mobilité des personnes, les échanges commerciaux et la justice royale.\n\nÀ l'initiative du souverain et de son Conseil, une commission de lagmän (juges provinciaux) rédige entre 1347 et 1350 deux monuments juridiques complémentaires qui dotent la Suède d'un droit commun national :\n\nLe Code national (Magnus Erikssons landslag, vers 1350) : Applicable à l'ensemble des campagnes du royaume (à l'exception de la Scanie rachetée en 1332, qui conserva la loi scanienne, et de l'île de Gotland), ce code de quatorze livres (balkar) synthétise les meilleures dispositions des lois d'Uppland et d'Östergötland tout en les modernisant : il consacre définitivement la disparition du servage (träldom), encadre le droit de propriété foncière, les successions, les mariages, les contrats et la procédure pénale, et limite sévèrement la vengeance privée au profit des tribunaux publics (ting).\n\nLe « Livre du Roi » (Konungabalken), véritable constitution écrite de la Suède : Premier livre du Landslag, le Konungabalken codifie les lois fondamentales du royaume : il proclame que la Suède est une monarchie élective (élue aux Pierres de Mora par les juges et députés des provinces), impose au souverain le serment solennel de gouverner selon la loi écrite, encadre strictement les cas limités où le roi peut lever un impôt extraordinaire avec l'accord du Conseil et des provinces, et institue un Conseil du royaume (riksråd) composé exclusivement de Suédois de naissance.\n\nLe Code urbain (Magnus Erikssons stadslag, vers 1350–1357) : Rédigé en parallèle pour régir toutes les villes marchandes du royaume (Stockholm, Kalmar, Söderköping, Lödöse, Turku/Åbo, etc.), le Stadslag organise les magistratures municipales — fixant notamment la règle célèbre réservant la moitié des sièges de bourgmestres et de conseillers aux bourgeois suédois et l'autre moitié aux marchands allemands résidents (tysk-svenska regeln) — et unifie le droit commercial et maritime suédois.\nl'élaboration du Landslag et du Stadslag de Magnus Eriksson (v. 1347–1350) fait de la Suède l'un des très rares royaumes d'Europe médiévale à avoir réalisé une codification législative nationale unifiée (aux côtés des Siete Partidas d'Alphonse X en Castille ou du Code national de Magnus Lagabøte en Norvège de 1274). Comme l'ont démontré Åke Holmbäck, Elias Wessén, Elsa Sjöholm et Thomas Lindkvist, cette codification scella l'alliance institutionnelle entre la monarchie unificatrice et la haute aristocratie parlementaire, en fixant dans le marbre de la loi écrite l'équilibre des pouvoirs issu de la Grande Charte d'Uppsala de 1319.\n\nSur le plan urbain et économique, la règle paritaire intégrée dans le Stadslag (partageant les conseils municipaux à parts égales entre Suédois et Allemands) témoigne de l'ampleur de l'implantation des marchands et artisans de la Hanse teutonique dans les villes suédoises tout en protégeant l'autonomie politique de la bourgeoisie indigène.\n\nLe débat historiographique sur les sources du Landslag (Elsa Sjöholm) : L'historienne du droit Elsa Sjöholm (Sveriges medeltidslagar : Europeisk rättstradition i politisk omvandling, 1988) a profondément renouvelé l'interprétation des lois suédoises médiévales en démontrant que le Landslag de Magnus Eriksson ne fut pas une simple compilation d'anciennes coutumes germaniques archaïques, mais une construction juridique savante fortement influencée par le droit canonique, le droit romain médiéval et les intérêts politiques concrets de l'aristocratie et de l'Église suédoises du XIVᵉ siècle.",
+    "image": "",
+    "themes": [
+      "politique",
+      "societe"
+    ],
+    "lat": 56.6629,
+    "lng": 16.3662
   },
   {
     "id": 127,
@@ -18313,7 +18524,7 @@
       "Pologne"
     ],
     "type": 4,
-    "description": "19 novembre : Le traité de Namslau représente un compromis entre le roi Charles IV de Bohême et le roi Casimir III le Grand de Pologne . Casimir renonce à ses prétentions sur la Silésie et la maison de Luxembourg renonce à ses droits sur la Pologne .",
+    "description": "22 novembre : Le traité de Namslau représente un compromis entre le roi Charles IV de Bohême et le roi Casimir III le Grand de Pologne . Casimir renonce à ses prétentions sur la Silésie et la maison de Luxembourg renonce à ses droits sur la Pologne .",
     "image": "",
     "themes": [
       "diplomatie"
@@ -19669,6 +19880,26 @@
     "lng": 12.4829
   },
   {
+    "id": 3338,
+    "titre": "Scandinavie : la Peste noire décime la Suède et le Danemark et vide les campagnes",
+    "date": 1350,
+    "mois": 6,
+    "zones": [
+      "Scandinavie"
+    ],
+    "type": 3,
+    "description": "Après avoir frappé les ports norvégiens à l'été et à l'automne 1349, la Peste noire — désignée dans les sources nordiques sous les noms expressifs de Digerdöden (« la Grande Mort » en Suède), Den sorte død (« la Mort noire » au Danemark) et Svartedauden ou Mannadauðinn (« la Mort des hommes » en Norvège) — submerge l'ensemble du Danemark et de la Suède au cours de l'année 1350. Propagée le long des voies maritimes du Kattegat, de l'Øresund et de la Baltique (notamment par les navires marchands reliant la mer du Nord à Lödöse, Lübeck, Visby et Stockholm), la pandémie foudroie aussi bien les cités marchandes que les paroisses rurales les plus reculées.\n\nL'impact humain, économique et social du fléau de 1350 transforme en profondeur les sociétés scandinaves :\n\nUne hécatombe démographique sans précédent : En quelques mois, entre un tiers et la moitié de la population de Suède et du Danemark périt. Le clergé séculier et régulier, exposé auprès des mourants, paie un tribut particulièrement lourd (plusieurs diocèses perdent la majorité de leurs curés et chanoines, et l'archevêque de Lund Peder Jensen meurt en 1355 dans un diocèse exsangue).\n\nLe phénomène massif des fermes désertées (ödegårdar) : Privées de main-d'œuvre paysanne, des milliers de tenures agricoles sont abandonnées et retournent à la friche ou à la forêt (ödegårdar en Suède, ødegårde au Danemark). Les paysans survivants abandonnent les terres marginales et les sols pauvres défrichés aux XIIᵉ–XIIIᵉ siècles pour se regrouper sur les meilleures terres arables, exigeant des seigneurs une baisse drastique des loyers et des corvées.\n\nL'effondrement des revenus de la couronne et de l'aristocratie : Taris par la chute des redevances foncières et des dîmes, les revenus des rois Magnus Eriksson (en Suède et Norvège) et Valdemar IV Atterdag (au Danemark), ainsi que ceux de la haute noblesse et des abbayes, s'effondrent brutalement — exaspérant les luttes politiques et fiscales entre le souverain et les magnats durant toute la seconde moitié du XIVᵉ siècle.\nla Peste noire de 1349–1350 constitue la rupture structurelle majeure du Moyen Âge scandinave, mettant fin à deux siècles de croissance démographique, de défrichements intenses et d'expansion agraire. Comme l'ont démontré les travaux collectifs monumentaux du Projet nordique de recherche sur les villages désertés (Det nordiske ødegårdsprosjekt, dirigé par Svend Gissel, Eino Jutikkala, Eva Österberg, Jørn Sandnes et Björn Teitsson), la chute des revenus seigneuriaux consécutive à la mortalité de 1350 provoqua une redistribution profonde des rapports sociaux : tandis que les tenanciers paysans virent leur condition matérielle s'améliorer grâce à la pénurie de bras (baisse des fermages en nature et en argent), la petite noblesse foncière (lågadeln) fut frappée d'un appauvrissement durable qui l'amena soit à se mettre au service des grands magnats, soit à se radicaliser politiquement contre les impôts royaux.\n\nSur le plan culturel et religieux, l'expérience traumatisante de 1350 nourrit en Scandinavie une piété pénitentielle intense, favorisant le succès de l'ordre fondé par sainte Brigitte de Suède (abbaye de Vadstena) et l'essor des peintures murales macabres (Dödsdansen / Danses macabres) dans les églises rurales danoises et suédoises aux XIVᵉ et XVᵉ siècles.\nL'évaluation quantitative critique par les livres terriers et obituaires (Ole Jørgen Benedictow et Det nordiske ødegårdsprosjekt) : En l'absence de recensements fiscaux complets antérieurs à 1350, les médiévistes scandinaves (Ole Jørgen Benedictow, The Black Death 1346–1353: The Complete History, 2004 ; Niels Hybel ; Janken Myrdal) ont croisé les obituaires des chapitres cathédraux (notamment le Liber daticus Lundensis à Lund et les obituaires de Roskilde et Ribe, qui enregistrent un pic brutal de décès de chanoines en 1350), les registres fonciers ecclésiastiques de la fin du XIVᵉ siècle (tels le Livre terrier de l'évêque de Roskilde de 1370 et le Röde Bok de l'évêque d'Oslo Eystein Aslaksson) et les actes de donation pieuse (själagåvor) : ces sources établissent avec certitude que l'année 1350 fut l'année de la mortalité maximale en Suède et au Danemark, avec un taux de perte démographique globale estimé entre 35 % et 50 %.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/N%C3%B8rre_Alslev_kirke_-_Totentanz_K%C3%B6nig_und_Bischof.jpg/1280px-N%C3%B8rre_Alslev_kirke_-_Totentanz_K%C3%B6nig_und_Bischof.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "themes": [
+      "catastrophe",
+      "economie",
+      "societe"
+    ],
+    "legende": "fresque murale médiévale figurant la « Danse macabre » (Dødedansen, peinte vers 1480 dans l'église de Nørre Alslev sur l'île de Falster, Danemark), chef-d'œuvre de l'art mural scandinave tardif directement issu du traumatisme démographique et spirituel de la Peste noire de 1350.",
+    "lat": 59.675,
+    "lng": 14.5209
+  },
+  {
     "id": 780,
     "titre": "Siège de Saint-Jean-d'Angély",
     "date": 1351,
@@ -20202,6 +20433,24 @@
     "legende": "Icône de Palamas du XVe siècle",
     "lat": 41.0064,
     "lng": 28.9759
+  },
+  {
+    "id": 3352,
+    "titre": "Mazovie : les ducs Piast prêtent hommage à Casimir III et rattachent Płock à la Pologne",
+    "date": 1351,
+    "mois": 9,
+    "zones": [
+      "Pologne"
+    ],
+    "type": 4,
+    "description": "Au milieu du XIVᵉ siècle, bien que Casimir III le Grand (Kazimierz III Wielki) eût déjà consolidé la Grande-Pologne, la Petite-Pologne, la Cujavie et conquis la Ruthénie rouge (1340–1349), le vaste duché de Mazovie (Mazowsze) — s'étendant le long de la Vistule moyenne autour de Płock, Varsovie et Czersk — demeurait une principauté autonome gouvernée par une branche collatérale des Piast. Or, en 1329, le duc Venceslas de Płock avait accepté la suzeraineté du roi de Bohême Jean de Luxembourg, créant une dangereuse enclave féodale étrangère au nord de la Pologne, aux portes mêmes de l'État de l'Ordre teutonique.\n\nLa mort sans héritier direct du jeune duc Boleslas III de Płock en août 1351 offre à Casimir III le Grand l'occasion d'accomplir entre 1351 et 1355 un pas décisif vers l'unification territoriale de la Pologne :\n\nL'incorporation de Płock au domaine royal et le premier hommage de 1351 (18 septembre 1351) : Se rendant immédiatement à Płock en septembre 1351, Casimir III réunit la terre de Płock au domaine royal polonais et reçoit l'hommage vassalique des deux cousins du défunt, Siemowit III et Casimir Iᵉʳ de Varsovie, auxquels il inféode les districts de Sochaczew, Gostynin et Rawa (tout en désintéressant financièrement la duchesse mère Élisabeth de Lituanie).\n\nLa consolidation féodale de Kalisz (27 décembre 1355) : Après la mort prématurée du duc Casimir Iᵉʳ de Varsovie en novembre 1355, le duc survivant Siemowit III rassemble sous son autorité l'ensemble des terres mazoviennes. Réuni à Kalisz avec Casimir III le 27 décembre 1355, Siemowit III prête solennellement hommage féodal pour toute la Mazovie au roi et à la Couronne du Royaume de Pologne, obtenant en contrepartie la reconnaissance de ses possessions (ainsi que la jouissance viagère de Płock, qui reviendra définitivement à la Couronne à la mort de Siemowit III en 1381).\n\nLe triomphe du concept de Corona Regni Poloniae : Pour la première fois depuis le démembrement féodal de 1138, la Mazovie est réintégrée juridiquement et politiquement dans l'ensemble polonais — prélude à l'incorporation progressive de ses duchés au domaine royal entre 1462 et 1526.\n\nSur le plan de l'histoire constitutionnelle et territoriale de l'Europe centrale au XIVᵉ siècle, les actes de Płock (1351) et de Kalisz (1355) constituent une application magistrale de la doctrine juridique de la Corona Regni Poloniae (« Couronne du Royaume de Pologne ») élaborée par les juristes cracoviens de Casimir III le Grand. Comme l'ont démontré Jan Dąbrowski, Oskar Halecki, Jerzy Wyrozumski et Paul W. Knoll, en distinguant la personne physique du roi de l'entité souveraine et impérissable de la Couronne, Casimir III obtint que Siemowit III prêtât hommage non seulement à sa personne, mais à la Couronne de Pologne elle-même — garantissant que le lien vassalique survivrait même à l'extinction de la branche royale des Piast en 1370 !\n\nSur le plan géopolitique, le rattachement de Płock et de la Mazovie permettait à la Pologne de contrôler la totalité du cours moyen de la Vistule, d'établir une liaison territoriale directe entre la Grande-Pologne, la Cujavie et la Ruthénie rouge, et de contenir l'expansion méridionale de l'Ordre teutonique en couvrant le flanc nord du royaume.",
+    "image": "",
+    "themes": [
+      "politique",
+      "diplomatie"
+    ],
+    "lat": 52.5353,
+    "lng": 19.7136
   },
   {
     "id": 820,
@@ -22098,6 +22347,43 @@
     "lng": 4.8059
   },
   {
+    "id": 3339,
+    "titre": "Norvège : Haakon VI accède au trône à quinze ans et dissout de fait l'union avec la Suède",
+    "date": 1355,
+    "mois": 8,
+    "zones": [
+      "Scandinavie"
+    ],
+    "type": 4,
+    "description": "Au mois d'août 1355, la première union personnelle qui avait réuni les couronnes de Norvège et de Suède sous le sceptre unique de Magnus Eriksson depuis trente-six ans (1319–1355) prend fin dans les faits. Conformément au compromis dynastique arraché par la haute noblesse norvégienne lors des révoltes des années 1330 et solennellement scellé à Varberg le 15 août 1343, le second fils de Magnus Eriksson et de Blanche de Namur, Håkon VI Magnusson, atteint en août 1355 l'âge de quinze ans et accède au gouvernement personnel du royaume de Norvège.\n\nCe transfert de souveraineté redéfinit les équilibres politiques de toute la péninsule scandinave :\n\nLa restauration d'une royauté résidante et d'une administration autonome en Norvège : Installé à Oslo (où l'office de chancelier royal rattaché à la collégiale Sainte-Marie retrouve toute sa plénitude) et séjournant régulièrement à Bergen et Tønsberg, le jeune roi Håkon VI gouverne en étroite concertation avec les évêques et les grands magnats du Conseil royal norvégien, mettant un terme à l'absentéisme royal qui avait provoqué les soulèvements de 1333 et de 1338–1339.\n\nLe maintien d'apanages norvégiens pour Magnus Eriksson et Blanche de Namur : Tout en cessant d'exercer la régence sur l'ensemble de la Norvège, Magnus Eriksson conserve la jouissance viagère de plusieurs circonscriptions stratégiques du sud-est norvégien (le Borgarsysla autour de Sarpsborg, le Telemark et le Hålogaland / Islande), tandis que la reine Blanche de Namur conserve son douaire de Tønsberg, facilitant les contacts continus entre le père et le fils.\n\nUn allié précieux pour Magnus Eriksson dans les tempêtes suédoises : Loin de provoquer une rupture hostile entre les deux royaumes, le dédoublement dynastique de 1355 dote Magnus Eriksson d'un allié royal fidèle en la personne de son fils cadet Håkon VI — soutien qui se révélera décisif dès l'année suivante lors de la rébellion de son fils aîné Erik XII en Suède (1356–1359) et lors des négociations matrimoniales avec le Danemark (1359–1363).\n\nl'avènement personnel d'Håkon VI Magnusson en août 1355 illustre le succès d'une séparation dynastique négociée permettant de concilier l'autonomie institutionnelle d'un royaume (la Norvège) avec la solidarité familiale de la maison régnante des Folkungar. Comme l'ont démontré Knut Helle, Grethe Authén Blom et Sverre Bagge, la crise démographique dramatique de la Peste noire (1349–1350) — qui avait décimé les rangs de la haute noblesse laïque norvégienne et réduit drastiquement les recettes fiscales de la couronne — rendait d'autant plus nécessaire la présence effective d'un roi propre en Norvège pour maintenir l'autorité monarchique et l'administration judiciaire.\n\nSur le plan géopolitique à plus long terme, l'existence d'un roi de Norvège distinct ouvrit la possibilité d'une alliance matrimoniale directe entre la Norvège et le Danemark (le mariage d'Håkon VI et de Marguerite de Valdemarsdatter en 1363), qui donnera naissance à Olaf IV Håkonsson (1370–1387) puis à l'Union de Kalmar de 1397.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Kong_Haakon_VI_Magnusson_PI_XVII_1.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "themes": [
+      "politique"
+    ],
+    "legende": "Sceau du roi Haakon VI Magnusson de Norvège, basé sur cinq documents, datés de 1358-1376. Texte : « ✠ S[igillum haconis (haqvini ?) dei graci]A REGIS [no]RVEG[ie et swec]IE ». Taille : 65 mm.",
+    "lat": 59.9133,
+    "lng": 10.739
+  },
+  {
+    "id": 3353,
+    "titre": "Buda : Louis d'Anjou garantit les privilèges fiscaux de la noblesse polonaise pour hériter du trône",
+    "date": 1355,
+    "mois": 1,
+    "zones": [
+      "Pologne",
+      "Hongrie"
+    ],
+    "type": 3,
+    "description": "Au début de l'année 1355, alors que le roi Casimir III le Grand n'a toujours pas d'héritier mâle légitime, le roi de Hongrie Louis Iᵉʳ d'Anjou (Lajos I / Ludwik Węgierski, fils de Charles Robert d'Anjou et d'Élisabeth de Pologne) entreprend de consolider juridiquement ses droits sur la succession polonaise reconnus dès 1339 à Visegrád. Jusqu'alors, l'accord successoral de 1339 n'avait été négocié qu'avec le roi Casimir III et un cercle restreint de grands seigneurs de Petite-Pologne : pour devenir irrévocable aux yeux de l'ensemble du royaume — et notamment de la fière noblesse de Grande-Pologne —, il devait être ratifié par les représentants de toute la communauté politique du royaume.\n\nRéuni à Buda avec une délégation solennelle d'ecclésiastiques, de barons, de chevaliers et de bourgeois envoyés par la Pologne, Louis Iᵉʳ d'Anjou promulgue le 24 janvier 1355 un diplôme historique — le Privilège de Buda — qui inaugure l'ère des grands privilèges constitutionnels polonais :\n\nL'immunité fiscale et l'interdiction des impôts extraordinaires : Par l'acte du 24 janvier 1355, Louis Iᵉʳ s'engage solennellement à ne jamais imposer aux habitants du royaume de Pologne de taxes extraordinaires ni de contributions nouvelles au-delà des redevances anciennes fixées par la coutume, reconnaissant ainsi implicitement la nécessité du consentement des États pour toute levée fiscale exceptionnelle.\n\nL'abolition des réquisitions royales (stacje) et l'indemnisation militaire : Le futur souverain renonce à exiger le gîte et l'entretien gratuit de sa cour lors de ses déplacements à travers le royaume (promettant de régler en argent comptant les vivres et fourrages nécessaires) et s'oblige à indemniser intégralement les nobles polonais pour les pertes et rançons subies lors des campagnes militaires menées à l'étranger.\n\nL'acte fondateur du parlementarisme nobiliaire polonais : En échange de ces garanties solennelles, les délégués polonais reconnaissent formellement Louis Iᵉʳ d'Anjou (et sa lignée masculine) comme successeur légitime de Casimir III le Grand. Premier privilège de portée nationale octroyé à l'ensemble de la noblesse polonaise, le Privilège de Buda du 24 janvier 1355 ouvre le cycle des grandes chartes constitutionnelles (Koszyce en 1374, Czerwińsk en 1422, Jedlnia-Cracovie en 1430–1433, Nieszawa en 1454) qui bâtiront la « démocratie nobiliaire » de la szlachta polonaise.\n\nSur le plan de l'histoire constitutionnelle comparée de l'Europe médiévale, le Privilège de Buda du 24 janvier 1355 occupe en Pologne une place analogue à celle de la Magna Carta anglaise (1215), de la Bulle d'Or hongroise d'André II (1222) et de la Joyeuse Entrée brabançonne (1356, promulguée moins d'un an plus tard !). Comme l'ont démontré Stanisław Kutrzeba, Jan Dąbrowski, Juliusz Bardach et Jerzy Wyrozumski, l'événement révèle un mécanisme fondamental de la construction politique de l'Europe centrale au XIVᵉ siècle : chaque fois qu'une dynastie étrangère (ici les Angevins de Hongrie) négociait sa succession auprès des ordres d'un royaume électif ou semi-électif, elle devait monnayer son avènement par des concessions constitutionnelles irréversibles limitant le pouvoir fiscal et militaire de la couronne.\n\nSur le plan social, bien que le diplôme de 1355 mentionne encore les villes aux côtés des prélats et des nobles, il amorce en réalité l'ascension politique décisive de la noblesse (szlachta) comme interlocutrice privilégiée et co-dépositaire de la souveraineté de la Corona Regni Poloniae.\n\nL'articulation juridique entre Buda (1355) et Koszyce (1374) (Jan Dąbrowski et Juliusz Bardach) : Les historiens polonais du droit constitutionnel (Juliusz Bardach, Historia państwa i prawa Polski, tome I, 1964 ; Jan Dąbrowski, Ostatnie lata Ludwika Wielkiego, 1918) soulignent que le Privilège de Buda de 1355 resta d'abord une promesse conditionnelle suspendue à l'avènement effectif de Louis Iᵉʳ (lequel n'eut lieu qu'en novembre 1370, quinze ans plus tard), et qu'il dut être renégocié et considérablement élargi à Koszyce le 17 septembre 1374 (fixant l'impôt foncier symbolique unique à deux gros par manse paysan [łan]) lorsque Louis Iᵉʳ, dépourvu lui aussi de fils, voulut à son tour faire reconnaître les droits successoraux de ses propres filles (Marie et Edwige d'Anjou) sur le trône de Pologne.",
+    "image": "",
+    "themes": [
+      "politique",
+      "diplomatie"
+    ],
+    "lat": 47.498,
+    "lng": 19.0402
+  },
+  {
     "id": 11,
     "titre": "Bataille de Poitiers",
     "date": 1356,
@@ -22824,6 +23110,42 @@
     "lng": 4.4803
   },
   {
+    "id": 3354,
+    "titre": "Prague : Casimir III renonce à la Silésie contre les droits impériaux sur Płock",
+    "date": 1356,
+    "mois": 5,
+    "zones": [
+      "Pologne",
+      "Europe C. & Or."
+    ],
+    "type": 3,
+    "description": "Au printemps 1356, un an après avoir ceint la couronne impériale à Rome et promulgué la célèbre Bulle d'Or à Nuremberg et Metz, l'empereur Charles IV de Luxembourg (également roi de Bohême) accueille au château de Prague le roi de Pologne Casimir III le Grand (Kazimierz III Wielki) afin de régler définitivement le contentieux territorial qui opposait depuis près de trente ans les Piast de Pologne aux Luxemburgiens de Bohême autour de la Silésie et de la Mazovie.\n\nPar les traités solennels conclus à Prague le 1ᵉʳ mai 1356, les deux souverains opèrent un échange territorial et juridique réaliste qui fixe pour des siècles la carte politique de l'Europe centrale :\n\nL'abandon définitif par la Pologne des derniers duchés de Silésie (Świdnica et Jawor) : Alors que le mariage de Charles IV avec Anne de Świdnica en 1353 avait assuré aux Luxemburgiens la succession future du duché de Świdnica-Jawor — dernier bastion indépendant de la Silésie gouverné par le duc piast Bolko II le Petit, allié fidèle de Casimir III —, le roi de Pologne renonce formellement le 1ᵉʳ mai 1356 à toute revendication politique ou successorale sur Świdnica, Jawor et les places frontalières de Byczyna et Kluczbork, entérinant le rattachement complet de la Silésie à la Couronne de Bohême.\n\nLa renonciation de la Bohême à toute suzeraineté sur Płock et la Mazovie : En contrepartie de ce sacrifice en Silésie, l'empereur Charles IV abandonne solennellement tous les droits de suzeraineté féodale sur le duché mazovien de Płock que son père Jean de Luxembourg avait obtenus en 1329, reconnaissant sans réserve la pleine souveraineté de Casimir III et de la Couronne de Pologne sur Płock et l'ensemble de la Mazovie.\n\nLa pacification durable de la frontière occidentale polonaise : Doublé d'une alliance d'amitié entre Cracovie et Prague (qui aboutira en 1363 au quatrième mariage de Charles IV avec la petite-fille de Casimir III, Élisabeth de Poméranie), l'accord du 1ᵉʳ mai 1356 offre à la Pologne la paix sur tout son flanc occidental et dessine la frontière polono-silésienne la plus stable de toute l'histoire d'Europe centrale.\n\nSur le plan de la diplomatie et de la stratégie géopolitique au XIVᵉ siècle, l'accord de Prague du 1ᵉʳ mai 1356 illustre le réalisme d'État de Casimir III le Grand et le triomphe de sa réorientation stratégique vers l'Est. Comme l'ont démontré Oskar Halecki, Jan Dąbrowski, Jerzy Wyrozumski et Paul W. Knoll, conscient que la Silésie — économiquement prospère, fortement germanisée et solidement intégrée au réseau féodal de Bohême — ne pouvait plus être reconquise militairement contre la puissance du Saint-Empire de Charles IV, Casimir III choisit de liquider un contentieux sans issue à l'ouest afin de verrouiller l'unité du bassin de la Vistule (Mazovie-Płock) et de concentrer ses forces sur l'intégration de la Ruthénie rouge (Galicie-Volhynie) et la défense face à l'Ordre teutonique.\n\nSur le plan des relations impériales, cet accord consacra également le respect scrupuleux de la pleine indépendance souveraine du royaume de Pologne vis-à-vis du Saint-Empire : jamais Charles IV n'exigea d'hommage féodal de Casimir III pour son royaume, traitant le souverain polonais en égal lors de leur rencontre de Prague.\n\nL'évaluation historiographique du « sacrifice de la Silésie » (Jerzy Wyrozumski et Roman Grodecki) : Alors que l'historiographie romantique polonaise du XIXᵉ siècle reprochait parfois à Casimir III d'avoir « abandonné » la Silésie par les traités de 1335, 1348 et 1356, les historiens médiévistes contemporains (Jerzy Wyrozumski, Kazimierz Wielki, 1982 ; Tomasz Jurek ; Paul W. Knoll) soulignent que Casimir III ne fit qu'entériner juridiquement une perte déjà consommée sous son père en 1327–1329, tout en obtenant en retour la reconnaissance internationale indiscutable du rattachement vital de Płock et de la Mazovie au cœur du royaume.",
+    "image": "",
+    "themes": [
+      "politique",
+      "diplomatie"
+    ],
+    "lat": 50.5687,
+    "lng": 19.2344
+  },
+  {
+    "id": 3355,
+    "titre": "Cracovie : Casimir III crée une Cour suprême pour couper les villes polonaises de Magdebourg",
+    "date": 1356,
+    "mois": 10,
+    "zones": [
+      "Pologne"
+    ],
+    "type": 4,
+    "description": "Au cours des XIIIᵉ et XIVᵉ siècles, l'essor économique de la Pologne s'était accompagné de l'octroi massif aux villes et aux villages nouvellement colonisés de franchises municipales modelées sur le droit de Magdebourg (ius Magdeburgense / droit allemand). Mais cette autonomie juridique s'accompagnait d'une anomalie politique majeure aux yeux d'un État souverain : les tribunaux municipaux polonais continuaient de recourir en appel ou en consultation juridique (ortyle) auprès de l'échevinage étranger de Magdebourg, situé en Saxe au cœur du Saint-Empire — entraînant des frais considérables, des délais interminables et une dépendance judiciaire extérieure incompatible avec la souveraineté de la Couronne du Royaume de Pologne.\n\nLe 5 octobre 1356, au château royal du Wawel à Cracovie, le roi Casimir III le Grand (Kazimierz III Wielki) met un terme définitif à cette tutelle judiciaire extérieure par une réforme institutionnelle de premier plan :\n\nL'interdiction des appels à Magdebourg et hors du royaume : Par son ordonnance du 5 octobre 1356, Casimir III défend formellement aux bourgeois, échevins et maires des villes et villages de droit allemand de porter leurs appels ou demandes d'avis juridiques devant la cour de Magdebourg ou toute autre juridiction étrangère.\n\nLa création de la Cour suprême du droit allemand au château de Cracovie : Pour remplacer l'instance étrangère sans supprimer le droit de Magdebourg lui-même — auquel les villes polonaises étaient profondément attachées —, le souverain institue au château du Wawel à Cracovie la Cour suprême du droit allemand (Ius supremum Magdeburgense castri Cracoviensis), composée d'un juge président nommé par le roi et de sept assesseurs recrutés parmi les maires et juristes expérimentés des villes royales de Petite-Pologne.\n\nL'institution du Tribunal royal des Six Villes (Sąd Sześciu Miast) : Au sommet de l'édifice judiciaire urbain, l'ordonnance crée une juridiction d'appel ultime composée de deux commissaires délégués par chacune des six principales villes royales de Petite-Pologne (Cracovie, Kazimierz, Wieliczka, Bochnia, Olkusz et Nowy Sącz), assurant aux cités polonaises une justice rapide, experte et entièrement intégrée dans la souveraineté du royaume.\n\nSur le plan de l'histoire du droit et de la construction de l'État souverain en Europe centrale au XIVᵉ siècle, la réforme judiciaire du 5 octobre 1356 est l'un des chefs-d'œuvre administratifs de Casimir III le Grand (aux côtés des Statuts de Wiślica et de Piotrków unifiant le droit terrien polonais et de la fondation de l'Université de Cracovie en 1364). Comme l'ont démontré Stanisław Kutrzeba, Juliusz Bardach, Jerzy Wyrozumski et Paul W. Knoll, Casimir III accomplit ici une « nationalisation » institutionnelle sans heurts du droit urbain allemand : au lieu d'abolir le droit de Magdebourg (ce qui eût ruiné le commerce et provoqué la révolte des villes), il en rapatriait l'instance suprême d'interprétation et d'appel au cœur même de la résidence royale du Wawel, coupant tout lien de subordination juridique envers l'Empire.\n\nSur le plan juridique et doctrinal, cette institution favorisa également la compilation et la rédaction de recueils officiels de jurisprudence (ortyle magdeburskie) en latin et en polonais au sein de la Cour suprême du château de Cracovie, contribuant à l'harmonisation du droit urbain dans toute la Pologne.",
+    "image": "",
+    "themes": [
+      "politique"
+    ],
+    "lat": 50.0469,
+    "lng": 19.9972
+  },
+  {
     "id": 286,
     "titre": "Pierre Ier de Portugal, dit « le Cruel »",
     "date": 1357,
@@ -23350,6 +23672,25 @@
     "legende": "tombeau gothique monumental de Doña Inês de Castro dans le transept de l'abbaye cistercienne de Santa Maria de Alcobaça (Portugal), figurant son gisant couronné soutenu par des anges au-dessus d'un coffre historié de scènes christologiques et du Jugement dernier.",
     "lat": 39.5519,
     "lng": -8.9763
+  },
+  {
+    "id": 3340,
+    "titre": "Suède : le traité de Jönköping partage le royaume entre Magnus Eriksson et son fils rebelle Erik XII",
+    "date": 1357,
+    "mois": 4,
+    "zones": [
+      "Scandinavie"
+    ],
+    "type": 4,
+    "description": "Au printemps 1357, la monarchie suédoise de Magnus Eriksson vacille sous les coups d'une révolte nobiliaire et dynastique d'une ampleur comparable à celle qui avait déchiré le royaume un demi-siècle plus tôt sous Birger Magnusson. Irrités par la pression fiscale accrue au lendemain de la Peste noire, par l'échec coûteux des expéditions militaires contre Novgorod et surtout par la faveur insolente accordée par Magnus Eriksson et la reine Blanche de Namur au jeune seigneur Bengt Algotsson (élevé au rang inédit de duc de Finlande et de Halland au mépris des magnats du riksråd), les grands seigneurs et évêques suédois s'étaient soulevés en octobre 1356 autour du fils aîné du roi, Erik XII Magnusson (âgé de dix-sept ans).\n\nAprès six mois de guerre civile et d'intervention des princes d'Allemagne du Nord (notamment le duc Albert II de Mecklembourg, beau-frère de Magnus Eriksson, qui appuie secrètement la révolte pour étendre son influence en Scandinavie), le roi Magnus Eriksson est contraint de signer le 28 avril 1357 le traité de Jönköping :\n\nLe partage territorial du royaume de Suède entre le père et le fils : Par le traité du 28 avril 1357, Magnus Eriksson accepte de partager l'exercice de la royauté et le territoire du royaume avec son fils Erik XII. Celui-ci reçoit la souveraineté pleine et entière sur les provinces les plus riches et les plus peuplées : la Scanie, le Blekinge, le Halland méridional, le Småland, l'Östergötland, l'île de Gotland et toute la Finlande (Österland).\n\nL'isolement territorial de Magnus Eriksson : Le roi Magnus ne conserve plus sous son autorité directe que le Svealand (autour d'Uppsala et de Stockholm — qu'Erik XII lui disputera encore dès novembre 1357), la façade occidentale (Västergötland, Dalsland, Värmland, Halland septentrional) et l'île d'Öland, se voyant en outre contraint d'abandonner son favori Bengt Algotsson (exilé et assassiné en Scanie en 1360).\n\nLe tournant géopolitique vers le Danemark : Incapable d'accepter cette mise sous tutelle, Magnus Eriksson cherche aussitôt un contrepoids extérieur auprès de son ancien rival le roi de Danemark Valdemar IV Atterdag, amorçant le renversement d'alliances de 1359 qui coûtera à la Suède la perte de la Scanie en 1360.\n\nle traité de Jönköping du 28 avril 1357 révèle la fragilité structurelle de la monarchie des Folkungar face à une coalition unissant l'aristocratie parlementaire (riksråd), l'épiscopat et un prince héritier ambitieux. Comme l'ont démontré Michael Nordberg, Herman Schück et Thomas Lindkvist, en prenant prétexte de la faveur scandaleuse accordée à Bengt Algotsson et de l'excommunication pontificale du roi, les grands magnats suédois (parmi lesquels Nils Turesson, Karl Ulfsson et les proches de sainte Brigitte de Suède) imposèrent en fait une nouvelle capitulation aristocratique qui réduisit à néant les efforts de centralisation monarchique menés par Magnus Eriksson depuis les années 1330.\n\nSur le plan géopolitique baltique, le traité de Jönköping marqua également l'entrée décisive de la maison ducale de Mecklembourg (Albert II de Mecklembourg) dans les affaires intérieures suédoises, préparant directement la déposition de Magnus Eriksson et l'élection d'Albert de Mecklembourg sur le trône de Suède en 1363–1364.\n\nLa déconstruction historiographique de la légende noire autour de Bengt Algotsson et de Blanche de Namur (Michael Nordberg) : Les écrits polémiques contemporains issus de l'opposition aristocratique — notamment le célèbre pamphlet politique Libellus de Magno Erici rege rédigé vers 1365–1370 dans l'entourage de sainte Brigitte de Suède — accusaient Magnus Eriksson d'homosexualité avec son favori Bengt Algotsson et prétendaient que la reine Blanche de Namur avait empoisonné son propre fils Erik XII et sa bru Béatrice de Bavière en juin 1359. L'historien Michael Nordberg (I kung Magnus tid, 1995) a démontré le caractère purement propagandiste de ces accusations, établissant que Bengt Algotsson était un administrateur loyal issu de la haute noblesse du Västergötland utilisé par le roi pour contrebalancer le riksråd, et qu'Erik XII et Béatrice succombèrent en juin 1359 à la résurgence de l'épidémie de peste qui frappait alors la Suède méridionale.",
+    "image": "",
+    "themes": [
+      "diplomatie",
+      "politique",
+      "revolte"
+    ],
+    "lat": 59.3251,
+    "lng": 18.0711
   },
   {
     "id": 10,
@@ -24375,6 +24716,24 @@
     "lng": 4.2697
   },
   {
+    "id": 3341,
+    "titre": "Copenhague : Haakon VI de Norvège et Marguerite de Danemark fiancés, prélude à l'Union de Kalmar",
+    "date": 1359,
+    "mois": 1,
+    "zones": [
+      "Scandinavie"
+    ],
+    "type": 3,
+    "description": "Au début de l'année 1359, le désir désespéré de Magnus Eriksson de briser l'encerclement politique que lui imposaient son fils rebelle Erik XII et la noblesse suédoise donne naissance à une alliance matrimoniale qui allait bouleverser le destin de toute l'Europe du Nord pendant plus d'un siècle. Se tournant vers le redoutable souverain du Danemark, Valdemar IV Atterdag, Magnus Eriksson, la reine Blanche de Namur et leur fils cadet le roi Håkon VI de Norvège se rendent à Copenhague pour y négocier un pacte dynastique et militaire.\n\nLes accords conclus à Copenhague au début de 1359 scellent le rapprochement des deux maisons royales scandinaves :\n\nLes fiançailles d'Håkon VI de Norvège et de Marguerite de Danemark (1359) : Le jeune roi de Norvège Håkon VI Magnusson (âgé de dix-huit ans) est solennellement fiancé à la fille cadette de Valdemar IV Atterdag, la princesse Marguerite de Danemark (âgée de seulement six ans). Cette union destinait l'héritière potentielle du Danemark au souverain régnant de Norvège — qui demeurait en outre le successeur légitime de son père Magnus Eriksson en Suède.\n\nLe prix territorial exigé par Valdemar IV Atterdag : En échange de son engagement à soutenir militairement Magnus Eriksson contre son fils Erik XII et les magnats suédois, Valdemar IV obtient la promesse de la rétrocession de la forteresse clé d'Helsingborg, verrou du détroit de l'Øresund et porte d'entrée de la Scanie (province danoise cédée à la Suède en 1332).\n\nLe socle dynastique de la future Union de Kalmar (1397) : Bien que la mort inopinée d'Erik XII en juin 1359 et la reconquête militaire de la Scanie et de Gotland par Valdemar IV en 1360–1361 aient failli faire capoter le projet, le pacte de 1359 finit par s'accomplir lors des noces célébrées à Copenhague le 9 avril 1363. Devenu le pivot de la politique nordique, le couple formé par Håkon VI et Marguerite Iʳᵉ engendrera Olaf (roi de Danemark en 1376 et de Norvège en 1380) et fournira à Marguerite la légitimité dynastique nécessaire pour fonder l'Union de Kalmar unissant le Danemark, la Norvège et la Suède en 1397.\nles fiançailles de Copenhague de 1359 représentent le véritable acte de naissance diplomatique de l'Union de Kalmar (1397) et le tournant décisif qui mit fin à quarante ans d'hégémonie suédoise dans l'espace nordique. Comme l'ont démontré Kai Hørby, Aksel E. Christensen, Michael Nordberg et Vivian Etting, en acceptant d'ouvrir la porte du Kattegat et de la Scanie à Valdemar IV Atterdag pour sauver son trône suédois face à ses propres magnats, Magnus Eriksson permit au roi de Danemark de reprendre l'initiative stratégique en mer Baltique et de placer sa fille Marguerite au cœur de la succession des trois royaumes scandinaves.\n\nSur le plan biographique et institutionnel, cet accord détermina toute la formation politique de Marguerite Iʳᵉ de Danemark (1353–1412) : mariée à dix ans en 1363 et élevée en Norvège à Akershus sous la direction de Märta Ulfsdotter (fille de sainte Brigitte de Suède), la jeune reine acquit une maîtrise parfaite des rouages politiques des trois couronnes nordiques.",
+    "image": "",
+    "themes": [
+      "politique",
+      "diplomatie"
+    ],
+    "lat": 55.6867,
+    "lng": 12.5701
+  },
+  {
     "id": 1283,
     "titre": "Europe en 1360",
     "date": 1360,
@@ -25017,7 +25376,7 @@
       "Scandinavie"
     ],
     "type": 3,
-    "description": "22 juillet : Le roi danois Waldemar IV Atterdag débarque sur l' île suédoise de Gotland 27 juillet : les troupes danoises de Valdemar Attertag, victorieuses à la Bataille de Visby sur les Suédois, s’emparent de Gotland puis d’Öland. Menacée, la Ligue Hanséatique se mobilise contre le Danemark (fin en 1370)\n\nLe 27 juillet, Waldemar IV et ses chevaliers défont une armée de la population locale à Gotland, aux abords des remparts de Visby, dont les portes restent closes. L'importante ville commerçante de Visby est prise après la bataille. Les cités wendes, qui avaient soutenu Waldemar l'année précédente lors de la conquête de la Scanie sur la Suède, perçoivent cette conquête comme une menace pour leurs échanges commerciaux. La bataille déclenche ainsi la Première Guerre de Waldemar entre la Ligue hanséatique et le Danemark, qui durera jusqu'en 1370.\n\nCependant, la réaction des cités hanséatiques n'est pas unanime.",
+    "description": "22 juillet : Le roi danois Valdemar IV Atterdagg débarque sur l' île suédoise de Gotland 27 juillet : les troupes danoises de Valdemar IV Atterdag, victorieuses à la Bataille de Visby sur les Suédois, s’emparent de Gotland puis d’Öland. Menacée, la Ligue Hanséatique se mobilise contre le Danemark (fin en 1370)\n\nLe 27 juillet, Valdemar IV Atterdag et ses chevaliers défont une armée de la population locale à Gotland, aux abords des remparts de Visby, dont les portes restent closes. L'importante ville commerçante de Visby est prise après la bataille. Les cités wendes, qui avaient soutenu Valdemar IV l'année précédente lors de la conquête de la Scanie sur la Suède, perçoivent cette conquête comme une menace pour leurs échanges commerciaux. La bataille déclenche ainsi la Première Guerre de Valdemar entre la Ligue hanséatique et le Danemark, qui durera jusqu'en 1370.\n\nCependant, la réaction des cités hanséatiques n'est pas unanime.",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Valdemar_Atterdag_brandskattar_Visby_%281882%29.jpg/1920px-Valdemar_Atterdag_brandskattar_Visby_%281882%29.jpg",
     "themes": [
       "guerre"
@@ -25594,7 +25953,7 @@
       "Scandinavie"
     ],
     "type": 5,
-    "description": "16 janvier violente tempête en mer du Nord, causant au moins 25 000 morts (Grote Mandrenke)\n\nDu 15 au 17 janvier : La tempête d'une ampleur sans précédent, probablement la plus violente jamais enregistrée en mer du Nord, atteignit son paroxysme le 16 janvier, jour de la Saint-Marcellus, avec une montée des eaux d'environ 2,5 mètres au-dessus des digues de la Frise du Nord. La ville de Rungholt fut submergée. Le district d'Utholm se retrouva isolé du continent et devint une île. Lors de cette catastrophe, connue sous le nom de seconde inondation de Marcellus ou Grote Mandrenke, l' estuaire du Dollart s'effondra, Sylt devint une île et l'île de Buise se disloqua.\n\nLes chroniques estiment le nombre de victimes à près de 200 000.\n\nLa seconde inondation de Marcellus, également connue sous le nom de Mandrankels, Grote Madetuen ou Grote Mandrenke (« grande noyade des hommes »), désigne une crue dévastatrice survenue au XIVe siècle sur la côte de la mer du Nord, de la Frise orientale à la Frise septentrionale. Selon des récits postérieurs, elle débuta le 15 janvier 1362, atteignit son apogée le 16 janvier – jour de la fête de Marcelli Pontificis, le pape canonisé Marcellus Ier, qui lui donna son nom – et ne se retira que le 17 janvier.\n\nLes îles de Frise septentrionale auraient été ravagées par cette inondation. Environ 100 000 hectares de terres, dont de nombreuses terres agricoles fertiles, furent engloutis. Selon la tradition, des dizaines de milliers de personnes périrent entre l’Elbe et Ribe. Rungholt, alors le plus important centre commercial du Nord, fut engloutie.\n\nLa formation des baies de Dollart, de Leybucht et de Jade a été associée à cette date. Des sources contemporaines en Angleterre, aux Pays-Bas et à Brême font exclusivement état d'une tempête venue de l'ouest, du sud-ouest et du sud, qui aurait épargné la côte sud de la mer du Nord.\n\nCependant, dans les recherches côtières allemandes du XXe siècle, la marée de tempête occupe une place centrale depuis Carl Woebcken, étant tenue pour responsable d'une grande partie des pertes de terres à la fin du Moyen Âge. La chercheuse côtière néerlandaise Elisabeth Gottschalk était, du moins pour les Pays-Bas, « extrêmement sceptique, [car] elle n'a trouvé aucune source contemporaine faisant autorité » qui fournisse des preuves de l'impact massif de cette marée de tempête.\n\nLa seconde inondation de la Saint Marcel aussi appelée Grote Mandrenke (la grande noyade) en Allemagne et au Danemark eut lieu les 15 et 16 janvier 1362. Elle frappa les régions sud de la mer du Nord.\n\nAprès la submersion de l'île de Rungholt lors de la seconde inondation de Marcellus (voir ci -dessous), de nombreux pêcheurs et agriculteurs déplacés s'unirent pour survivre. Les redoutables et semant la terreur, les Wogemänner (Hommes-Wogs), menèrent des raids et des attaques contre les petites fermes et abordèrent les navires marchands, afin de récupérer ce que le « Blanke Hans » (une tempête dévastatrice) leur avait pris. À cette fin, ils s'installèrent dans le village de Westerhever et y construisirent un village fortifié, le Wogemannsburg, dans un lieu difficile d'accès.\n\nLe chroniqueur allemand Anton Heimreich (de) a écrit que l'eau dans le Schleswig-Holstein est passée à plus de quatre coudées (environ 2,4 mètres) au-dessus des barrages et des digues. Dans la cathédrale de Ribe, le niveau de l'eau est indiqué sur un mur.\n\nLa ville de Rungholt et sept autres paroisses ont disparu dans les flots et plus de 7 600 personnes se sont noyées. La côte allemande a été modifiée, l'île Nordstrand s'est scindée en trois, la baie Leybucht s'est formée.\n\nAux Pays-Bas, les effets ont été aussi désastreux. Des digues se sont rompues et de grandes étendues ont été inondées.\n\nL'Angleterre semble avoir subi moins de dégâts, aucune source connue n'en fait mention.\n\nLe nombre total de victimes n'est pas connu. Les estimations vont de 25 000 à 40 000. Certaines sources parlent de 100 000 victimes, mais cela est probablement exagéré.",
+    "description": "Du 15 au 17 janvier : La tempête d'une ampleur sans précédent, probablement la plus violente jamais enregistrée en mer du Nord, atteignit son paroxysme le 16 janvier, jour de la Saint-Marcellus, avec une montée des eaux d'environ 2,5 mètres au-dessus des digues de la Frise du Nord. La ville de Rungholt fut submergée. Le district d'Utholm se retrouva isolé du continent et devint une île. Lors de cette catastrophe, connue sous le nom de seconde inondation de Marcellus ou Grote Mandrenke, l' estuaire du Dollart s'effondra, Sylt devint une île et l'île de Buise se disloqua.\n\nLes chroniques estiment le nombre de victimes à près de 200 000.\n\nLa seconde inondation de Marcellus, également connue sous le nom de Mandrankels, Grote Madetuen ou Grote Mandrenke (« grande noyade des hommes »), désigne une crue dévastatrice survenue au XIVe siècle sur la côte de la mer du Nord, de la Frise orientale à la Frise septentrionale. Selon des récits postérieurs, elle débuta le 15 janvier 1362, atteignit son apogée le 16 janvier – jour de la fête de Marcelli Pontificis, le pape canonisé Marcellus Ier, qui lui donna son nom – et ne se retira que le 17 janvier.\n\nLes îles de Frise septentrionale auraient été ravagées par cette inondation. Environ 100 000 hectares de terres, dont de nombreuses terres agricoles fertiles, furent engloutis. Selon la tradition, des dizaines de milliers de personnes périrent entre l’Elbe et Ribe. Rungholt, alors le plus important centre commercial du Nord, fut engloutie.\n\nLa formation des baies de Dollart, de Leybucht et de Jade a été associée à cette date. Des sources contemporaines en Angleterre, aux Pays-Bas et à Brême font exclusivement état d'une tempête venue de l'ouest, du sud-ouest et du sud, qui aurait épargné la côte sud de la mer du Nord.\n\nCependant, dans les recherches côtières allemandes du XXe siècle, la marée de tempête occupe une place centrale depuis Carl Woebcken, étant tenue pour responsable d'une grande partie des pertes de terres à la fin du Moyen Âge. La chercheuse côtière néerlandaise Elisabeth Gottschalk était, du moins pour les Pays-Bas, « extrêmement sceptique, [car] elle n'a trouvé aucune source contemporaine faisant autorité » qui fournisse des preuves de l'impact massif de cette marée de tempête.\n\nLa seconde inondation de la Saint Marcel aussi appelée Grote Mandrenke (la grande noyade) en Allemagne et au Danemark eut lieu les 15 et 16 janvier 1362. Elle frappa les régions sud de la mer du Nord.\n\nAprès la submersion de l'île de Rungholt lors de la seconde inondation de Marcellus (voir ci -dessous), de nombreux pêcheurs et agriculteurs déplacés s'unirent pour survivre. Les redoutables et semant la terreur, les Wogemänner (Hommes-Wogs), menèrent des raids et des attaques contre les petites fermes et abordèrent les navires marchands, afin de récupérer ce que le « Blanke Hans » (une tempête dévastatrice) leur avait pris. À cette fin, ils s'installèrent dans le village de Westerhever et y construisirent un village fortifié, le Wogemannsburg, dans un lieu difficile d'accès.\n\nLe chroniqueur allemand Anton Heimreich (de) a écrit que l'eau dans le Schleswig-Holstein est passée à plus de quatre coudées (environ 2,4 mètres) au-dessus des barrages et des digues. Dans la cathédrale de Ribe, le niveau de l'eau est indiqué sur un mur.\n\nLa ville de Rungholt et sept autres paroisses ont disparu dans les flots et plus de 7 600 personnes se sont noyées. La côte allemande a été modifiée, l'île Nordstrand s'est scindée en trois, la baie Leybucht s'est formée.\n\nAux Pays-Bas, les effets ont été aussi désastreux. Des digues se sont rompues et de grandes étendues ont été inondées.\n\nL'Angleterre semble avoir subi moins de dégâts, aucune source connue n'en fait mention.\n\nLe nombre total de victimes n'est pas connu. Les estimations vont de 25 000 à 40 000. Certaines sources parlent de 100 000 victimes, mais cela est probablement exagéré.",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/JBAM_068.JPG/1280px-JBAM_068.JPG",
     "themes": [
       "catastrophe"
@@ -25625,7 +25984,7 @@
   },
   {
     "id": 1098,
-    "titre": "La flotte  de la Hanse attaque Copenhague mais est détruite à Helsingborg par Valdemar Atterdag",
+    "titre": "La flotte de la Hanse attaque Copenhague mais est détruite à Helsingborg par Valdemar Atterdag",
     "date": 1362,
     "mois": 4,
     "zones": [
@@ -26133,24 +26492,6 @@
     "lng": 8.93
   },
   {
-    "id": 1118,
-    "titre": "Union Suède Danemark contre la Hanse",
-    "date": 1363,
-    "mois": 4,
-    "zones": [
-      "St Empire",
-      "Scandinavie"
-    ],
-    "type": 2,
-    "description": "9 avril : les rois de Suède Magnus IV et Haakon VI s’allient contre la Hanse avec Valdemar IV de Danemark. Le mariage d’Haakon avec Margrethe de Danemark est célébré",
-    "image": "",
-    "themes": [
-      "diplomatie"
-    ],
-    "lat": 56.1054,
-    "lng": 12.2336
-  },
-  {
     "id": 1119,
     "titre": "Venceslas roi de Bohême à l'âge de 2 ans",
     "date": 1363,
@@ -26206,23 +26547,6 @@
     "legende": "Philippe le Hardi (1342-1404).Catalogue des peintures du musée de Lille 16e siècle",
     "lat": 49.245,
     "lng": 3.8679
-  },
-  {
-    "id": 1123,
-    "titre": "Albert de Mecklembourg élu roi de Suède",
-    "date": 1363,
-    "mois": 11,
-    "zones": [
-      "Scandinavie"
-    ],
-    "type": 4,
-    "description": "30 novembre : Les rois conjoints Magnus Eriksson et Haakon Magnusson de Suède sont tous deux déposés par des nobles, qui élisent à la place le neveu de Magnus, Albrekt de Mecklembourg, comme nouveau roi de Suède.\n\nUne guerre civile éclate entre ses partisans et ceux de son prédécesseur, Magnus Eriksson .",
-    "image": "",
-    "themes": [
-      "politique"
-    ],
-    "lat": 57.3911,
-    "lng": 13.4936
   },
   {
     "id": 1124,
@@ -26524,6 +26848,28 @@
     "legende": "Jacques, roi titulaire de Majorque, roi de Naples • peints aux XVIe ou XVIIe siècles. Palais royal de l'Almudaina à Palma",
     "lat": 40.8359,
     "lng": 14.2488
+  },
+  {
+    "id": 1728,
+    "titre": "Albert de Mecklembourg, roi de Suède",
+    "date": 1363,
+    "mois": 2,
+    "date_fin": 1389,
+    "mois_fin": 2,
+    "zones": [
+      "St Empire",
+      "Scandinavie"
+    ],
+    "type": 1,
+    "description": "La guerre de la Hanse et du Danemark recompose tout l'échiquier balte. En Suède, le roi Magnus IV, impopulaire auprès de la noblesse, est contesté.\n\nL'événement. En 1363, des membres du Conseil aristocratique suédois, bannis après une révolte contre Magnus, gagnent la cour de Mecklembourg et y sollicitent une intervention. Albert de Mecklembourg lance alors une invasion de la Suède, soutenu par plusieurs ducs et comtes allemands et par plusieurs villes hanséatiques ; il est proclamé roi de Suède et couronné le 18 février 1364, aux pierres de Mora. AlchetronAlchetron Conséquences. Magnus IV, déchu, se réfugie en Norvège auprès de son fils Haakon VI ; l'arrivée d'Albert ouvre huit années de guerre civile entre ses partisans et ceux de Magnus.\n\nUn prince allemand ceint désormais la couronne de Suède. Alchetron Portée. L'événement illustre la poussée germanique et hanséatique en Scandinavie au cœur du conflit danois : c'est une pièce maîtresse de la grande lutte balte qui, par-delà, prépare la réaction unioniste de Marguerite de Danemark et l'Union de Kalmar (1397).\n\nAlbert est le second fils du prince Albert II de Mecklembourg (1318-1379) et de son épouse Euphémie, fille du duc Erik Magnusson et sœur du roi Magnus de Suède. Son père a été élevé au rang de duc (Herzog) sur décision de Charles IV de Luxembourg, roi des Romains, en 1348. Par sa mère, Albert est le troisième dans l'ordre de succession au trône de Suède, après les deux fils du roi, Éric XII († 1359) et Håkon VI, proclamé roi de Norvège en 1343. Il est marié en premières noces à la comtesse Richardis de Schwerin († 1377).\nEn 1363, les représentants du conseil suédois (Riksråd), sous la direction du magnat Bo Jonsson Grip, vinrent à la cour du Mecklembourg. Les aristocrates s'étaient élevés contre le règne du roi Magnus Eriksson, après que son fils Håkon avait épousé Marguerite, fille du roi Valdemar IV de Danemark. À la demande des nobles, Albert III, soutenu par son père et les villes de la Hanse, a commencé une campagne en Suède. Les citoyens de Stockholm et de Calmar se rendraient sans résistance. Après la déposition de son oncle Magnus, Albert est élu roi au trône de Suède le 30 novembre 1363 et les nobles se prosternèrent devant lui aux Pierres de Mora. Dans les régions occidentales cependant, au Värmland, à la Dalécarlie et dans certaines zones du Västergötland, il n'est pas reconnu.\n\nLe nouveau roi, supporté par des nobles familles germaniques comme les Barnekow ou les Moltke, connaît un règne désastreux. Pendant une guerre civile de huit ans, le pouvoir royal s'affaiblit face à la montée en puissance de l'aristocratie dirigée par Bo Jonsson Grip qui assure un gouvernement de fait avec le titre de Drots (principal fonctionnaire de la cour, drossard en français) à partir de 1369; étendant son hégémonie sur un domaine quasi princier qui comprenait la Finlande, de vastes régions du Svealand, la côte entre Stockholm et Calmar ainsi que plusieurs districts d'Östergötland. Magnus Eriksson, capturé dans les combats, reste emprisonné de 1365 à 1371 avant d'être libéré par les forces de son fils Håkon. Il se retira à Bergen en Norvège où il meurt en 1374. Håkon continue de régner en Norvège jusqu'à sa mort, survenue en août ou septembre 1380, en conservant également les provinces suédoises de Västergötland, Dalécarlie et Värmland.\nAprès la mort de Bo Jonsson en 1386, Albert cherche à réagir, mais les nobles font appel à la reine Marguerite Ire de Danemark, la veuve d'Håkon de Norvège. Le 24 février 1389, son armée bat Albert et ses cavaliers germaniques à la bataille d'Åsle près de la ville de Falköping en Västergötland. Après six ans de captivité au château de Lindholmen en Scanie, elle le contraint à abdiquer par « la Convention de Lindholm » (Lindholmstraktaten). Marguerite est désormais la souveraine toute-puissante des trois royaumes scandinaves, jetant les bases de l'union de Kalmar.\n\nAlbert se retire alors dans son duché de Mecklembourg, où il règne comme duc Albert III, depuis 1384. Néanmoins, il devait partager le pouvoir à Schwerin avec son neveu Jean IV et son cousin Jean II de Mecklembourg-Stargard. Les tentatives pour rester propriétaire de Gotland avec l'aide des Frères des victuailles ont échoué en 1398, date à laquelle l'île est occupée par l'ordre des chevaliers Teutoniques. En 1408, elle est rendue à Marguerite de Danemark.\n\nAlbert meurt à Gadebusch, le 31 mars 1412, et fut enterré dans l'abbaye de Doberan.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Armoiries_du_Roi_Albert_de_Su%C3%A8de_de_1363-1389.svg/langfr-960px-Armoiries_du_Roi_Albert_de_Su%C3%A8de_de_1363-1389.svg.png?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "themes": [
+      "politique"
+    ],
+    "legende": "Monarques de Suède-Finlande Ducs de Mecklembourg-Schwerin",
+    "lat": 59.8662,
+    "lng": 17.5984,
+    "sources": "https://fr.wikipedia.org/wiki/Albert_de_Su%C3%A8de"
   },
   {
     "id": 142,
@@ -26892,28 +27238,6 @@
     "lng": 4.2225
   },
   {
-    "id": 1728,
-    "titre": "Albert de Mecklembourg, roi de Suède",
-    "date": 1364,
-    "mois": 2,
-    "date_fin": 1389,
-    "mois_fin": 2,
-    "zones": [
-      "St Empire",
-      "Scandinavie"
-    ],
-    "type": 1,
-    "description": "La guerre de la Hanse et du Danemark recompose tout l'échiquier balte. En Suède, le roi Magnus IV, impopulaire auprès de la noblesse, est contesté.\n\nL'événement. En 1363, des membres du Conseil aristocratique suédois, bannis après une révolte contre Magnus, gagnent la cour de Mecklembourg et y sollicitent une intervention. Albert de Mecklembourg lance alors une invasion de la Suède, soutenu par plusieurs ducs et comtes allemands et par plusieurs villes hanséatiques ; il est proclamé roi de Suède et couronné le 18 février 1364, aux pierres de Mora. AlchetronAlchetron Conséquences. Magnus IV, déchu, se réfugie en Norvège auprès de son fils Haakon VI ; l'arrivée d'Albert ouvre huit années de guerre civile entre ses partisans et ceux de Magnus.\n\nUn prince allemand ceint désormais la couronne de Suède. Alchetron Portée. L'événement illustre la poussée germanique et hanséatique en Scandinavie au cœur du conflit danois : c'est une pièce maîtresse de la grande lutte balte qui, par-delà, prépare la réaction unioniste de Marguerite de Danemark et l'Union de Kalmar (1397).\n\nAlbert est le second fils du prince Albert II de Mecklembourg (1318-1379) et de son épouse Euphémie, fille du duc Erik Magnusson et sœur du roi Magnus de Suède. Son père a été élevé au rang de duc (Herzog) sur décision de Charles IV de Luxembourg, roi des Romains, en 1348. Par sa mère, Albert est le troisième dans l'ordre de succession au trône de Suède, après les deux fils du roi, Éric XII († 1359) et Håkon VI, proclamé roi de Norvège en 1343. Il est marié en premières noces à la comtesse Richardis de Schwerin († 1377).\nEn 1363, les représentants du conseil suédois (Riksråd), sous la direction du magnat Bo Jonsson Grip, vinrent à la cour du Mecklembourg. Les aristocrates s'étaient élevés contre le règne du roi Magnus Eriksson, après que son fils Håkon avait épousé Marguerite, fille du roi Valdemar IV de Danemark. À la demande des nobles, Albert III, soutenu par son père et les villes de la Hanse, a commencé une campagne en Suède. Les citoyens de Stockholm et de Calmar se rendraient sans résistance. Après la déposition de son oncle Magnus, Albert est élu roi au trône de Suède le 30 novembre 1363 et les nobles se prosternèrent devant lui aux Pierres de Mora. Dans les régions occidentales cependant, au Värmland, à la Dalécarlie et dans certaines zones du Västergötland, il n'est pas reconnu.\n\nLe nouveau roi, supporté par des nobles familles germaniques comme les Barnekow ou les Moltke, connaît un règne désastreux. Pendant une guerre civile de huit ans, le pouvoir royal s'affaiblit face à la montée en puissance de l'aristocratie dirigée par Bo Jonsson Grip qui assure un gouvernement de fait avec le titre de Drots (principal fonctionnaire de la cour, drossard en français) à partir de 1369; étendant son hégémonie sur un domaine quasi princier qui comprenait la Finlande, de vastes régions du Svealand, la côte entre Stockholm et Calmar ainsi que plusieurs districts d'Östergötland. Magnus Eriksson, capturé dans les combats, reste emprisonné de 1365 à 1371 avant d'être libéré par les forces de son fils Håkon. Il se retira à Bergen en Norvège où il meurt en 1374. Håkon continue de régner en Norvège jusqu'à sa mort, survenue en août ou septembre 1380, en conservant également les provinces suédoises de Västergötland, Dalécarlie et Värmland.\nAprès la mort de Bo Jonsson en 1386, Albert cherche à réagir, mais les nobles font appel à la reine Marguerite Ire de Danemark, la veuve d'Håkon de Norvège. Le 24 février 1389, son armée bat Albert et ses cavaliers germaniques à la bataille d'Åsle près de la ville de Falköping en Västergötland. Après six ans de captivité au château de Lindholmen en Scanie, elle le contraint à abdiquer par « la Convention de Lindholm » (Lindholmstraktaten). Marguerite est désormais la souveraine toute-puissante des trois royaumes scandinaves, jetant les bases de l'union de Kalmar.\n\nAlbert se retire alors dans son duché de Mecklembourg, où il règne comme duc Albert III, depuis 1384. Néanmoins, il devait partager le pouvoir à Schwerin avec son neveu Jean IV et son cousin Jean II de Mecklembourg-Stargard. Les tentatives pour rester propriétaire de Gotland avec l'aide des Frères des victuailles ont échoué en 1398, date à laquelle l'île est occupée par l'ordre des chevaliers Teutoniques. En 1408, elle est rendue à Marguerite de Danemark.\n\nAlbert meurt à Gadebusch, le 31 mars 1412, et fut enterré dans l'abbaye de Doberan.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Armoiries_du_Roi_Albert_de_Su%C3%A8de_de_1363-1389.svg/langfr-960px-Armoiries_du_Roi_Albert_de_Su%C3%A8de_de_1363-1389.svg.png?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "themes": [
-      "politique"
-    ],
-    "legende": "Monarques de Suède-Finlande Ducs de Mecklembourg-Schwerin",
-    "lat": 59.8662,
-    "lng": 17.5984,
-    "sources": "https://fr.wikipedia.org/wiki/Albert_de_Su%C3%A8de"
-  },
-  {
     "id": 3122,
     "titre": "Mort du grand vizir Ibn Tafragin et fin de la dictature hafside",
     "date": 1364,
@@ -27079,25 +27403,6 @@
     ],
     "lat": 59.6356,
     "lng": 17.0779
-  },
-  {
-    "id": 1165,
-    "titre": "Albrecht de Mecklembourg roi de Suède",
-    "date": 1365,
-    "mois": 3,
-    "date_fin": 1389,
-    "zones": [
-      "Scandinavie"
-    ],
-    "type": 1,
-    "description": "Albert III, dit Albert de Mecklembourg (en suédois : Albrekt av Mecklenburg ; en allemand : Albrecht von Mecklenburg), né le 1er janvier 1340 et décédé le 31 mars 1412, est un prince de la maison de Mecklembourg, fils du duc Albert II et d'Euphémie de Suède. Il fut roi de Suède de 1364 à 1389 et duc de Mecklembourg de 1384 jusqu'à sa mort.\n\nEn 1363, les représentants du conseil suédois (Riksråd), sous la direction du magnat Bo Jonsson Grip, vinrent à la cour du Mecklembourg. Les aristocrates s'étaient élevés contre le règne du roi Magnus Eriksson, après que son fils Håkon avait épousé Marguerite, fille du roi Valdemar IV de Danemark. À la demande des nobles, Albert III, soutenu par son père et les villes de la Hanse, a commencé une campagne en Suède. Les citoyens de Stockholm et de Calmar se rendraient sans résistance.\n\nAprès la déposition de son oncle Magnus, Albert est élu roi au trône de Suède le 30 novembre 1363 et les nobles se prosternèrent devant lui aux Pierres de Mora. Dans les régions occidentales cependant, au Värmland, à la Dalécarlie et dans certaines zones du Västergötland, il n'est pas reconnu.\n\nLe nouveau roi, supporté par des nobles familles germaniques comme les Barnekow ou les Moltke, connaît un règne désastreux. Pendant une guerre civile de huit ans, le pouvoir royal s'affaiblit face à la montée en puissance de l'aristocratie dirigée par Bo Jonsson Grip qui assure un gouvernement de fait avec le titre de Drots (principal fonctionnaire de la cour, drossard en français) à partir de 1369; étendant son hégémonie sur un domaine quasi princier qui comprenait la Finlande, de vastes régions du Svealand, la côte entre Stockholm et Calmar ainsi que plusieurs districts d'Östergötland.\n\nMagnus Eriksson, capturé dans les combats, reste emprisonné de 1365 à 1371 avant d'être libéré par les forces de son fils Håkon. Il se retira à Bergen en Norvège où il meurt en 1374. Håkon continue de régner en Norvège jusqu'à sa mort, survenue en août ou septembre 1380, en conservant également les provinces suédoises de Västergötland, Dalécarlie et Värmland.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Albrekt_av_Mecklenburgs_kungliga_sigill_1.jpg",
-    "themes": [
-      "politique"
-    ],
-    "lat": 59.3294,
-    "lng": 18.0687,
-    "geo_auto": true
   },
   {
     "id": 1166,
@@ -30211,6 +30516,23 @@
     "lng": 10.1858
   },
   {
+    "id": 1505,
+    "titre": "Valdemar IV de Danemark meurt sans héritiers",
+    "date": 1370,
+    "mois": 10,
+    "zones": [
+      "Scandinavie"
+    ],
+    "type": 4,
+    "description": "24 octobre : après une série de défaites et de revers, Valdemar IV de Danemark meurt sans héritiers directs. Margrethe Valdemarsdotter exerce la régence de Danemark pour son fils Olav.\n\nIl est inhumé dans l'abbaye de Sorø.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/National_Coat_of_arms_of_Denmark_no_crown.svg/langfr-960px-National_Coat_of_arms_of_Denmark_no_crown.svg.png",
+    "themes": [
+      "politique"
+    ],
+    "lat": 56.0213,
+    "lng": 12.52
+  },
+  {
     "id": 452,
     "titre": "Robert II (roi d'Écosse)",
     "date": 1371,
@@ -32182,23 +32504,6 @@
     "lng": 2.8263
   },
   {
-    "id": 1505,
-    "titre": "Valdemar IV de Danemark meurt sans héritiers",
-    "date": 1374,
-    "mois": 10,
-    "zones": [
-      "Scandinavie"
-    ],
-    "type": 4,
-    "description": "24 octobre : après une série de défaites et de revers, Valdemar IV de Danemark meurt sans héritiers directs. Margrethe Valdemarsdotter exerce la régence de Danemark pour son fils Olav.\n\nIl est inhumé dans l'abbaye de Sorø.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/National_Coat_of_arms_of_Denmark_no_crown.svg/langfr-960px-National_Coat_of_arms_of_Denmark_no_crown.svg.png",
-    "themes": [
-      "politique"
-    ],
-    "lat": 55.4366,
-    "lng": 11.5629
-  },
-  {
     "id": 1515,
     "titre": "Le futur roi Jean Ier de Castille épouse Aliénor d'Aragon .",
     "date": 1374,
@@ -33817,7 +34122,7 @@
       "Scandinavie"
     ],
     "type": 3,
-    "description": "1377 Mort de l'évêque de Gardhar au Groenland. Un évêque est nommé en 1378 par l'archevêque de Norvège mais ne se rend pas au Groenland.\n\nJared Diamond considère que l'ensemble des cinq facteurs qu'il a recensés comme causes de l'effondrement des sociétés ont joué simultanément dans le cas du Groenland : dégradation anthropique de l'environnement, changement climatique, voisins hostiles, défection de partenaires commerciaux amicaux (chute des cours de l'ivoire et de la fourrure d'ours), réponses inadaptées aux autres facteurs. La théorie de Jared Diamond ne fait toutefois pas l'unanimité. Kirsten A. Seaver (no) avait auparavant contesté quelques-uns des points les plus communément admis concernant la disparition des colonies norvégiennes au Groenland.\n\nElle estimait ainsi déjà que la colonie était plus saine que ce que l'on pensait généralement dans les années 1980 et que les colons n'étaient pas simplement morts de faim. Ils auraient plutôt été exterminés lors d'attaques européennes ou de populations locales, ou auraient abandonné leurs colonies pour se rendre soit en Islande, soit au Vinland. L'absence d'effets personnels sur ces sites suggérerait ainsi que les Vikings sont simplement partis. Leur occupation a toutefois duré plus de cinq siècles, c'est-à-dire autant que l'occupation européenne post-colombienne du reste de l'Amérique.\n\n1368 : dernier bateau envoyé par le roi de Norvège, qui coule l'année suivante.\n\n1377 : mort d'Álfur, dernier évêque résident de Gardhar.\n\n1378 Un évêque est nommé en 1378 par l'archevêque de Norvège mais ne se rend pas au Groenland 1379 : les Inuits tuent 18 Norvégiens et capturent une femme et deux enfants.\n\n1380 : la Norvège, et donc le Groenland, passent sous domination danoise.\n\n1389 : un bateau de contrebandiers fait naufrage en revenant du Groenland.\n\n1407 : bûcher d'un sorcier.\n\n1408 : mariage dans l'église de Hvalsey.\n\n1410 : retour direct en Norvège d'un contrebandier du Groenland (le commerce avec le Groenland reste un monopole royal, même si aucun bateau ne l'assure) qui ne signale rien d'anormal.\n\n1418 : dernier denier de saint Pierre connu parvenu à Rome et pillage par « des païens partis des côtes avoisinantes » signalé dans une lettre pontificale controversée de 1448.\n\n1435 : dernier vestige (une robe) daté au radiocarbone.\n\n1484 : plus de 40 matelots viennent chaque année à Bergen, port situé sur la côte occidentale de la Norvège, vendre « des marchandises de prix » du Groenland.\n\n1492 : le pape Alexandre VI nomme le moine bénédictin Matthias évêque, mais on pense qu'il n'y parvint pas.\n\nvers 1500 : dernières tombes au cimetière d'Herjolfsnæs.\n\n1519 : le pape Léon X nomme le 30e et dernier évêque catholique Vincentius Pedersen Kampe, confesseur du roi Christian II de Danemark, mais il n'y parvient pas non plus.",
+    "description": "Mort de l'évêque de Gardhar (Álfur) au Groenland. Un évêque est nommé en 1378 par l'archevêque de Norvège mais ne se rend pas au Groenland.\n\nJared Diamond considère que l'ensemble des cinq facteurs qu'il a recensés comme causes de l'effondrement des sociétés ont joué simultanément dans le cas du Groenland : dégradation anthropique de l'environnement, changement climatique, voisins hostiles, défection de partenaires commerciaux amicaux (chute des cours de l'ivoire et de la fourrure d'ours), réponses inadaptées aux autres facteurs. La théorie de Jared Diamond ne fait toutefois pas l'unanimité. Kirsten A. Seaver (no) avait auparavant contesté quelques-uns des points les plus communément admis concernant la disparition des colonies norvégiennes au Groenland.\n\nElle estimait ainsi déjà que la colonie était plus saine que ce que l'on pensait généralement dans les années 1980 et que les colons n'étaient pas simplement morts de faim. Ils auraient plutôt été exterminés lors d'attaques européennes ou de populations locales, ou auraient abandonné leurs colonies pour se rendre soit en Islande, soit au Vinland. L'absence d'effets personnels sur ces sites suggérerait ainsi que les Vikings sont simplement partis. Leur occupation a toutefois duré plus de cinq siècles, c'est-à-dire autant que l'occupation européenne post-colombienne du reste de l'Amérique.\n\n1368 : dernier bateau envoyé par le roi de Norvège, qui coule l'année suivante.\n\n1377 : mort d'Álfur, dernier évêque résident de Gardhar.\n\n1378 Un évêque est nommé en 1378 par l'archevêque de Norvège mais ne se rend pas au Groenland 1379 : les Inuits tuent 18 Norvégiens et capturent une femme et deux enfants.\n\n1380 : la Norvège, et donc le Groenland, passent sous domination danoise.\n\n1389 : un bateau de contrebandiers fait naufrage en revenant du Groenland.\n\n1407 : bûcher d'un sorcier.\n\n1408 : mariage dans l'église de Hvalsey.\n\n1410 : retour direct en Norvège d'un contrebandier du Groenland (le commerce avec le Groenland reste un monopole royal, même si aucun bateau ne l'assure) qui ne signale rien d'anormal.\n\n1418 : dernier denier de saint Pierre connu parvenu à Rome et pillage par « des païens partis des côtes avoisinantes » signalé dans une lettre pontificale controversée de 1448.\n\n1435 : dernier vestige (une robe) daté au radiocarbone.\n\n1484 : plus de 40 matelots viennent chaque année à Bergen, port situé sur la côte occidentale de la Norvège, vendre « des marchandises de prix » du Groenland.\n\n1492 : le pape Alexandre VI nomme le moine bénédictin Matthias évêque, mais on pense qu'il n'y parvint pas.\n\nvers 1500 : dernières tombes au cimetière d'Herjolfsnæs.\n\n1519 : le pape Léon X nomme le 30e et dernier évêque catholique Vincentius Pedersen Kampe, confesseur du roi Christian II de Danemark, mais il n'y parvient pas non plus.",
     "image": "",
     "themes": [
       "societe",
@@ -41937,26 +42242,6 @@
     "geo_auto": true
   },
   {
-    "id": 1353,
-    "titre": "Marguerite Ire de Danemark, Norvège et Suède",
-    "date": 1389,
-    "mois": 2,
-    "date_fin": 1412,
-    "mois_fin": 10,
-    "zones": [
-      "Scandinavie"
-    ],
-    "type": 2,
-    "description": "Marguerite Ire de Danemark, Norvège et Suède (en danois : Margrete 1 af Danmark, Norge og Sverige), surnommée « la Sémiramis du Nord », née en 1353 à Søborg et morte le 28 octobre 1412. Elle est régente du Danemark à partir de 1375 pour son fils Olaf de Norvège, puis reine de Suède à partir de 1387. Elle est aussi à l'origine de l'union de Kalmar, créée en 1397.\n\nElle est connue en français sous le nom de Marguerite Ire pour la distinguer de la reine Margrethe II, mais ne s'est jamais donnée elle-même le titre de reine de Danemark, à l'exception d'une brève période en 1375. Elle se faisait nommer plutôt Marguerite, fille du roi de Danemark Valdemar, par la grâce de Dieu et héritière de droit du Danemark lorsqu'il fallait faire référence à la régence qu'elle exerçait sur le Danemark. Sinon, elle se faisait appeler simplement Madame la Reine, sans spécifier de quoi elle était la reine.\n\nLe pape Boniface IX l'appelait en revanche reine du Danemark ou reine de Danemark, Norvège et Suède dans sa correspondance.\n\nEn Norvège, elle était connue comme reine (reine-consort dans un premier temps, puis reine douairière) et régente. En Suède, elle était reine douairière et souveraine plénipotentiaire. Lorsqu'elle épousa Håkon VI, en 1363, il était encore co-roi de Suède, et Marguerite était donc sa reine. Ils n'ont jamais renoncé à ce titre, malgré le fait qu'ils se sont fait déposer, notamment grâce au fait qu'ils ont gardé le contrôle sur l'ouest de la Suède jusqu'à la mort d'Håkon VI.\n\nElle est la fille cadette de Valdemar IV, roi de Danemark et de la reine Hedwige de Schleswig. Elle épouse le 9 avril 1363, le roi Håkon VI de Norvège, qui est le plus jeune et le seul fils survivant du roi Magnus Eriksson.\n\nÀ la mort de son père, en 1375, elle fait proclamer son fils Oluf, alors âgé de cinq ans, roi de Danemark sous sa tutelle. Håkon étant mort en 1380, Oluf succède à son père et Marguerite devient également régente de la Norvège. À la mort de son fils en 1387, elle est proclamée reine à vie en Norvège et au Danemark en 1388.\n\nElle donne des preuves de ses qualités de femme d'État en reprenant la possession du duché de Schleswig aux comtes de Holstein, qui en avaient eu la possession absolue pendant une génération, puis en le rendant comme fief en 1386 (accord de Nyborg), mais sous des conditions si contraignantes que la couronne danoise en retire tous les avantages. De plus, par cet accord, la noblesse du Jutland, en rébellion chronique, perd le soutien du Schleswig-Holstein. Marguerite, libérée de toute crainte de révolte au Danemark, peut tourner son attention vers la Suède où des nobles sont déjà en armes contre leur souverain Albert de Mecklembourg.\n\nLors d'une conférence tenue en mars 1388 au château de Dalaborg, les Suédois sont contraints d'accepter toutes les conditions de Marguerite, élue Souveraine de Suède, et s'engagent à accepter le roi qu'elle leur choisira. Le 24 février 1389, son armée menée par Henrik Parow bat Albert, qui avait débarqué du Mecklembourg à Kalmar avec un millier de cavaliers allemands à la bataille d'Åsle.\n\nAprès six ans de captivité au château de Lindholmen en Scanie, elle le contraint à abdiquer par « la Convention de Lindholm » (Lindholmstraktaten). Marguerite est désormais la souveraine toute-puissante des trois royaumes scandinaves, jetant les bases de l'Union de Kalmar qu'elle fera signer huit ans plus tard en 1397, faisant couronner roi son petit-neveu Éric de Poméranie tout en gardant effectivement les rênes du pouvoir jusqu'à sa mort en 1412. L'Union de Kalmar durera un siècle et un quart, n'étant effectivement rompue qu'en 1523 après la révolte du Suédois Gustave Vasa.\n\nToutefois, Stockholm, qui est alors une ville presque entièrement germanique, résiste encore. La crainte de Marguerite conduit les princes du Mecklembourg et les villes wendes à lui apporter leur assistance. La mer du Nord et la mer Baltique fourmillent rapidement de corsaires, les Frères des victuailles chargés de ravitailler Stockholm. La Ligue hanséatique intervient finalement et, lors de l'accord de Lindholm, signé en 1395, Albert est libéré sur la promesse de payer 60 000 marks en trois ans et la Hanse garde Stockholm en gage dans le même temps.\n\nAlbert n'arrivant pas à payer cette rançon dans les temps, la Hanse rend Stockholm à Marguerite en septembre 1398 en échange de privilèges commerciaux.\n\nÉric de Poméranie Son propre fils Oluf étant mort à 16 ans en 1387, elle se retrouve sans héritier direct et se choisit comme successeur Bogislaw, né de l'union de sa nièce avec Warcisław VII de Poméranie : celui-ci prendra le nom d'Éric de Poméranie lorsque ses droits à la couronne de Norvège auront été reconnus. Elle le fait reconnaître par les trois pays : la Norvège en 1389, le Danemark en 1395 et la Suède en 1396. Elle convoque en 1397 à Kalmar une assemblée des représentants de tous ses états qui rédige le célèbre Acte d’union par lequel les royaumes de Danemark, de Norvège et de Suède s’unissent à perpétuité et, le 17 juin, fait couronner Éric roi du Nord.\n\nCette union n'est pas troublée de son vivant.\n\nMort Marguerite meurt soudainement à bord de son bateau dans le port de Flensbourg le 28 octobre 1412. Sa dépouille est inhumée dans un premier temps à l'abbaye de Sorø avant d'être déplacée à Roskilde. Son gisant, réalisé par le sculpteur de Lübeck Johannes Junge, se trouve derrière l'autel de la cathédrale de Roskilde, au Danemark. Elle fait un legs à la cathédrale à la condition que des messes pour le repos de son âme soient dites régulièrement. Ces messes ont cessé au moment de la Réforme mais, encore actuellement, une cloche spécifique sonne deux fois par jour en son souvenir.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Margaret_of_Denmark%2C_Norway_%26_Sweden_%281389%29_effigy_2010_%282%29.jpg",
-    "themes": [
-      "politique"
-    ],
-    "legende": "Détail du portrait du tombeau de la reine Marguerite la Grande de Danemark, de Norvège et de Suède dans la cathédrale de Roskilde",
-    "lat": 59.3294,
-    "lng": 18.0687
-  },
-  {
     "id": 1765,
     "titre": "Chaucer : Les Contes de Canterbury",
     "date": 1389,
@@ -42064,7 +42349,7 @@
   },
   {
     "id": 2103,
-    "titre": "Bataille d'Åsle (Suède). Victoire de Margrethe Valdemarsdotter sur Albrecht de Mecklembourg",
+    "titre": "Bataille d'Åsle (Suède). Victoire de Margrethe Valdemarsdotter sur Albert de Mecklembourg",
     "date": 1389,
     "mois": 2,
     "zones": [
@@ -42372,24 +42657,6 @@
     ],
     "lat": 33.6649,
     "lng": 75.163
-  },
-  {
-    "id": 2126,
-    "titre": "Erik de Poméranie  nouveau roi de Norvège",
-    "date": 1389,
-    "mois": 9,
-    "zones": [
-      "Scandinavie"
-    ],
-    "type": 5,
-    "description": "8 septembre – Erik de Poméranie devient le nouveau roi de Norvège sous le nom de règne d'Erik III après avoir été élu à Trondheim par le Ting , l'assemblée du royaume.\nÉric de Poméranie [ a ] ( vers 1381/1382 – 24 septembre 1459) régna sur l' Union de Kalmar de 1396 à 1439. Il fut d'abord corégent avec sa grand-tante Marguerite Ire jusqu'à la mort de celle-ci en 1412. Éric est connu sous le nom d' Éric III comme roi de Norvège (1389-1442), d'Éric VII comme roi de Danemark (1396-1439) et a été appelé Éric XIII [ b ] comme roi de Suède (1396-1434, 1436-1439). Éric fut finalement déposé des trois royaumes de l'union, mais en 1449, il hérita d'une des parts du duché de Poméranie et le gouverna comme duc jusqu'à sa mort en 1459.  Son épithète de Poméranie était péjorative et visait à insinuer qu'il n'appartenait pas à la Scandinavie .",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Erik_I%2C_1382-1459%2C_hertig_av_Pommern_konung_av_Danmark_Norge_och_Sverige_-_Nationalmuseum_-_15058.tif/lossy-page1-960px-Erik_I%2C_1382-1459%2C_hertig_av_Pommern_konung_av_Danmark_Norge_och_Sverige_-_Nationalmuseum_-_15058.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "themes": [
-      "politique"
-    ],
-    "legende": "Portrait d'un artiste inconnu, Nationalmuseum 1458",
-    "lat": 59.9724,
-    "lng": 10.7757
   },
   {
     "id": 2127,
