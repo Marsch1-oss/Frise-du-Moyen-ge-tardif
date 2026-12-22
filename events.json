@@ -1952,6 +1952,58 @@
     "lng": 12.4829
   },
   {
+    "id": 3437,
+    "titre": "Ala ud-Din Khalji repousse les Mongols de Qutlugh Khwaja devant Delhi",
+    "date": 1303,
+    "mois": 10,
+    "zones": [
+      "Asie centrale",
+      "Inde"
+    ],
+    "type": 4,
+    "description": "Au tournant des XIIIᵉ et XIVᵉ siècles, le sultanat de Delhi doit faire face à la pression récurrente des armées du khanat de Djaghataï (branche mongole d'Asie centrale), qui franchissent l'Indus et ravagent le Pendjab et la plaine indo-gangétique. Après avoir déjà repoussé une incursion mongole à Jaran-Manjur (1297–1298) et remporté une victoire majeure à Kili (1299), le sultan Ala ud-Din Khalji se trouve en position délicate à l'automne 1303 : le gros de ses forces est alors immobilisé dans l'Ouest, d'abord lors de l'expédition vers le Deccan / Warangal ou les campagnes du Rajasthan (notamment le siège de Chittor).\n\nProfitant de cet éloignement stratégique, une puissante armée mongole commandée par Qutlugh Khwaja (fils de Dua Khan) s'avance jusqu'aux abords de Delhi :\n\nL'encerclement de la capitale et le repli dans la citadelle de Siri (1303) : Les forces mongoles coupent les voies d'approvisionnement de la vallée de la Yamuna et contraignent Ala ud-Din Khalji à fortifier et défendre en hâte la nouvelle enceinte de Siri (au nord-est de l'ancien Delhi), refusant dans un premier temps l'affrontement rase campagne préconisé par certains de ses conseillers (notamment Zafar Khan, mort lors de la précédente bataille de Kili en 1299).\n\nLa contre-attaque et le retrait des Mongols : Harcelés par les sorties de la garnison, gênés par les difficultés logistiques et l'usure d'un siège prolongé, les contingents de Qutlugh Khwaja renoncent à forcer les lignes de défense et battent en retraite vers l'Indus, subissant de lourdes pertes sur le chemin du retour.\n\nConsolidation défensive du nord-ouest indien : Cet épisode consacre Siri comme pôle militaire et palatial majeur du sultanat et incite Ala ud-Din Khalji à réorganiser durablement la garde des marches (notamment sous le commandement de Ghazi Malik, futur Ghiyas ud-Din Tughluq).\nLa résistance de 1303 marque le point d'inflexion des grandes invasions djaghataïdes contre le cœur de l'Inde du Nord. Comme l'ont souligné Peter Jackson, Satish Chandra et Hermann Kulke / Dietmar Rothermund, la survie de Delhi face à Qutlugh Khwaja permit au sultanat Khalji de préserver son assise fiscale dans la plaine indo-gangétique et de projeter ensuite ses armées vers le Malwa, le Gujarat et le Deccan.\n\nChronologie et nuances sur les fronts engagés (Peter Jackson) : Si la tradition historiographique associe volontiers l'offensive de Qutlugh Khwaja à l'engagement du sultan au Rajasthan (Chittor en 1303), les historiens modernes rappellent que la chronologie précise des campagnes d'Ala ud-Din Khalji entre 1301 et 1303 (Ranthambore, Chittor, siège de Delhi) a fait l'objet de révisions critiques : la menace mongole de 1303 reste néanmoins l'épreuve défensive la plus grave traversée par la capitale sous son règne.",
+    "image": "",
+    "themes": [
+      "guerre"
+    ],
+    "lat": 28.6665,
+    "lng": 77.217
+  },
+  {
+    "id": 3438,
+    "titre": "Ala ud-Din Khalji réforme la fiscalité et encadre les marchés de Delhi",
+    "date": 1303,
+    "zones": [
+      "Inde"
+    ],
+    "type": 4,
+    "description": "Confronté à la nécessité d'entretenir une armée permanente nombreuse et soldée en numéraire pour résister aux incursions mongoles tout en finançant les expéditions vers l'ouest et le Deccan, Ala ud-Din Khalji met en place un dispositif administratif et économique d'une ampleur exceptionnelle dans l'histoire du sultanat de Delhi :\n\nFiscalité agraire et arpentage dans le Doab : Extension de la mesure des terres et du prélèvement direct (kharaj / impôt foncier pouvant atteindre la moitié des récoltes dans les zones les plus étroitement contrôlées), limitant le rôle d'intermédiaires locaux (khuts et muqaddams).\n\nContrôle des prix et des marchés (shahna-i mandi) : Fixation autoritaire des tarifs des céréales, des denrées de base, du bétail, des textiles et des chevaux sur les grands marchés de Delhi, appuyée sur la constitution de greniers royaux pour amortir les pénuries.\n\nSurveillance administrative et répressive : Inspection des poids et mesures, lutte contre l'accaparement et la fraude commerciale par des agents du diwan-i riyasat et des informateurs.\n\nLes mesures d'Ala ud-Din Khalji illustrent une tentative précoce de mobilisation fiscale et de régulation urbaine au service d'un État militaire centralisé. Comme l'ont noté Irfan Habib, Peter Jackson et Simon Digby, ces dispositifs furent particulièrement efficaces dans le rayon immédiat de la capitale et des axes d'approvisionnement, mais leur rigueur coercitive les rendit difficiles à pérenniser après la mort du sultan en 1316.",
+    "image": "",
+    "themes": [
+      "politique",
+      "economie"
+    ],
+    "lat": 28.6665,
+    "lng": 77.217
+  },
+  {
+    "id": 3439,
+    "titre": "Ala ud-Din Khalji s'empare de Chittor au cœur du Mewar",
+    "date": 1303,
+    "zones": [
+      "Inde"
+    ],
+    "type": 3,
+    "description": "Au début du XIVᵉ siècle, la forteresse perchée de Chittor (royaume rajput du Mewar, dans l'actuel Rajasthan) commande un axe vital reliant la plaine indo-gangétique au Gujarat et à l'océan Indien. Après la chute de Ranthambore (1301), Ala ud-Din Khalji dirige un siège prolongé contre Chittor en 1303 :\n\nChute de la place forte et épisode de Khizrabad : À l'issue de l'investissement de la citadelle (août 1303), le sultan confie l'administration du site à son fils Khizr Khan, lui attribuant le nom officiel de Khizrabad.\n\nMémoire rajpute et limites du contrôle impérial : Les traditions épiques ultérieures du Rajasthan (notamment celles liées à Padmavati / Padmini) dramatiseront l'épisode par le rite du jauhar, tandis que sur le plan politique la domination directe de Delhi s'avère fragile : la garnison impériale est finalement évacuée ou reprise dans les décennies suivantes par les lignages locaux (affirmation des Sisodia sous Rana Hammir au XIVᵉ siècle).\nLa prise de Chittor (1303) illustre la capacité de projection de siège du sultanat Khalji, mais aussi les limites structurelles de l'occupation directe des plateaux fortifiés du Rajasthan face à des élites guerrières locales enracinées.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Majestic_chittaurgarh_fort_full_view.jpg/1920px-Majestic_chittaurgarh_fort_full_view.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "themes": [
+      "guerre"
+    ],
+    "legende": "Le Chittorgarh (littéralement Fort de Chittor), également connu sous le nom de Fort de Chittod, est l'un des plus grands forts d'Inde, classé patrimoine mondial de l'UNESCO. Le fort, ou plutôt ville fortifiée, était la capitale de Mewar, un ancien royaume et une région historique du sud-est du Rajasthan. Il domine la ville actuelle de Chittorgarh, établie en contrebas.",
+    "lat": 24.8817,
+    "lng": 74.6467
+  },
+  {
     "id": 87,
     "titre": "Halles aux draps d'Ypres",
     "date": 1304,
@@ -4352,6 +4404,25 @@
     "legende": "photographie de la porte monumentale en brique rouge de Bajang Ratu sur le site archéologique de Trowulan (Java oriental, Indonésie), vestige emblématique de l'architecture royale de la capitale de Majapahit traditionnellement associé à la mémoire funéraire et rituelle du roi Jayanagara (1309–1328).",
     "lat": -7.5328,
     "lng": 112.4054
+  },
+  {
+    "id": 3440,
+    "titre": "Le sultanat de Delhi soumet Warangal à tribut sous Ala ud-Din Khalji",
+    "date": 1309,
+    "mois": 12,
+    "date_fin": 1310,
+    "mois_fin": 2,
+    "zones": [
+      "Inde"
+    ],
+    "type": 4,
+    "description": "Après avoir amorcé l'assujettissement du Deccan occidental (campagnes de Devagiri / Yadava à partir de 1307), le sultan Ala ud-Din Khalji envoie en 1309 une expédition vers le plateau oriental du Deccan sous la conduite de son général Malik Kafur (appuyé par des contingents provinciaux tels que ceux de Khwaja Haji) :\n\nSiège de Warangal et reddition tributaire : Les armées de Delhi investissent la double enceinte de Warangal (Orugallu) et contraignent le souverain kakatiya Prataparudra II à négocier : il livre d'importants trésors (or, pierreries, éléphants de guerre) et accepte un statut tributaire envers Delhi.\n\nStratégie d'hégémonie indirecte : Plutôt que d'imposer d'emblée une administration directe lointaine sur l'ensemble du Telingana, le sultanat privilégie l'extraction de tributs et la sécurisation des routes méridionales, préparant les campagnes ultérieures de Malik Kafur vers le sud de la péninsule (1310–1311).\n\nL'expédition de 1309 illustre la logique impériale tributaire du sultanat Khalji dans le Deccan, articulant contrôle militaire des axes et prélèvement de richesses accumulées par les dynasties régionales sans absorption bureaucratique immédiate.",
+    "image": "",
+    "themes": [
+      "guerre"
+    ],
+    "lat": 17.9821,
+    "lng": 79.5971
   },
   {
     "id": 211,
@@ -17572,6 +17643,24 @@
     "lng": 97.222
   },
   {
+    "id": 3430,
+    "titre": "Hafez de Chiraz porte le ghazal persan à son apogée sous les Injuides et les Muzaffarides",
+    "date": 1345,
+    "date_fin": 1389,
+    "zones": [
+      "Mesopotamie"
+    ],
+    "type": 4,
+    "description": "Né à Chiraz dans la province méridionale du Fars au début du XIVᵉ siècle, dans le contexte de fragmentation politique consécutif au déclin de l'empire mongol des Ilkhanides (mort d'Abu Sa'id en 1335), Hafez (« celui qui a mémorisé le Coran ») mène une existence presque entièrement sédentaire dans sa ville natale, où il est successivement protégé — puis parfois écarté — par les princes locaux.\n\nSa production poétique, concentrée entre le milieu des années 1340 et sa mort vers 1389–1390, s'organise autour d'une œuvre unique et monumentale, le Dīvān (recueil de près de cinq cents ghazals) :\n\nL'âge d'or injuide sous Abu Ishaq (vers 1345–1353) : Sous le mécénat raffiné du souverain injuide Jamal al-Din Abu Ishaq (exécuté en 1353–1357), Hafez compose ses premiers poèmes célébrant la douceur de vivre, le vin et la liberté d'esprit face au rigorisme des docteurs de la loi (faqih).\n\nLa rigueur muzaffaride et l'opposition aux hypocrites (1353–1358) : La prise de Chiraz par Mubariz al-Din Muhammad (fondateur de la dynastie muzaffaride), souverain austère qui ferme les tavernes et impose une stricte censure morale, inspire à Hafez plusieurs poèmes satiriques virulents contre l'hypocrisie dévote (riyā), avant le renversement du monarque par son propre fils.\n\nLa maturité créatrice sous Shah Shuja' et la rencontre légendaire avec Tamerlan (1358–1389) : Le long règne de Shah Shuja' (1358–1384), lui-même lettré et mécène, correspond à l'apogée formel et spirituel du ghazal hafizien ; après un bref séjour forcé à Yazd et Ispahan, Hafez revient achever ses jours à Chiraz, où la tradition situe sa célèbre rencontre avec Tamerlan (Timur) lors de la soumission du Fars en 1387.\nSur le plan de l'histoire littéraire et intellectuelle du monde iranien médiéval, l'œuvre de Hafez réalise la synthèse la plus achevée de la poésie persane classique. Comme l'ont démontré Annemarie Schimmel, Ehsan Yarshater, J. T. P. de Bruijn et Charles-Henri de Fouchécour, le génie de Hafez réside dans l'ambiguïté sémantique souveraine (īhām) de ses ghazals : les motifs de l'ivresse, de l'échanson (sāqī), de l'amant et du cabaret (kharābāt) peuvent être lus simultanément sur le registre de la poésie érotique et bacchique profane (rendī, éloge du libertin lucide) et sur celui de la mystique soufie de l'annihilation en Dieu.\n\nSur le plan politique et social, le Dīvān de Hafez offre également un miroir d'une rare acuité sur les bouleversements du XIVᵉ siècle iranien : guerres civiles incessantes entre dynasties éphémères, précarité du mécénat curial et tension permanente entre l'orthodoxie juridique et la spiritualité intérieure.\nL'établissement du texte du Dīvān (Muhammad Qazvini, Qasim Ghani et Parviz Natel Khanlari) : Hafez n'ayant jamais compilé lui-même son recueil de son vivant, la première édition posthume attribuée à son disciple Muhammad Gulandam présente déjà de nombreuses variantes et interpolations. Les éditions critiques contemporaines (Qazvini-Ghani, 1941 ; Khanlari, 1980) s'attachent à expurger des centaines de vers apocryphes ajoutés par les copistes des XVᵉ–XVIIᵉ siècles.\n\nLe tri entre histoire et hagiographie : Les épisodes les plus célèbres de la vie du poète — son refus d'embarquer pour l'Inde à la cour du sultan bahmanide du Deccan ou sa repartie spirituelle devant Tamerlan au sujet des vers offrant « Samarcande et Boukhara pour le grain de beauté d'une belle de Chiraz » — relèvent de la littérature anecdotique (tazkira) tardive (notamment Dawlatshah Samarqandi à la fin du XVᵉ siècle) et doivent être accueillis avec prudence.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Hafez_880714_095.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "themes": [
+      "litterature"
+    ],
+    "legende": "Le tombeau de Hafez à Chiraz, Le pavillon au-dessus de la tombe, avec le hall du mémorial en arrière-plan",
+    "lat": 29.606,
+    "lng": 52.5378
+  },
+  {
     "id": 642,
     "titre": "Prague Cathédrale St Guy Matthieu d'Arras",
     "date": 1346,
@@ -17898,7 +17987,7 @@
       "Byzance"
     ],
     "type": 4,
-    "description": "juin 1346 Les forces génoises dirigées par Simone Vignoso débarquent sur l'île méditerranéenne de Chios et la prennent au contrôle grec local en une semaine, à l'exception du château de Chios, qui résiste jusqu'au 12 septembre.\n\n16 juin - 3 septembre : Chios perdue par Gênes en 1329, est reconquise par une compagnie d’armateur Génois, la mahone.\n\nLa maona de Chios et de Phocée (  Maona di Chio e di Focea ; 1346-1566)) également orthographiée mahona (pluriel mahone ) ou societas comperarum, était une association médiévale italienne d' investisseurs formée pour gérer les parts ( loca ou partes ) acquises sur les revenus dus à la cité-État concernée par le biais de la ferme fiscale . Ces parts étaient vendues individuellement à de riches marchands qui s'associaient pour faciliter le recouvrement. Ces organisations étaient généralement temporaires et pouvaient parfois se montrer extrêmement agressives pour recouvrer les sommes qui leur étaient dues, allant jusqu'à la conquête pure et simple.\n\nL'origine du concept remonte au financement du commerce en Mésopotamie . L'étymologie du mot arabe « maona » (معونة) se traduit au mieux par « entraide » ou « s'entraider ». Les maonas furent les premiers exemples de sociétés par actions dans le monde occidental et furent utilisées par les Génois pour étendre leurs possessions au Levant au XIVe siècle. Elles étaient particulièrement répandues à Gênes et dans les territoires de la République de Gênes .\n\nGênes vendit les droits de perception de ces impôts à la maona, qui leva des fonds auprès de ses investisseurs pour acheter des galères et finalement reconquérir Chios et Phocée.\n\nLes autorités génoises de Chios et leurs sujets grecs (qui constituaient la majorité de la population de l'île, soit 80 %) étaient sujets de la République de Gênes . À l'origine, nombre de membres de la Compagnie de Mahona, et donc de l'administration de l'île, étaient citoyens et habitants de Gênes. Pendant plus de deux siècles, les membres de la Compagnie percevaient les revenus tirés des ressources naturelles et économiques de l'île. En contrepartie, ils devaient verser un tribut annuel à Gênes.\n\nAprès deux ans, les actionnaires initiaux résidant à Gênes vendirent leurs parts à des colons déjà installés à Chios ou à des Génois ayant émigré sur l'île. Ces nouveaux membres formèrent la Nouvelle Mahona, également connue par la suite sous le nom de Mahona (ou Maona) des Giustiniani . La République étant incapable de racheter l'île aux Giustiniani, Chios resta sous leur contrôle jusqu'à sa chute finale aux mains des Turcs. Entre-temps, les Mahonesi durent payer un tribut à Gênes, d'abord à l'empereur byzantin Jean V Paléologue en 1363, puis aux Turcs.",
+    "description": "juin 1346 Les forces génoises dirigées par Simone Vignoso débarquent sur l'île méditerranéenne de Chios et la prennent au contrôle grec local en une semaine, à l'exception du château de Chios, qui résiste jusqu'au 12 septembre.\n\n16 juin - 3 septembre : Chios perdue par Gênes en 1329, est reconquise par une compagnie d’armateur Génois, la mahone.\n\nLa maona de Chios et de Phocée (  Maona di Chio e di Focea ; 1346-1566)) également orthographiée mahona (pluriel mahone ) ou societas comperarum, était une association médiévale italienne d' investisseurs formée pour gérer les parts ( loca ou partes ) acquises sur les revenus dus à la cité-État concernée par le biais de la ferme fiscale . Ces parts étaient vendues individuellement à de riches marchands qui s'associaient pour faciliter le recouvrement. Ces organisations étaient généralement temporaires et pouvaient parfois se montrer extrêmement agressives pour recouvrer les sommes qui leur étaient dues, allant jusqu'à la conquête pure et simple.\nLa maone de Chio et Phocée (1346–1347) : Initialement envisagée pour une expédition vers Monaco, une levée de fonds privée est réorientée vers la mer Égée ; l'escadre conduite par Simone Vignoso reprend l'île de Chios et les mines d'alun de Phocée à l'Empire byzantin en 1346. Les investisseurs reçoivent l'administration et les revenus de l'île, puis se regroupent en un consortium familial dominant — la Maona vecchia puis les Giustiniani — qui gouvernera Chios jusqu'à la conquête ottomane de 1566.\nL'origine du concept remonte au financement du commerce en Mésopotamie . L'étymologie du mot arabe « maona » (معونة) se traduit au mieux par « entraide » ou « s'entraider ». Les maonas furent les premiers exemples de sociétés par actions dans le monde occidental et furent utilisées par les Génois pour étendre leurs possessions au Levant au XIVe siècle. Elles étaient particulièrement répandues à Gênes et dans les territoires de la République de Gênes .\n\nGênes vendit les droits de perception de ces impôts à la maona, qui leva des fonds auprès de ses investisseurs pour acheter des galères et finalement reconquérir Chios et Phocée.\n\nLes autorités génoises de Chios et leurs sujets grecs (qui constituaient la majorité de la population de l'île, soit 80 %) étaient sujets de la République de Gênes . À l'origine, nombre de membres de la Compagnie de Mahona, et donc de l'administration de l'île, étaient citoyens et habitants de Gênes. Pendant plus de deux siècles, les membres de la Compagnie percevaient les revenus tirés des ressources naturelles et économiques de l'île. En contrepartie, ils devaient verser un tribut annuel à Gênes.\n\nAprès deux ans, les actionnaires initiaux résidant à Gênes vendirent leurs parts à des colons déjà installés à Chios ou à des Génois ayant émigré sur l'île. Ces nouveaux membres formèrent la Nouvelle Mahona, également connue par la suite sous le nom de Mahona (ou Maona) des Giustiniani . La République étant incapable de racheter l'île aux Giustiniani, Chios resta sous leur contrôle jusqu'à sa chute finale aux mains des Turcs. Entre-temps, les Mahonesi durent payer un tribut à Gênes, d'abord à l'empereur byzantin Jean V Paléologue en 1363, puis aux Turcs.",
     "image": "",
     "themes": [
       "economie"
@@ -33188,6 +33277,26 @@
     "lng": 26.5587
   },
   {
+    "id": 3449,
+    "titre": "La maone de Gênes s'empare de Famagouste et impose son emprise financière au royaume des Lusignan",
+    "date": 1373,
+    "date_fin": 1374,
+    "zones": [
+      "Italie",
+      "Byzance"
+    ],
+    "type": 4,
+    "description": "Au milieu du XIVᵉ siècle, le royaume croisé de Chypre, gouverné par la dynastie française des Lusignan, constitue l'un des principaux carrefours commerciaux de la Méditerranée orientale grâce au port de Famagouste, où s'affrontent les privilèges rivaux des marchands génois et vénitiens. Lors des cérémonies du couronnement du jeune roi Pierre II de Lusignan à Famagouste (octobre 1372), une violente rixe éclate entre les communautés génoise et vénitienne au sujet de la préséance protocolaire ; les autorités chypriotes répriment brutalement les Génois, dont plusieurs comptoirs sont pillés et des ressortissants exécutés.\n\nDécidée à obtenir réparation et à sécuriser son hégémonie commerciale dans le Levant, la république de Gênes — dont le Trésor public est alors grevé par les conflits précédents — recourt au mécanisme éprouvé de la maona (société privée de financement et d'armement) :\n\nL'armement de la Maona di Cipro (1373) : Une association de citoyens-investisseurs génois avance les capitaux nécessaires à l'équipement d'une puissante flotte de guerre placée sous le commandement de l'amiral Pietro di Campofregoso (frère du doge Domenico di Campofregoso), en échange de l'assurance de se rembourser sur les indemnités de guerre et les revenus fiscaux de l'île.\n\nLa capture de Famagouste et le ravage de l'île (octobre 1373 – 1374) : Après avoir débarqué à l'été 1373, les troupes génoises s'emparent par ruse du port stratégique de Famagouste en octobre 1373, prennent brièvement Nicosie, ravagent les campagnes et capturent plusieurs grands seigneurs chypriotes (dont l'oncle du roi, Jacques de Lusignan, futur Jacques Iᵉʳ).\n\nLe traité léonin de 1374 et la tutelle durable : Incapable de chasser l'occupant, la couronne chypriote signe le 21 octobre 1374 un traité catastrophique : le royaume doit verser une indemnité de guerre colossale (évaluée à plus de deux millions de florins) et une redevance annuelle perpétuelle ; en garantie de ce paiement, Gênes conserve Famagouste en gage, ainsi que le monopole du commerce maritime international de l'île. En 1447, face aux difficultés de gestion et à la pression mamelouke et ottomane, la souveraineté de Famagouste sera cédée à la Casa di San Giorgio jusqu'à la reconquête chypriote de 1464.\nL''épisode de Chypre (1373–1374) illustre la logique de privatisation de la guerre navale et de la dette d'État propre à l'empire génois du XIVᵉ siècle. Comme l'ont démontré Michel Balard, Peter Edbury et Carlo Taviani, si la maona de Chios (1346) avait donné naissance à un condominium familial durable (les Giustiniani) fondé sur l'exploitation du mastic et de l'alun, la Maona di Cipro fonctionne avant tout comme un syndicat de créanciers militaires : elle transforme une expédition punitive en une mainmise fiscale pérenne qui ruine le port de Famagouste, détourne une partie des échanges vers Beyrouth et Alexandrie et précipite le déclin politique du royaume des Lusignan.\n\nDivergences entre Léonce Machairas et Giorgio Stella : Le chroniqueur chypriote Léonce Machairas (Récit de la douce terre de Chypre, XVᵉ siècle) offre un récit détaillé et vif de l'incident du couronnement de 1372 et de la perte de Famagouste, tout en dénonçant l'arrogance et la duplicité des Génois. Du côté génois, les Annales de Giorgio et Giovanni Stella insistent au contraire sur le déni de justice subi par les marchands ligures et sur la légitimité juridique de l'intervention de la Maona. Les registres de l'Archivio di Stato di Genova confirment que l'exploitation effective des revenus chypriotes s'avéra rapidement déficitaire pour la Commune comme pour les investisseurs privés, accélérant le transfert de la place à la Casa di San Giorgio au siècle suivant.",
+    "image": "",
+    "themes": [
+      "guerre",
+      "politique",
+      "economie"
+    ],
+    "lat": 35.1205,
+    "lng": 33.9388
+  },
+  {
     "id": 1375,
     "titre": "Gaston Febus s'allie à Jean de Gand",
     "date": 1374,
@@ -36132,6 +36241,25 @@
     "legende": "Palais des fleurs (période Muromachi)",
     "lat": 35.0116,
     "lng": 135.7681
+  },
+  {
+    "id": 3450,
+    "titre": "La maone génoise s'établit en Corse et fonde Bastia",
+    "date": 1378,
+    "mois": 8,
+    "date_fin": 1380,
+    "zones": [
+      "Italie"
+    ],
+    "type": 4,
+    "description": "Depuis la victoire navale de la Meloria (1284) sur sa rivale Pise, la république de Gênes revendique la suzeraineté sur la Corse, mais son contrôle effectif se limite longtemps aux enclaves côtières fortifiées de Bonifacio et de Calvi. L'intérieur de l'île demeure fragmenté entre des seigneurs féodaux rivaux (Cinarchesi dans le Sud, lignages du Cap Corse) et des communautés rurales du nord-est (la Terra del Comune) qui s'étaient révoltées dès 1358 sous l'impulsion de Sambucucciu d'Alandu avant de rechercher la protection de Gênes.\n\nÀ la fin des années 1370, alors que le Trésor public génois est lourdement absorbé par la guerre de Chioggia contre Venise (1378–1381), la Commune reprend la formule financière privée qui avait réussi à Chios (1346) et à Chypre (1373) :\n\nL'inféodation à la Maona di Corsica (27 août 1378) : La république de Gênes concède la souveraineté et les revenus fiscaux de l'île à un consortium privé de cinq associés (maonesi ou governatori), parmi lesquels Leonello Lomellino, Giovanni di Magnerri, Luigi Tortorino, Andriolo Frugoni et Giacomo Maggiolo, à charge pour eux de pacifier l'île, d'y rendre la justice et de défendre les intérêts maritimes ligures face aux prétentions de la Couronne d'Aragon.\n\nL'érection de la Bastia (1378–1380) : Soucieux de s'affranchir du château de Biguglia (exposé aux intrigues féodales et à l'insalubrité de l'étang), Leonello Lomellino fait élever dès 1378–1380 une nouvelle forteresse côtière — la Bastia (Bastia di Cardo, ou Terra Nova) — sur un promontoire rocheux facile à ravitailler par mer depuis Gênes, qui deviendra le centre administratif et militaire de la domination génoise sur l'île.\n\nLes résistances insulaires et l'instabilité de la Maona : Malgré la soumission formelle d'une partie de la Terra del Comune, l'emprise des maonais reste contestée par les barons corses (notamment Arrigo della Rocca, soutenu par les Aragonais) ; plusieurs associés cèdent ou perdent rapidement leurs parts, et Leonello Lomellino finit par demeurer le principal bénéficiaire du dispositif avant que la Commune — puis la Casa di San Giorgio en 1453 — ne reprenne la gestion directe de l'île.\nLa création de la Maona di Corsica (1378) constitue l'acte fondateur de l'administration génoise moderne en Corse, mais aussi l'illustration des limites du modèle de colonisation déléguée. Comme l'ont démontré Philippe Colombani, Jean-André Cancellieri et Antoine-Marie Graziani, l'objectif stratégique de Gênes était double : verrouiller le détroit de Bonifacio et les routes maritimes vers la Sardaigne face à l'expansion de la Couronne d'Aragon, tout en déléguant les coûts de pacification d'une île réputée pauvre et rebelle à des entrepreneurs privés.\n\nÀ la différence de la maona de Chios (qui générait de forts profits grâce au monopole du mastic et à l'alun de Phocée), la Corse offrait peu de surplus commerciaux immédiats : la rentabilité fiscale des maonais reposait essentiellement sur la taglia (impôt direct) et sur les péages portuaires, alimentant un cycle chronique de révoltes fiscales et d'appels aux interventions aragonaises qui perdura jusqu'à la reprise en main par la Casa di San Giorgio au milieu du XVᵉ siècle.\nL'acte d'inféodation de 1378 conférait théoriquement aux cinq associés l'ensemble de l'île, mais la réalité sur le terrain était beaucoup plus fragmentée : les présides de Bonifacio et de Calvi conservaient leurs propres statuts communaux et privilèges directs envers Gênes, tandis que le sud de l'île échappait largement aux maonais face à la guérilla d'Arrigo della Rocca. De même, la date exacte de fondation de la Bastia par Leonello Lomellino oscille selon les sources entre 1378 (premiers travaux défensifs) et 1380–1383 (installation du siège administratif du gouverneur).",
+    "image": "",
+    "themes": [
+      "guerre",
+      "politique"
+    ],
+    "lat": 42.6975,
+    "lng": 9.4498
   },
   {
     "id": 178,
@@ -44294,6 +44422,25 @@
     "lng": 112.4054
   },
   {
+    "id": 3431,
+    "titre": "Jean Jouvenel des Ursins rétablit la prévôté des marchands de Paris après la révolte des Maillotins",
+    "date": 1389,
+    "mois": 1,
+    "date_fin": 1400,
+    "zones": [
+      "France"
+    ],
+    "type": 4,
+    "description": "Au lendemain de la répression sanglante de la révolte des Maillotins (mars 1382 – janvier 1383), le roi Charles VI (conseillé par ses oncles) avait supprimé purement et simplement la municipalité parisienne, confisqué les biens de la « Maison aux Piliers » (Hôtel de Ville) et confié la police ainsi que l'administration de la capitale au prévôt royal (représentant direct de la monarchie). Lorsque Charles VI secoue la tutelle de ses oncles en novembre 1388 et rappelle au pouvoir les anciens conseillers de son père (les Marmousets), le nouveau gouvernement comprend qu'il doit apaiser la bourgeoisie marchande et restaurer un organe municipal loyaliste pour assurer le ravitaillement et la tranquillité de Paris.\n\nLe 27 janvier 1389, le roi confie la charge rétablie — non plus sous la forme d'une mairie élue autonome, mais sous le titre royal de garde de la prévôté des marchands — à un jeune juriste brillant issu de la bourgeoisie champenoise installée à Paris, Jean Jouvenel (futur Jean Jouvenel des Ursins, père de l'archevêque et chroniqueur éponyme) :\n\nUne défense ferme des libertés commerciales et des droits municipaux (1389–1400) : Bien que nommé par le roi, Jean Jouvenel ne se comporte pas en simple exécutant : il défend avec vigueur les intérêts des marchands de l'eau, rétablit les privilèges fiscaux et douaniers de la capitale sur la Seine, lutte contre la corruption des officiers royaux et s'oppose aux empiétements des grands princes du sang (notamment lors de la crise de la folie du roi à partir de 1392).\n\nLa résistance aux abus des favoris princiers (affaire du duc de Bourgogne et des officiers royaux) : Selon les chroniques familiales, Jouvenel tient tête à la faction du duc de Bourgogne et aux créanciers italiens et parisiens, s'efforçant de protéger les deniers de la ville et de maintenir la concorde civile entre les métiers parisiens et la couronne.\n\nL'ascension d'un grand lignage de robe : Après avoir quitté sa charge en 1400 pour devenir avocat du roi au Parlement de Paris (puis chancelier du dauphin Louis de Guyenne et président du Parlement de Poitiers aux côtés de Charles VII), Jean Jouvenel fonde la prestigieuse dynastie de robe des Jouvenel des Ursins, qui jouera un rôle de premier plan dans la reconstruction de la monarchie française au XVᵉ siècle.\nSur le plan de l'histoire urbaine et institutionnelle du royaume de France à la fin du XIVᵉ siècle, la nomination de Jean Jouvenel des Ursins en janvier 1389 illustre le compromis politique élaboré par le gouvernement des Marmousets entre centralisation monarchique et représentation corporative de la capitale. Comme l'ont démontré Jean Favier, Bernard Guenée, Raymond Cazelles et Boris Bove, si la royauté se refuse à rétablir l'élection libre du prévôt des marchands qui avait favorisé les séditions d'Étienne Marcel (1358) et des Maillotins (1382), le choix d'un juriste de valeur pour diriger la « garde de la prévôté » permet à la couronne de transformer l'ancienne municipalité rebelle en un rouage fidèle de l'État royal tout en garantissant aux élites marchandes une médiation institutionnelle efficace.\n\nSur le plan social, le parcours de Jean Jouvenel incarne l'émergence décisive de la « noblesse de robe » issue du monde des marchands drapiers et des officiers royaux, appelée à supplanter progressivement la vieille féodalité d'épée dans la haute administration française.\nUne grande partie des anecdotes célèbres exaltant la fermeté héroïque de Jean Jouvenel — notamment son face-à-face avec des conseillers royaux corrompus ou sa défense solitaire de la ville — nous a été transmise par son propre fils, Jean II Jouvenel des Ursins (archevêque de Reims), dans sa célèbre Histoire de Charles VI (compilée vers 1430–1440). Les historiens modernes (Bernard Guenée, Raymond Cazelles, Jean Favier) soulignent que si les archives officielles confirment pleinement la réalité de sa nomination (1389), son efficacité administrative et sa défense des intérêts parisiens face aux princes, l'adoption tardive du surnom prestigieux « des Ursins » (rattachant fictivement la famille bourgeoise de Troyes à la grande lignée romaine des Orsini) témoigne d'une stratégie assumée d'anoblissement symbolique propre aux grands officiers de la fin du Moyen Âge.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Coat_of_arms_of_the_house_of_Orsini_%282%29.svg/960px-Coat_of_arms_of_the_house_of_Orsini_%282%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "themes": [
+      "politique"
+    ],
+    "legende": "Armes de la famille des Ursins",
+    "lat": 48.8535,
+    "lng": 2.3484
+  },
+  {
     "id": 199,
     "titre": "Jean VII Paléologue",
     "date": 1390,
@@ -46016,6 +46163,24 @@
     ],
     "lat": 41.8933,
     "lng": 12.4829
+  },
+  {
+    "id": 3432,
+    "titre": "Tueries et conversions forcées de la Judería de Séville",
+    "date": 1391,
+    "mois": 6,
+    "zones": [
+      "Castille"
+    ],
+    "type": 3,
+    "description": "Depuis le milieu du XIVᵉ siècle, la péninsule Ibérique traverse une période de crise démographique, économique et politique aiguë (Peste noire, guerres civiles castillanes entre Pierre Iᵉʳ et Henri de Trastamare, fiscalité accrue). Dans ce climat tendu, les communautés juives urbaines (aljamas) — traditionnellement placées sous la protection directe de la couronne et parfois impliquées dans la collecte de l'impôt royal — deviennent la cible d'une prédication violemment antijuive menée à Séville par l'archidiacre d'Écija, Ferrán Martínez, qui réclame dès les années 1370 la destruction des synagogues et la séparation stricte entre chrétiens et juifs.\n\nLe vide politique créé par la mort prématurée du roi Jean Iᵉʳ de Castille (octobre 1390) et la minorité de son fils Henri III (âgé de onze ans) fait sauter les derniers verrous institutionnels :\n\nL'assaut du 6 juin 1391 à Séville : Malgré des tentatives d'apaisement du conseil royal et des autorités locales, une foule excitée par les sermons de Ferrán Martínez force les portes de la Judería (quartier juif fortifié) de Séville le 6 juin 1391 ; les maisons et les ateliers sont pillés, les synagogues détruites ou transformées en églises, plusieurs milliers de juifs sont massacrés et de nombreux survivants sont contraints de recevoir le baptême pour sauver leur vie ou vendus comme esclaves.\n\nLa contagion rapide dans toute la péninsule (juin–août 1391) : Les violences se propagent immédiatement en Andalousie (Cordoue, puis en Castille (Tolède, Burgos, Logroño) et gagnent en juillet–août les grandes cités de la Couronne d'Aragon (Valence, Palma à Majorque, Barcelone, Gérone), où plusieurs calls (quartiers juifs) sont entièrement anéantis.\n\nLa naissance du problème des conversos : Plutôt que de disparaître simplement par l'exil ou la mort, une part considérable des communautés survivantes est intégrée de force dans le christianisme (« nouveaux chrétiens » ou conversos), créant un groupe social et religieux inédit dont la sincérité de la foi et l'ascension dans la société chrétienne susciteront des tensions explosives au XVᵉ siècle jusqu'à la création de l'Inquisition espagnole (1478) et à l'édit d'expulsion de 1492.Sur le plan de l'histoire sociale et religieuse de l'Espagne médiévale, les tueries de 1391 marquent la rupture définitive de la coexistence (convivencia) asymétrique des trois religions du Livre qui caractérisait la péninsule depuis la Reconquista. Comme l'ont démontré Yitzhak Baer, Philippe Wolff, Angus MacKay et David Nirenberg, ces violences ne peuvent être réduites à un simple accès de fanatisme populaire : elles résultent de la convergence entre une crise socio-économique urbaine (ressentiment contre les prêteurs, les fermiers d'impôts et les élites municipales), une crise d'autorité royale (minorité d'Henri III en Castille et faiblesse relative du pouvoir municipal face aux émeutiers en Aragon) et une radicalisation théologique portée par le clergé séculier et mendiant.\n\nSur le plan structurel, l'année 1391 inaugure la « question conversa », transformation majeure de la société ibérique où la frontière religieuse ne passe plus entre des communautés juridiquement séparées (aljamas), mais à l'intérieur même du corps chrétien, préparant l'obsession de la « pureté du sang » (limpieza de sangre) du siècle suivant.\nL'accord factuel et les exagérations numériques (Pero López de Ayala et Hasdaï Crescas) : Le grand chancelier et chroniqueur castillan Pero López de Ayala, dans sa Crónica del Rey Don Enrique III, décrit avec sévérité l'avidité de pillage de la foule et la faiblesse de la régence, tout en imputant la responsabilité initiale aux sermons incendiaires de Ferrán Martínez. Du côté juif, la célèbre lettre adressée par le philosophe et dirigeant communautaire Hasdaï Crescas aux communautés d'Avignon (octobre 1391) dresse un bilan poignant des massacres de Séville, Cordoue, Tolède, Valence et Barcelone. Les historiens modernes (Philippe Wolff, Yitzhak Baer) nuancent toutefois les bilans chiffrés absolus avancés par les chroniqueurs médiévaux (souvent portés à grossir les pertes à des dizaines de milliers de morts), soulignant que le nombre exact de victimes et de convertis forcés demeure impossible à établir précisément, même si l'ampleur de la catastrophe démographique et institutionnelle pour les aljamas est pleinement attestée par la disparition des registres fiscaux juifs après 1391.",
+    "image": "",
+    "themes": [
+      "religion",
+      "revolte"
+    ],
+    "lat": 37.3886,
+    "lng": -5.9953
   },
   {
     "id": 952,
@@ -49293,6 +49458,26 @@
     "lng": 7.8318
   },
   {
+    "id": 3433,
+    "titre": "Tamerlan détruit Astrakhan et ruine les grands centres marchands de la basse Volga",
+    "date": 1395,
+    "mois": 11,
+    "date_fin": 1396,
+    "mois_fin": 2,
+    "zones": [
+      "Russie",
+      "Asie centrale"
+    ],
+    "type": 4,
+    "description": "Depuis le début des années 1380, le khan de la Horde d'Or, Tokhtamych — pourtant porté au pouvoir grâce à l'appui initial de Tamerlan —, s'était retourné contre son ancien protecteur en envahissant l'Azerbaïdjan (1385) et la Transoxiane (1387–1388). Après une première campagne punitive victorieuse sur la rivière Kondourtcha (1391), Tamerlan décide en 1395 de détruire définitivement la puissance économique et militaire du khanat de Kiptchak.\n\nÀ la suite de sa victoire décisive sur Tokhtamych à la bataille du fleuve Terek (Caucase du Nord, 15 avril 1395), l'armée timouride ravage systématiquement les grands centres commerciaux de la steppe pontique et de la basse Volga (Azaq/Azov, Caffa partiellement épargnée ou menacée, puis la vallée de la Volga) :\n\nLe sac et la destruction de Hadji-Tarkhan (Astrakhan, hiver 1395–1396) : À l'approche des forces de Tamerlan, le gouverneur de Hadji-Tarkhan (située sur la rive droite de la basse Volga, à une dizaine de kilomètres en amont de l'actuelle Astrakhan) tente d'apaiser le conquérant en envoyant des émissaires et en ouvrant les portes de la ville ; Tamerlan livre néanmoins l'emporium portuaire au pillage intégral, déporte une partie des artisans et des populations vers Samarcande et ordonne l'incendie de la cité ainsi que le bris de ses fortifications de glace et de briques.\n\nLa ruine des capitales de la Horde d'Or (Saraï) : Dans le même mouvement stratégique, les troupes timourides marchent sur les grandes capitales fluviales de la Horde d'Or — Saraï-Batu et surtout Saraï-Berke (Nouveau Saraï) —, livrées aux flammes et au pillage, réduisant en cendres les palais, les caravansérails et les ateliers urbains qui centralisaient le commerce entre la Russie, l'Iran et la Chine.\n\nLe détournement des routes commerciales et la fragmentation du khanat : En anéantissant Hadji-Tarkhan et Saraï, Tamerlan prive la Horde d'Or de ses principales recettes douanières et détourne durablement le commerce de la soie et des épices au profit des routes méridionales passant par Tabriz, Hérat et Samarcande, accélérant la désintégration politique de la Horde d'Or au XVᵉ siècle (naissance des khanats rivaux de Crimée, de Kazan et d'Astrakhan).\nLa campagne de la basse Volga de 1395–1396 constitue le coup de grâce porté à l'infrastructure urbaine de la Pax Mongolica septentrionale. Comme l'ont démontré René Grousset, Jean-Paul Roux, Beatrice Forbes Manz et Charles J. Halperin, l'objectif de Tamerlan n'était pas d'annexer durablement la steppe du Kiptchak, mais de briser la capacité fiscale et commerciale de son rival en ruinant ses nœuds caravaniers et fluviaux.\n\nSur le plan de l'histoire russe, l'effondrement militaire et économique de la Horde d'Or après 1395 profita indirectement à long terme à l'essor de la principauté de Moscou, même si la région de la basse Volga demeura encore pendant plus d'un siècle et demi aux mains des héritiers nomades des Djötchides (le khanat d'Astrakhan, fondé vers 1466 et annexé par Ivan IV en 1556).\nLes récits panégyriques de Nizam ud-Din Shami et Sharaf ad-Din Ali Yazdi : Les deux sources majeures de la biographie de Tamerlan — le Zafarnama (Livre des Victoires) de Nizam ud-Din Shami (achevé en 1404) et celui de Sharaf ad-Din Ali Yazdi (achevé vers 1425) — relatent en détail la marche hivernale vers la basse Volga et la destruction de Hadji-Tarkhan (Khaji-Tarkhan) après la reddition de son gouverneur Muhammad. Les fouilles archéologiques russes menées sur le site de Chernoe Gorodishche (en amont de l'Astrakhan moderne) confirment la brutalité de la couche de destruction et le déclin urbain brutal de la fin du XIVᵉ siècle, même si l'habitat se reforma partiellement au XVᵉ siècle.",
+    "image": "",
+    "themes": [
+      "guerre"
+    ],
+    "lat": 46.3498,
+    "lng": 48.0326
+  },
+  {
     "id": 14,
     "titre": "Bataille de Nicopolis",
     "date": 1396,
@@ -51782,6 +51967,81 @@
     "lng": 37.1012
   },
   {
+    "id": 3434,
+    "titre": "Jean Galéas Visconti soumet Pérouse, Assise et Spolète et encercle Florence",
+    "date": 1400,
+    "mois": 1,
+    "zones": [
+      "Italie"
+    ],
+    "type": 4,
+    "description": "Au tournant du XVᵉ siècle, Jean Galéas Visconti, élevé au rang de duc de Milan par l'empereur Venceslas en 1395, poursuit une stratégie méthodique d'encerclement territorial de la république de Florence. Après avoir étendu son emprise sur la Lombardie, la Vénétie et une partie de la Toscane (notamment Pise et Sienne en 1399), il exploite les factions municipales de l'Ombrie et l'affaiblissement de la papauté, alors divisée par le Grand Schisme d'Occident.\n\nEn janvier 1400, le rattachement de ces cités clés de l'Ombrie marque l'apogée de sa projection méridionale :\n\nSoumission et dédition de Pérouse (janvier 1400) : Déchirée par les luttes de factions (notamment les Raspanti et leurs adversaires) et menacée par les réseaux d'alliances et de condottieres viscontéens, Pérouse accepte la seigneurie de Jean Galéas Visconti, proclamée le 21 janvier 1400.\n\nRalliement d'Assise, de Spolète et de Nocera : Dans le même mouvement diplomatique et militaire, les cités voisines d'Assise, de Spolète et de Nocera passent sous l'autorité du duc de Milan, verrouillant les communications entre la Toscane, le Latium et les Marches.\n\nL'encerclement de Florence et la fragilité de l'édifice : Avec Bologne (prise en juin 1402), Florence se retrouve presque entièrement entourée ; mais la mort soudaine de Jean Galéas Visconti le 3 septembre 1402 (à Melegnano, lors d'une épidémie) et le morcellement du duché précipitent l'effondrement rapide de cette domination en Ombrie.L'extension viscontéenne de 1400 illustre la logique d'agrégation seigneuriale et d'encerclement stratégique propre aux États régionaux de la péninsule. Comme l'ont souligné Francesca Maria Vaglienti, Andrea Gamberini et John Larner, la signoria de Jean Galéas repose moins sur une fusion administrative homogène que sur un réseau de déditions civiques, de pactes avec des factions locales et d'arbitrages militaires, ce qui explique à la fois la rapidité de son expansion et la brutalité de sa dislocation après 1402.\nDédition négociée plutôt que simple conquête frontale (Andrea Gamberini) : L'expression courante « s'empare de » doit être nuancée : si la pression militaire et les condottieri viscontéens pèsent lourdement, l'intégration de Pérouse, d'Assise et de Spolète en janvier 1400 passe aussi par des actes formels de reconnaissance et de soumission des élites locales, dans un contexte de vacance d'autorité pontificale effective en Ombrie.",
+    "image": "",
+    "themes": [
+      "guerre",
+      "politique",
+      "diplomatie"
+    ],
+    "lat": 43.112,
+    "lng": 12.389
+  },
+  {
+    "id": 3435,
+    "titre": "2e sac de Bagdad par Tamerlan",
+    "date": 1401,
+    "mois": 7,
+    "zones": [
+      "Mesopotamie",
+      "Asie centrale"
+    ],
+    "type": 4,
+    "description": "Déjà soumise une première fois par Tamerlan en 1393 lors de la fuite du sultan djalayiride Ahmad Jalayir, la ville de Bagdad avait profité de l'éloignement du conquérant vers l'Inde (1398–1399) puis la Syrie (1400) pour se révolter et réintégrer l'autorité de son ancien maître. Au printemps 1401, décidé à punir exemplairement la rébellion de la grande métropole mésopotamienne avant d'affronter les Ottomans en Anatolie, Tamerlan revient mettre le siège devant ses remparts.\n\nLe siège et l'assaut final (juin – 9 juillet 1401) : Défendue avec acharnement par le gouverneur djalayiride Faraj (agissant pour le compte d'Ahmad Jalayir, réfugié auprès des Ottomans), Bagdad résiste pendant quarante jours à l'investissement et au bombardement des machines de siège timourides ; le 9 juillet 1401, les troupes de Tamerlan forcent les murailles malgré la chaleur accablante de l'été mésopotamien.\n\nLe massacre de la population et les pyramides de crânes : Furieux de la résistance prolongée et des pertes subies par son armée, Tamerlan ordonne une répression d'une brutalité extrême : chaque soldat reçoit l'ordre de rapporter deux têtes coupées, qui sont empilées en pyramides devant les portes de la ville, tandis que les habitants survivants sont massacrés ou réduits en esclavage.\n\nDestruction urbaine et épargne sélective des savants : Les quartiers, les marchés et de nombreux édifices publics et religieux sont pillés et incendiés, achevant de ruiner la prospérité de Bagdad déjà gravement compromise par le sac mongol de Houlagou en 1258 ; conformément à sa politique habituelle, Tamerlan épargne toutefois les artisans qualifiés, les lettrés et les théologiens, qu'il fait déporter vers sa capitale impériale de Samarcande.\nSur le plan de l'histoire militaire et politique du Proche-Orient médiéval, le second sac de Bagdad (9 juillet 1401) illustre la logique impériale de terreur dissuasive (siyāsat) systématisée par Tamerlan à l'égard des cités récidivistes. Comme l'ont démontré René Grousset, Jean-Paul Roux et Beatrice Forbes Manz, le contraste entre la première prise relativement modérée de 1393 et la destruction méthodique de 1401 révèle un code de guerre strict : la soumission immédiate ouvre la voie à la négociation et à la préservation du tissu urbain, tandis que la rébellion après serment d'allégeance entraîne l'anéantissement exemplaire.\n\nSur le plan régional, cette ruine durable de Bagdad affaiblit définitivement le sultanat djalayiride, accentue la marginalisation économique de la basse Mésopotamie au profit des pôles iraniens et anatoliens, et ouvre directement la séquence stratégique qui culmine l'année suivante à la bataille d'Ankara (28 juillet 1402) contre le sultan ottoman Bayezid Iᵉʳ.\nLes sources officielles de la cour de Samarcande (le Zafarnama de Nizam ud-Din Shami, achevé en 1404, et celui de Sharaf ad-Din Ali Yazdi, achevé vers 1425) confirment l'ordre brutal imposant aux soldats de présenter des têtes coupées et évoquent l'érection de dizaines de tours de crânes (jusqu'à cent vingt selon Yazdi). Les historiens modernes (Beatrice Forbes Manz, Jean-Paul Roux) rappellent toutefois que les estimations chiffrées avancées par les chroniqueurs médiévaux (souvent portées à 90 000 victimes) comportent une part évidente d'exagération rhétorique destinée à glorifier la terreur du conquérant ou à déplorer la catastrophe, même si la saignée démographique et l'effondrement urbain de Bagdad au début du XVᵉ siècle sont indéniables.",
+    "image": "",
+    "themes": [
+      "guerre"
+    ],
+    "lat": 33.3062,
+    "lng": 44.3872
+  },
+  {
+    "id": 3436,
+    "titre": "Tamerlan écrase Bayezid Iᵉʳ à Ankara et brise l'élan ottoman",
+    "date": 1402,
+    "mois": 7,
+    "zones": [
+      "Ottomans",
+      "Asie centrale"
+    ],
+    "type": 3,
+    "description": "Après avoir ruiné la Horde d'Or sur la basse Volga (1395–1396), pillé Delhi (1398–1399) et mis à sac Damas puis Bagdad (1400–1401), Tamerlan entre en conflit ouvert avec le sultan ottoman Bayezid Iᵉʳ (l'Éclair), qui avait annexé plusieurs principautés turcomanes d'Anatolie (beyliks) et accueilli des souverains vassaux ou rivaux du conquérant (notamment le Djalayiride Ahmad Jalayir et le Qara Qoyunlu Qara Yusuf). Ayant pris Sivas en 1400 puis contourné l'Anatolie centrale pour assiéger Ankara, Tamerlan force Bayezid Iᵉʳ à lever le blocus de Constantinople et à livrer bataille en rase campagne.\nLe 28 juillet 1402, l'affrontement tourne au désastre complet pour l'Empire ottoman :\n\nL'effondrement de l'aile anatolienne et le choc tactique : Sur la plaine de Çubuk, les contingents turcomans d'Anatolie (notamment les troupes des anciens beyliks de Germiyan, Aydın, Saruhan et Menteşe) ainsi que les cavaliers tatars passent en masse dans le camp de Tamerlan, tandis que l'infanterie des janissaires et la cavalerie serbe d'Étienne Lazarević soutiennent en vain l'effort principal de Bayezid Iᵉʳ, submergé par la mobilité de l'archerie montée et l'usage d'éléphants de guerre timourides.\n\nLa capture du sultan ottoman et le pillage de l'Anatolie : Fait prisonnier sur le champ de bataille, Bayezid Iᵉʳ meurt en captivité quelques mois plus tard (en mars 1403 à Akşehir) ; les armées timourides s'emparent ensuite de Bursa (capitale ottomane d'Anatolie), de Nicée et de Smyrne (décembre 1402), avant que Tamerlan ne regagne l'Asie centrale.\n\nLe Fetret Devri (Interrègne ottoman, 1402–1413) : Privé de son souverain, l'État ottoman se disloque temporairement en guerre civile successorale entre les fils de Bayezid (Süleyman, İsa, Musa et Mehmed Iᵉʳ), tandis que les anciens beyliks anatoliens recouvrent provisoirement leur autonomie.\nLa bataille d'Ankara (28 juillet 1402) constitue un rééquilibrage décisif à l'échelle du Proche-Orient et des Balkans. Comme l'ont démontré Halil İnalcık, Beatrice Forbes Manz, Colin Imber et René Grousset, la victoire timouride ne visa pas à intégrer durablement l'Anatolie occidentale dans l'Empire de Samarcande, mais à briser l'hégémonie naissante des Ottomans, offrant un répit inespéré à l'Empire byzantin (qui put survivre un demi-siècle de plus, jusqu'en 1453) et aux puissances chrétiennes d'Europe orientale.\n\nSur le plan institutionnel ottoman, l'épreuve de 1402 révéla aussi la fragilité d'une expansion trop rapide auprès des élites turcomanes locales, incitant les successeurs de Bayezid à renforcer le centralisme administratif et le corps des janissaires lors de la réunification sous Mehmed Iᵉʳ et Murad II.L'anecdote de la cage et la mémoire des beyliks (Beatrice Forbes Manz et Colin Imber) : Les chroniques de la cour timouride (le Zafarnama de Sharaf ad-Din Ali Yazdi) soulignent la maîtrise tactique de Tamerlan et le ralliement des contingents anatoliens, tandis que les récits occidentaux et certains textes ottomans postérieurs ont popularisé l'image de Bayezid Iᵉʳ enfermé dans une cage de fer. Les historiens modernes (Colin Imber, Beatrice Forbes Manz) considèrent que cette tradition relève largement de la dramatisation polémique : si la captivité du sultan fut étroitement surveillée et humiliante, l'existence d'une cage de fer stricto sensu reste incertaine.",
+    "image": "",
+    "themes": [
+      "guerre"
+    ],
+    "lat": 39.9208,
+    "lng": 32.854
+  },
+  {
+    "id": 3441,
+    "titre": "Jean de Béthencourt et Gadifer de La Salle lancent la conquête des îles Canaries",
+    "date": 1402,
+    "date_fin": 1405,
+    "zones": [
+      "France",
+      "Castille"
+    ],
+    "type": 3,
+    "description": "À la fin du XIVᵉ siècle, l'archipel des Îles Canaries — peuplé de sociétés autochtones d'origine berbère désignées collectivement sous le nom de Guanches (ou insulaires canariens, majos à Lanzarote et Fuerteventura, bimbaches à El Hierro, guanches proprement dits à Ténérife) — n'avait subi jusqu'alors que des raids esclavagistes ponctuels. En 1402, le seigneur normand Jean de Béthencourt (baron de Saint-Martin-le-Gaillard, lié à Grainville-la-Teinturière et le chevalier poitevin Gadifer de La Salle arment une expédition à La Rochelle pour coloniser les îles et y implanter une seigneurie chrétienne.\n\nDébarquement à Lanzarote et alliance avec Guadarfía (1402) : Après avoir fait escale à Cadix, les Normands débarquent à Lanzarote, où ils élèvent le fort de Rubicón ; plutôt que d'exterminer d'emblée les insulaires, Béthencourt compose avec le chef local Guadarfía, tout en laissant se développer les razzias et captures d'esclaves par ses hommes.\n\nRivalité avec Gadifer de La Salle et vassalisation de la Castille (1402–1404) : Confronté aux désertions, à l'hostilité des majos de Fuerteventura et à la rupture avec Gadifer de La Salle (qui rentre en Europe pour plaider sa cause), Jean de Béthencourt prête hommage au roi Henri III de Castille (traité de 1402–1404) afin d'obtenir vivres, renforts et légitimité juridique sur l'archipel.\n\nSoumission de Fuerteventura et d'El Hierro (1404–1405) : Avec l'appui castillan, Béthencourt achève la conquête des îles dites « de señorío » : Fuerteventura (partagée entre deux rois locaux puis soumise en 1404–1405) et El Hierro (1405), où la population est en grande partie réduite en servitude ou déportée ; les grandes îles centrales et occidentales (Grande Canarie, Ténérife, La Palma) échapperont en revanche à son contrôle et ne seront conquises par la Couronne de Castille qu'à la fin du XVᵉ siècle (1478–1496).\nL'entreprise de Jean de Béthencourt (1402–1405) inaugure la première colonisation européenne durable d'un espace insulaire extra-européen à la fin du Moyen Âge. Comme l'ont montré Felipe Fernández-Armesto, John Mercer et Antonio Rumeu de Armas, elle combine des ressorts féodaux traditionnels (quête d'un señorío nobiliaire, vasselage castillan) avec des pratiques d'extraction coloniale (traite insulaire, évangélisation forcée, introduction de cultures et de bétail).\n\nSur le plan démographique et anthropologique, la formulation « les Guanches sont massacrés » doit être nuancée : il n'y eut pas un massacre unique et simultané de l'ensemble des Canariens par Béthencourt, mais un processus étalé sur près d'un siècle mêlant guerres de conquête, razzias esclavagistes, déportations, acculturation et surtout chocs épidémiologiques qui décimèrent les populations autochtones — particulièrement lors de la conquête castillane tardive de Ténérife (1494–1496).\n\nDouble version et biais seigneurial (Felipe Fernández-Armesto) : Conservé en deux rédactions (une version G plus proche de Gadifer de La Salle, critique envers les abus de Béthencourt, et une version B remaniée après 1419 pour glorifier Jean de Béthencourt et son neveu Maciot), Le Canarien constitue une source irremplaçable mais partiale sur les mœurs des insulaires et la conduite de la conquête.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Jean_de_B%C3%A9thencourt.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "themes": [
+      "guerre",
+      "sciences"
+    ],
+    "legende": "Gravure représentant Jean de Bèthencourt, conquérant normand des îles Canaries (XVIe siècle).",
+    "lat": 29.0397,
+    "lng": -13.6363
+  },
+  {
     "id": 200,
     "titre": "Jean VII Paléologue  (à Thessalonique)",
     "date": 1403,
@@ -51838,6 +52098,42 @@
     "lng": 96
   },
   {
+    "id": 3443,
+    "titre": "Pays-Bas bourguignons : mort de Philippe II le Hardi et avènement de Jean sans Peur comme duc de Bourgogne",
+    "date": 1404,
+    "mois": 4,
+    "zones": [
+      "France",
+      "Flandre"
+    ],
+    "type": 3,
+    "description": "Quatrième fils du roi Jean II le Bon, Philippe II le Hardi avait bâti en quatre décennies l'un des ensembles princiers les plus puissants d'Europe occidentale : duc de Bourgogne depuis 1363, il avait épousé en 1369 Marguerite de Male, héritière des comtés de Flandre, d'Artois, de Rethel et de Nevers ainsi que de la Franche-Comté, tout en exerçant une influence considérable sur la cour de France durant la maladie de son neveu Charles VI.\n\nSa mort en déplacement au printemps 1404 ouvre une nouvelle phase, beaucoup plus conflictuelle, de la politique bourguignonne :\n\nDécès de Philippe le Hardi à Halle et transfert de sa dépouille à Dijon (avril–juin 1404) : Tombé malade en voyage vers les Pays-Bas, Philippe II meurt le 27 avril 1404 à Halle (duché de Brabant) ; son corps est embaumé et transporté à travers les États bourguignons jusqu'à la chartreuse de Champmol, près de Dijon, où il rejoint le programme funéraire monumental animé par Claus Sluter.\n\nL'avènement de Jean sans Peur et le partage des apanages cadets : Son fils aîné Jean sans Peur (déjà comte de Nevers et auréolé de son prestige militaire à Nicopolis en 1396) recueille le duché de Bourgogne, la Franche-Comté, la Flandre et l'Artois, tandis que ses frères cadets reçoivent des apanages distincts (Antoine en Brabant et Limbourg par héritage maternel/brabançon ultérieur, Philippe de Nevers en Nivernais et Rethel).\n\nRupture de l'équilibre princier à Paris : Moins soucieux que son père de ménager la branche d'Orléans et la reine Isabeau de Bavière, Jean sans Peur s'engage rapidement dans une rivalité frontale avec Louis d'Orléans pour le contrôle du Conseil royal à Paris, préparant l'assassinat de ce dernier en novembre 1407 et l'enlisement de la guerre civile entre Armagnacs et Bourguignons.\nLa succession de 1404 marque la transition d'une construction dynastique d'alliance vers une puissance autonome et belligérante. Comme l'ont souligné Bertrand Schnerb, Richard Vaughan et Élodie Lecuppre-Desjardin, l'« État bourguignon » n'est pas encore un territoire unifié, mais un agrégat de principautés aux coutumes divergentes ; sous Jean sans Peur, la défense de ces intérêts se conjugue à une confrontation ouverte avec la royauté Valois, affaiblissant durablement le royaume de France face à l'Angleterre lancastrienne.\n\nEndettement et continuité cérémonielle (Bertrand Schnerb) : Les registres comptables montrent que Philippe le Hardi laissait une situation financière très lourde (liée à ses largesses somptuaires, aux pensions et aux frais de guerre), que Jean sans Peur doit gérer dès 1404–1405 tout en maintenant l'éclat symbolique de sa maison face aux chroniqueurs partisans d'Orléans (comme le Religieux de Saint-Denis) et à ses propres historiographes.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Dijon_-_Mus%C3%A9e_des_Beaux-Arts_-_Tombeaux_des_Ducs_de_Bourgogne_-_01.jpg/1920px-Dijon_-_Mus%C3%A9e_des_Beaux-Arts_-_Tombeaux_des_Ducs_de_Bourgogne_-_01.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "themes": [
+      "politique"
+    ],
+    "legende": "Le tombeau de Philippe le Hardi au palais des ducs de Bourgogne de Dijon.",
+    "lat": 50.7361,
+    "lng": 4.2374
+  },
+  {
+    "id": 3445,
+    "titre": "Jean Froissart achève les Chroniques, grande fresque de la guerre de Cent Ans",
+    "date": 1404,
+    "zones": [
+      "France"
+    ],
+    "type": 3,
+    "description": "Né vers 1337 dans le comté de Hainaut à Valenciennes, clerc séculier issu de la bourgeoisie marchande, Jean Froissart parcourt pendant près de quarante ans les cours princières d'Angleterre, de France, d'Écosse, de Flandre, de Béarn et de Brabant. D'abord poète et chroniqueur au service de la reine Philippa de Hainaut (épouse d'Édouard III d'Angleterre) à Londres dans les années 1360, il entreprend après la mort de cette dernière (1369) la rédaction de sa grande œuvre en prose française : les Chroniques de France, d'Angleterre et des païs voisins, divisées en quatre Livres.\n\nLivre I (couvrant 1322–1377) : Reprend et amplifie d'abord la chronique du Liégeois Jean Le Bel, avant de s'en émanciper pour relater les premières grandes campagnes de la guerre de Cent Ans (Crécy, Calais, Poitiers, Nájera) ; Froissart en livrera plusieurs rédactions successives (version dite « d'Amiens », version « de Rome »), faisant évoluer ses sympathies politiques d'un prisme anglophile vers un regard plus favorable aux intérêts français et hainuyers.\n\nLivre II (1378–1385) : Met en lumière l'intensification des crises sociales et urbaines en Europe occidentale — la grande révolte des villes flamandes conduite par Philippe van Artevelde (bataille de Roosebeke, 1382), la révolte des Travailleurs anglais de 1381 et les troubles des Maillotins à Paris —, tout en déplorant la violence des soulèvements populaires face à l'ordre seigneurial.\n\nLivres III (1385–1389) et IV (1389–1400) : S'appuient largement sur les enquêtes orales directes menées par l'auteur auprès des chevaliers et hérauts d'armes — notamment son célèbre séjour à la cour de Gaston Fébus, comte de Foix-Béarn, à Orthez (hiver 1388–1389) — et décrivent le désenchantement progressif du monde chevaleresque : la folie de Charles VI (1392), la défaite des croisés à Nicopolis (1396) et la déposition de Richard II d'Angleterre (1399–1400).\nLes Chroniques de Jean Froissart marquent le triomphe de l'histoire profane en langue vernaculaire et de la méthode d'enquête orale. Comme l'ont souligné Peter Ainsworth, Michel Zink, Philippe Contamine et Bernard Guenée, Froissart ne cherche pas seulement à compiler des annales : il ambitionne de préserver la mémoire des « grans merveilles et biaux faits d'armes » afin d'offrir aux jeunes chevaliers un miroir de prouesse et d'honneur.\n\nToutefois, son œuvre dépasse le simple idéal courtois : témoin lucide d'un siècle traversé par les mutations militaires (essor de l'infanterie et de l'archerie anglaise, rançons, mercenariat des Grandes Compagnies) et par les convulsions sociales, Froissart enregistre — parfois malgré lui — la crise profonde de l'éthique chevaleresque et la brutalité croissante de la guerre, de la mise à sac de Limoges (1370) aux exécutions politiques de la fin du siècle.\nUne tradition manuscrite complexe et évolutive (Peter Ainsworth et George Diller) : Aucun manuscrit autographe ne subsiste, mais plus de cent cinquante manuscrits enluminés — produits notamment à Paris et dans les Pays-Bas bourguignons au XVᵉ siècle — témoignent de l'immense succès européen de l'œuvre. La confrontation des différentes rédactions du Livre I (notamment la version tardive de Rome, rédigée après 1400) montre comment Froissart réécrit ses récits en fonction de ses mécènes successifs (Guy de Châtillon comte de Blois, Guillaume de Hainaut, Jean de Namur) et de ses propres désillusions.\n\nPrécision descriptive et approximations factuelles : Si la valeur de témoignage sociologique et culturel est inestimable (codes d'honneur, cérémonial, mentalités aristocratiques), les chronologies, les effectifs militaires et la géographie de certains récits rapportés par ouï-dire comportent de fréquentes erreurs ou amplifications dramatiques qui doivent systématiquement être recoupées avec les actes d'archives et les chroniques royales (telles que la Chronique du Religieux de Saint-Denis).",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Jean-Froissart.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "themes": [
+      "litterature"
+    ],
+    "legende": "Portrait à la sanguine de Jean Froissart dans le Recueil d'Arras (Bibliothèque municipale d'Arras).",
+    "lat": 50.3579,
+    "lng": 3.5235
+  },
+  {
     "id": 1360,
     "titre": "Cathédrale latine de Lviv en style gothique",
     "date": 1405,
@@ -51852,6 +52148,42 @@
     ],
     "lat": 49.842,
     "lng": 24.0316
+  },
+  {
+    "id": 3442,
+    "titre": "Christine de Pizan achève Le Livre de la Cité des Dames",
+    "date": 1405,
+    "mois": 3,
+    "zones": [
+      "France"
+    ],
+    "type": 3,
+    "description": "Née à Venise vers 1364, fille du médecin et astrologue Thomas de Pizan appelé à la cour de Charles V, Christine de Pizan s'impose au tournant du XVᵉ siècle comme l'une des premières femmes de lettres professionnelles d'Europe : devenue veuve à vingt-cinq ans avec trois enfants à charge, elle assure sa subsistance et son indépendance par sa plume et son atelier de copie et d'enluminure au cœur de la capitale française. Après s'être illustrée dans la première grande controverse littéraire française — la querelle du Roman de la Rose (1401–1402), où elle attaque la misogynie des continuateurs de Jean de Meung —, elle entreprend une œuvre allégorique et encyclopédique sans équivalent.\n\nAchevé au printemps 1405, Le Livre de la Cité des Dames répond méthodiquement aux préjugés savants et cléricaux de son temps :\n\nL'architecture allégorique guidée par trois Vertus : Abattue par la lecture du Lamentationes Matheoli (poème satirique misogyne de Mathieu de Boulogne), la narratrice voit lui apparaître trois figures couronnées — Raison, Droiture et Justice — qui l'exhortent à bâtir, par le récit historique et exemplaire, une cité fortifiée imprenable destinée à abriter les femmes vertueuses et calomniées de tous les temps.\n\nUne galerie universelle d'exempla féminins : Répartie en trois livres, l'œuvre mobilise des figures mythologiques, bibliques, antiques et chrétiennes (Sémiramis, les Amazones, Sapho, Christine d'Égypte, les sibylles, les saintes martyres, mais aussi des contemporaines comme la reine Isabeau de Bavière) pour démontrer l'égalité intellectuelle et morale des femmes et réfuter l'idée d'une infériorité naturelle.\n\nLe prolongement social (Le Livre des Trois Vertus, 1405) : Rédigé immédiatement après, Le Livre des Trois Vertus (ou Trésor de la Cité des Dames) décline ce programme en un manuel de conduite concret adressé à toutes les conditions féminines — des princesses et grandes dames aux bourgeoises, artisanes et paysannes.\nLe Livre de la Cité des Dames (1405) marque l'acte de naissance moderne de la « querelle des femmes » et une étape décisive de l'humanisme pré-renaissant en France. Comme l'ont démontré Earl Jeffrey Richards, Thérèse Moreau, Simone Roux et Claude Gauvard, Christine de Pizan y opère un renversement épistémologique majeur : elle détourne le genre encyclopédique masculin (et particulièrement le De mulieribus claris de Boccace, qu'elle adapte et corrige en profondeur) pour substituer au discours clérical d'autorité l'expérience vécue des femmes et la démonstration par la raison.\n\nSur le plan politique, l'ouvrage s'inscrit dans un contexte de crise aiguë du royaume de France (folie intermittente de Charles VI, rivalité croissante entre les maisons d'Orléans et de Bourgogne). En dédiant ses manuscrits enluminés aux plus hauts mécènes de la cour (notamment la reine Isabeau de Bavière et le duc de Berry), Christine de Pizan défend tout à la fois la dignité féminine, la cohésion morale des élites et la paix civile du royaume.\nL'atelier parisien et le contrôle auctorial (Gilbert Ouy et Christine Reno) : Plusieurs manuscrits luxueux du début du XVᵉ siècle (conservés à la Bibliothèque nationale de France, à la British Library et à la Bibliothèque royale de Belgique) ont été copiés sous la supervision directe de Christine de Pizan elle-même, permettant d'étudier au plus près son texte, sa mise en page et le programme iconographique qu'elle commandait aux enlumineurs (tels que le Maître de la Cité des Dames).\n\nLe débat sur le qualificatif de « féministe » : Les historiennes et médiévistes modernes (notamment Thérèse Moreau, Joan Kelly et Mathilde Laigle) soulignent qu'il convient d'éviter tout anachronisme : si Christine de Pizan revendique avec force la capacité intellectuelle des femmes, l'accès à l'instruction et la protection contre les violences conjugales ou verbales, elle ne remet pas en cause la hiérarchie sociale féodale ni l'ordre chrétien traditionnel, inscrivant son plaidoyer dans le cadre moral et théologique du début du XVᵉ siècle.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Christine_de_Pisan_-_cathedra.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "themes": [
+      "litterature"
+    ],
+    "legende": "Extrait d'un recueil des œuvres de Christine de Pizan commandé en 1413 et réalisé par son scriptorium à Paris. Manuscrit complet : https://sites.google.com/view/harley4431/",
+    "lat": 48.8535,
+    "lng": 2.3484
+  },
+  {
+    "id": 3444,
+    "titre": "Mort de Tamerlan en route vers la Chine et éclatement de son empire",
+    "date": 1405,
+    "mois": 2,
+    "zones": [
+      "Asie centrale"
+    ],
+    "type": 3,
+    "description": "Au lendemain de sa victoire décisive sur le sultan ottoman Bayezid Iᵉʳ à Ankara (juillet 1402) et de la consolidation de son autorité sur l'Iran et l'Asie centrale, Tamerlan — alors âgé de près de soixante-neuf ans et affaibli par la maladie — lance à l'hiver 1404–1405 une ultime et gigantesque campagne militaire destinée à conquérir la Chine des Ming, profitant des tensions successorales internes chinoises et de l'arrêt des tributs.\n\nLa mort à Otrar et l'arrêt de la campagne de Chine (18 février 1405) : Parti de Samarcande au milieu d'un hiver exceptionnellement rigoureux, l'émir atteint la ville-étape d'Otrar, sur le Syr-Daria, où il est terrassé par une forte fièvre ; il s'éteint le 18 février 1405 après avoir désigné son petit-fils Pir Muhammad (fils de Jahangir) comme héritier universel. L'expédition contre la Chine est aussitôt annulée et la dépouille de Tamerlan est rapatriée à Samarcande pour être inhumée dans le mausolée du Gour-Émir.\n\nGuerre de succession et effondrement de l'unité impériale (1405–1409) : L'héritier désigné Pir Muhammad, alors éloigné dans le Kandahar, ne parvient pas à s'imposer face aux ambitions de ses cousins et oncles ; à Samarcande, Khalil Sultan s'empare brièvement du trésor et du pouvoir (1405–1409), tandis que dans l'ouest et le sud, Miran Shah et ses fils disputent l'Azerbaïdjan et l'Irak aux puissances turcomanes (notamment les Qara Qoyunlu de Qara Yusuf, qui reprennent rapidement Tabriz et Bagdad).\n\nLa stabilisation partielle sous Shah Rukh à Hérat (1409–1447) : Au terme de plusieurs années de guerres fratricides, le plus jeune fils de Tamerlan, Shah Rukh, parvient à vaincre Khalil Sultan et à réunifier une grande partie du Khorassan, de la Transoxiane et de l'Iran central ; il transfère toutefois la capitale impériale vers Hérat, inaugurant la Renaissance timouride (arts, architecture, historiographie), sans jamais rétablir l'emprise conquérante et la terreur militaire de son père sur l'Anatolie, l'Inde ou la steppe pontique.\nLa mort de Tamerlan en février 1405 met à nu la fragilité structurelle d'un empire purement personnel et patrimonial. Comme l'ont démontré Beatrice Forbes Manz, Jean-Paul Roux et René Grousset, l'État timouride ne reposait ni sur une bureaucratie centralisée homogène ni sur un ordre successoral primogénitural fixe, mais sur le charisme militaire du conquérant et le principe turco-mongol du partage appanagé entre les princes de la dynastie (ulus / soyurghal).\n\nDès lors que la force fédératrice de Tamerlan disparaît, la dislocation est mécanique : les marches occidentales (Irak, Azerbaïdjan, Anatolie) échappent rapidement aux Timourides au profit des confédérations turcomanes (Qara Qoyunlu puis Aq Qoyunlu) et de la reconstitution de l'Empire ottoman, tandis que le cœur irano-transoxianais évolue d'un empire de pillage nomade vers une brillante monarchie sédentaire et lettrée centrée sur Hérat et Samarcande.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/81/Timur_seated_%28earliest_known_portrait%29%2C_Timurid_genealogy%2C_1405-1409%2C_Samarkand_%28TSMK%2C_H2152%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "themes": [
+      "politique"
+    ],
+    "legende": "Tamerlan assis, généalogie timuride, 1405–1409, Samarcande (TSMK, H2152) « 167 HUSAIN B. ALI SHAH (actif au début du XVe siècle) Généalogie turco-mongole, probablement pour Khalil Sultan 1405-9, Samarcande (?), Ouzbékistan Pigment opaque et encre sur papier, 68 × 50 cm (folio) Topkapı Sarayı Muzesi, Istanbul,",
+    "lat": 42.8522,
+    "lng": 68.3026
   },
   {
     "id": 166,
@@ -51950,6 +52282,43 @@
     "serie": "Guerre sardo-catalane"
   },
   {
+    "id": 3446,
+    "titre": "Jean sans Peur fait assassiner Louis d'Orléans à Paris, plongeant le royaume dans la guerre civile",
+    "date": 1407,
+    "mois": 11,
+    "zones": [
+      "France"
+    ],
+    "type": 3,
+    "description": "Depuis les premières crises de folie du roi Charles VI en 1392, le gouvernement du royaume de France est devenu l'enjeu d'une rivalité acharnée entre les deux principaux princes du sang : le frère du roi, Louis d'Orléans (homme brillant, mécène raffiné et partisan d'une fiscalité royale renforcée pour financer la guerre contre l'Angleterre), et son cousin germain le duc de Bourgogne Jean sans Peur (qui a succédé à son père Philippe le Hardi en avril 1404 et s'appuie sur la démagogie antifiscale ainsi que sur le réseau des villes flamandes et de l'Université de Paris). Malgré plusieurs réconciliations solennelles — la dernière remontant au 20 novembre 1407 —, l'antagonisme politique et financier atteint son paroxysme à l'automne 1407.\n\nLe guet-apens de la rue Vieille-du-Temple (23 novembre 1407) : Dans la soirée du 23 novembre 1407, alors que Louis d'Orléans quitte l'hôtel Barbette (où il vient de rendre visite à la reine Isabeau de Bavière, récemment accouchée) pour regagner son hôtel de Bohême sous une escorte réduite, une quinzaine d'hommes armés et masqués — dirigés par le gentilhomme normand Raoulet d'Anquetonville, ancien officier financier révoqué par le duc d'Orléans — surgissent d'une maison louée à proximité de la porte Barbette ; le duc est jeté à bas de sa mule, a la main gauche tranchée d'un coup de hache et le crâne fendu.\n\nL'aveu de Jean sans Peur et la justification théologique (Jean Petit, 1408) : Alors que l'enquête menée par le prévôt de Paris Guillaume de Tignonville remonte rapidement jusqu'à l'hôtel d'Artois (résidence parisienne du duc de Bourgogne), Jean sans Peur avoue publiquement le meurtre devant le conseil des princes avant de fuir vers ses terres flamandes ; en mars 1408, il fait prononcer à Paris devant le dauphin et les princes par le théologien normand Jean Petit une célèbre Justification présentant l'assassinat comme un tyrannicide légitime destiné à sauver le roi et le royaume.\n\nLe basculement dans la guerre civile (Armagnacs contre Bourguignons) : L'impunité de fait accordée à Jean sans Peur (paix précaire de Chartres en mars 1409) indigne la veuve de la victime, Valentine Visconti, puis son gendre et nouveau chef du parti orléanais, le comte Bernard VII d'Armagnac (ligue de Gien, 1410). Le royaume se fracture alors en une guerre civile sanglante qui ouvre la voie à la reprise victorieuse des offensives anglaises d'Henri V (Azincourt, 1415).\nL'assassinat de Louis d'Orléans (23 novembre 1407) constitue l'acte de rupture majeur qui transforme une rivalité de factions curiales en une véritable guerre civile d'État. Comme l'ont démontré Bernard Guenée, Bertrand Schnerb, Jean Favier et Claude Gauvard, le crime de la rue Vieille-du-Temple brise un tabou fondamental : l'inviolabilité du sang royal. En osant faire assassiner en plein cœur de la capitale le propre frère du souverain, Jean sans Peur détruit la fiction de l'unité dynastique des Valois.\n\nSur le plan de la théorie politique, la controverse déclenchée par l'apologie de Jean Petit (Justification du duc de Bourgogne, 1408) marque le grand débat médiéval sur le tyrannicide : condamnés par le chancelier de l'Université de Paris Jean Gerson et portés jusqu'au concile de Constance (1414–1418), les arguments bourguignons révèlent la profonde crise de légitimité d'une monarchie affaiblie par l'incapacité du roi, où chaque parti prétend incarner le « bien public » (res publica) au prix de la violence armée.\n\nL'accord factuel et les biais partisans (Bernard Guenée) : Le déroulement matériel du meurtre est établi avec une grande précision par les dépositions recueillies par le prévôt Guillaume de Tignonville, reprises dans la Chronique du Religieux de Saint-Denis (Michel Pintoin, généralement hostile à la violence bourguignonne) et chez Enguerrand de Monstrelet (plus proche des milieux bourguignons). En revanche, les accusations infamantes portées contre Louis d'Orléans — sorcellerie supposée contre le roi Charles VI, détournement des aides fiscales ou liaison adultère avec la reine Isabeau de Bavière — relèvent en grande partie de la propagande postérieure élaborée par Jean Petit et l'entourage de Jean sans Peur pour légitimer un meurtre politique prémédité.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Assassinat_du_duc_d%27Orl%C3%A9ans%2C_rue_barbette._%28IFF_18_p.226%29%2C_G.10364.jpg/960px-Assassinat_du_duc_d%27Orl%C3%A9ans%2C_rue_barbette._%28IFF_18_p.226%29%2C_G.10364.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "themes": [
+      "politique",
+      "revolte"
+    ],
+    "legende": "Auteur(s): Boulanger, Louis Candide (Vercelli, 11–05–1806 - Dijon, 05–03–1867), dessinateur-lithographe Frey, Jean Georges (Rixheim, 16–09–1798), imprimeur Autre titre: (Salon de 1833) (Sous-titre) Date de production: En 1833 Datation en siècle: 19e siècle Type(s) d'objet(s): Estampe, Arts graphique",
+    "lat": 48.8589,
+    "lng": 2.32
+  },
+  {
+    "id": 3448,
+    "titre": "Gênes : Fondation de la Casa di San Giorgio institutionalisation des Mahones",
+    "date": 1407,
+    "mois": 4,
+    "zones": [
+      "Italie"
+    ],
+    "type": 4,
+    "description": "Au tournant des XIVᵉ et XVᵉ siècles, la république de Gênes est exsangue financièrement : les guerres maritimes à répétition contre Venise (notamment la guerre de Chioggia, 1378–1381), les luttes incessantes entre factions urbaines (alberghi) et la perte d'autonomie politique qui conduit la Commune à se placer sous le protectorat du roi de France Charles VI (1396) ont multiplié les emprunts publics forcés (compere). Pour rembourser les créanciers — citoyens marchands et familles patriciennes —, l'État communal leur avait déjà cédé le produit de nombreuses taxes indirectes (gabelle) et même des droits sur ses possessions d'outre-mer.\n\nLe 27 avril 1407, afin d'unifier cette dette fragmentée et d'assainir les finances publiques, le gouverneur Jean II Le Meingre (Boucicaut) et les magistrats génois fondent l'Officium Procuratorum Sancti Georgii, installé quelques années plus tard dans l'ancien palais des Capitaines du Peuple, le célèbre Palazzo San Giorgio :\n\nConsolidation de la dette publique et création des luoghi : Toutes les anciennes compere sont fusionnées en un fonds unique portant intérêt fixe (abaissé à 7 %) divisé en titres négociables (luoghi), garantis par les revenus fiscaux de la Commune. L'institution est gérée de manière autonome par huit protecteurs (Protettori) élus parmi les principaux créanciers.\n\nDu syndicat de créanciers à la banque de dépôt et de virement (1408) : Dès 1408, la Casa di San Giorgio développe des activités bancaires classiques — dépôts, virements scripturaux (giro) et avances à court terme —, qui feront d'elle l'une des premières banques publiques d'Europe occidentale.\n\nTransfert de souveraineté coloniale et territoriale (XVe siècle) : Incapable de défendre et de financer ses comptoirs menacés par l'expansion ottomane et les révoltes locales, la Commune transfère progressivement à la Casa di San Giorgio la propriété et l'administration directe d'une part majeure de son empire : Famagouste à Chypre (1447), les colonies de la mer Noire autour de Caffa en Crimée (1453) et l'île de Corse (1453), faisant de la banque un véritable « État dans l'État » qui subsistera jusqu'en 1805.\n\nLa fondation de la Casa di San Giorgio (1407) représente l'aboutissement de la privatisation partielle de la souveraineté financière dans les cités-États italiennes. Comme l'ont démontré Jacques Heers, Giuseppe Felloni et Carlo Taviani, l'institution répond à un paradoxe fondamental de la vie politique génoise : alors que la Commune est chroniquement instable, divisée par les factions et soumise à des protectorats étrangers (France, Milan), la Casa di San Giorgio garantit la continuité institutionnelle, le crédit public et la défense des intérêts patrimoniaux de l'oligarchie marchande.\n\nMachiavel lui-même, dans ses Histoires florentines (Livre VIII), célébrera ce modèle inédit en le décrivant comme une véritable seconde république au sein de Gênes, capable de préserver des lois stables, des magistrats respectés et une puissance territoriale propre face aux turbulences de l'État communal.\n\nL'image d'une « banque moderne » à nuancer (Jacques Heers et Giuseppe Felloni) : Si la Casa di San Giorgio est souvent présentée comme l'ancêtre direct des banques centrales ou des sociétés par actions modernes, les historiens rappellent que sa vocation première en 1407 était avant tout fiscale et patrimoniale (la gestion consolidée de la dette communale). Par ailleurs, son activité de banque de dépôt fut plusieurs fois suspendue au cours du XVᵉ siècle (notamment en 1444) en raison des difficultés de trésorerie liées à ses engagements coloniaux et militaires, avant de renaître durablement au XVIᵉ siècle.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Genova-Palazzo_San_Giorgio-DSCF7704.JPG/960px-Genova-Palazzo_San_Giorgio-DSCF7704.JPG?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "themes": [
+      "economie"
+    ],
+    "legende": "Façade principale du palais San Giorgio",
+    "lat": 44.4073,
+    "lng": 8.9339
+  },
+  {
     "id": 953,
     "titre": "Alexandre III, fresques du Palazzo Pubblico de Sienne.",
     "date": 1408,
@@ -51984,6 +52353,23 @@
     "lat": 40.0913,
     "lng": 9.0306,
     "serie": "Guerre sardo-catalane"
+  },
+  {
+    "id": 3451,
+    "titre": "Principauté de Liège : Jean sans Peur écrase les milices liégeoises à la bataille d'Othée",
+    "date": 1408,
+    "mois": 9,
+    "zones": [
+      "Flandre"
+    ],
+    "type": 4,
+    "description": "Depuis son élection en 1390, le prince-évêque de Liège, Jean de Bavière (frère du comte Guillaume de Hainaut et beau-frère du duc de Bourgogne Jean sans Peur), gouverne de manière autoritaire sans jamais prendre les ordres majeurs, suscitant l'hostilité croissante des métiers urbains et des communes liégeoises. En 1406–1407, les insurgés — connus sous le nom de Haidroits (les « sans-droit » ou défenseurs de leurs privilèges) — chassent le prélat, élisent un nouvel évêque rival (Thierry de Perwez) et assiègent Jean de Bavière dans la ville fortifiée de Maastricht.\n\nMenacé de voir s'effondrer un pion essentiel de l'alliance dynastique bourguignonne dans les Pays-Bas, Jean sans Peur — alors en difficulté politique à Paris après l'assassinat de Louis d'Orléans en novembre 1407 — lève une armée de chevaliers bourguignons, flamands, picards et hainuyers pour secourir son beau-frère :\n\nL'affrontement d'Othée (23 septembre 1408) : Contraints de lever le siège de Maastricht, les Liégeois (organisés en infanterie urbaine autour de leurs chariots et bannières) marchent à la rencontre des princes. Sur la plaine d'Othée, Jean sans Peur combine une charge frontale de sa chevalerie et une manœuvre de contournement par la cavalerie d'aile : l'infanterie communale est enfoncée, encerclée et massacrée sans quartier (aucun prisonnier n'étant admis selon l'ordre princier).\n\nLa répression implacable et le surnom de « Sans Pitié » : Thierry de Perwez et son père sont tués sur le champ de bataille ; les jours suivants, Jean de Bavière fait exécuter les chefs rebelles, confisque les chartes communales et impose la lourde amende de la « Sentence de Lille » (octobre 1408), gagnant dans l'historiographie le surnom de Jean sans Pitié.\n\nLe triomphe politique de Jean sans Peur : Auréolé de cette victoire éclatante, le duc de Bourgogne (dont le siège dynastique demeure à Dijon rentre en position de force à Paris dès novembre 1408, contraignant la cour royale de Charles VI et la reine Isabeau de Bavière à accepter la paix de Chartres (mars 1409) qui l'absout de fait du meurtre de Louis d'Orléans.\nLa bataille d'Othée (23 septembre 1408) s'inscrit dans la longue série des affrontements entre la chevalerie princière et les milices communales du XIVᵉ et du début du XVᵉ siècle (après Courtrai en 1302, Cassel en 1328 et Roosebeke en 1382). Comme l'ont démontré Bertrand Schnerb, Richard Vaughan et Philippe Contamine, Othée confirme la supériorité tactique d'une cavalerie lourde coordonnée face à une infanterie civique mal protégée sur terrain découvert, lorsque cette dernière abandonne la défense statique de ses remparts.\n\nSur le plan géopolitique, la victoire d'Othée marque une étape décisive dans la construction de l'influence bourguignonne sur les Pays-Bas méridionaux : en brisant l'autonomie des bonnes villes liégeoises et en maintenant son beau-frère sur le trône épiscopal, Jean sans Peur sécurise le flanc oriental de ses domaines et démontre sa capacité à mobiliser rapidement une puissance militaire autonome face au royaume de France affaibli.\nL'évaluation des pertes et l'amplification rhétorique (Enguerrand de Monstrelet et Religieux de Saint-Denis) : Les chroniqueurs contemporains — notamment Enguerrand de Monstrelet (proche des milieux bourguignons) et la Chronique du Religieux de Saint-Denis — s'accordent sur la brutalité exceptionnelle de la mêlée et le refus de toute rançon. Les chiffres avancés par les textes médiévaux (souvent portés à 20 000 ou 25 000 morts côté liégeois) relèvent toutefois de l'exagération épique : les historiens militaires modernes estiment généralement les pertes liégeoises à plusieurs milliers d'hommes, ce qui demeure néanmoins une saignée démographique majeure pour la principauté.",
+    "image": "",
+    "themes": [
+      "guerre"
+    ],
+    "lat": 50.667,
+    "lng": 5.4622
   },
   {
     "id": 1994,
@@ -52078,6 +52464,23 @@
     "legende": "v. Cette œuvre architecturale majeure présente un lien historique direct avec les événements : c'est l'émir Chaykh al-Mahmûdî qui, après avoir destitué et spolié Al-Musta'în de son trône temporel en novembre 1412, fonda ce somptueux complexe mosquée-madrasa pour asseoir son prestige royal et consacrer la domination définitive des officiers mamelouks sur les prétentions théocratiques califales.",
     "lat": 30.0444,
     "lng": 31.2357
+  },
+  {
+    "id": 3447,
+    "titre": "Cloître de l'abbaye de Gloucester invention des voûtes en éventail du gothique perpendiculaire",
+    "date": 1412,
+    "zones": [
+      "Angleterre"
+    ],
+    "type": 3,
+    "description": "Après l'inhumation du roi Édouard II assassiné en 1327 dans l'église abbatiale Saint-Pierre de Gloucester, l'afflux massif de pèlerins et les généreuses donations royales (notamment d'Édouard III) fournissent à la communauté bénédictine des ressources financières considérables. Dès les années 1330, les maîtres d'œuvre royaux transforment le chœur roman en y plaquant un réseau géométrique vertical inédit — acte de naissance du gothique perpendiculaire (Perpendicular Gothic).\n\nÀ partir de 1351 et jusqu'à son achèvement complet vers 1412, le chantier du grand cloître pousse cette révolution architecturale à son point de perfection :\n\nL'invention pionnière des voûtes en éventail (fan vaulting) : Dans les quatre galeries du cloître (en commençant par l'aile orientale sous l'abbé Thomas Horton vers 1351–1377, puis les ailes sud, ouest et nord sous Walter Frocester entre 1381 et 1412), les maçons remplacent les croisées d'ogives traditionnelles par des cônes concaves symétriques tapissés de fines nervures décoratives rayonnantes (lames et trilobes).\n\nUne œuvre de pierre taillée en continu (tas-de-charge monolithique) : Contrairement aux voûtes gothiques classiques où les nervures forment une ossature porteuse indépendante des voûtains, les voûtes en éventail de Gloucester sont appareillées en grands panneaux de pierre calcaire courbes (dalles jointives) où la nervure n'est plus structurelle mais sculptée directement dans la masse.\n\nDes espaces monastiques fonctionnels intégrés à la virtuosité géométrique : Le cloître ne sert pas seulement de lieu de procession et de méditation : la galerie sud conserve vingt niches d'étude et de copie (les carrels) où les moines travaillent à l'abri de larges baies vitrées, tandis que la galerie nord abrite le grand lavatorium (longue auge en pierre où les bénédictins se lavent les mains avant le réfectoire), encadré d'un fin remplage perpendiculaire.\n\nL'achèvement du cloître de Gloucester (vers 1412) constitue l'une des innovations techniques et esthétiques majeures du bas Moyen Âge anglais. Comme l'ont démontré Nikolaus Pevsner, John Harvey, Christopher Wilson et Jean Bony, le gothique perpendiculaire — né au lendemain de la Peste noire (1348–1349) dans un contexte de rationalisation des chantiers — rompt avec les courbes sinueuses et exubérantes du style curviligne (Decorated Style) pour privilégier la rigueur orthogonale, la répétition modulaire des panneaux et l'unité spatiale lumineuse.\n\nBien que les voûtes en éventail aient d'abord été expérimentées sur une portée modeste dans le cloître de Gloucester, elles inaugurent un langage architectural spécifiquement anglais qui s'épanouira à une échelle monumentale un siècle plus tard dans les grandes chapelles royales des Tudors (chapelle du King's College à Cambridge, chapelle d'Henri VII à l'abbaye de Westminster et chapelle Saint-Georges à Windsor).\n\nL'évolution stylistique et les débats sur l'inventeur des voûtes en éventail (John Harvey et Christopher Wilson) : Aucun nom d'architecte n'est formellement documenté pour le début du cloître vers 1351, mais les historiens de l'architecture attribuent généralement cette prouesse aux ateliers royaux de l'Ouest anglais (notamment l'entourage de William Ramsey ou de John Sponlee). L'examen attentif des raccords d'appareil entre l'aile est (plus ancienne, aux panneaux encore légèrement irréguliers) et les ailes sud, ouest et nord (achevées vers 1412) confirme une maîtrise géométrique progressive au fil de la seconde moitié du XIVᵉ siècle.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/The_Cloisters_at_Gloucester_Cathedral.jpg/1920px-The_Cloisters_at_Gloucester_Cathedral.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "themes": [
+      "art"
+    ],
+    "legende": "Le Grand Cloître.",
+    "lat": 51.8654,
+    "lng": -2.2458
   },
   {
     "id": 191,
@@ -52483,4 +52886,231 @@
     "sources": "Philippe de Commynes, Mémoires",
     "wikidata": "Q134452"
   }
+{
+    "id": 1004,
+    "titre": "La guerre civile du Jingnan renverse l'empereur Jianwen et porte Zhu Di (Yongle) sur le trône des Ming",
+    "date": 1399,
+    "mois": 8,
+    "date_fin": 1402,
+    "mois_fin": 7,
+    "zones": [
+      "Chine"
+    ],
+    "type": 3,
+    "description": "À la mort de Zhu Yuanzhang (empereur Hongwu, fondateur de la dynastie Ming, r. 1368–1398), la couronne revient à son jeune petit-fils Zhu Yunwen (empereur Jianwen, r. 1398–1402), le prince héritier étant décédé prématurément. Soucieux de renforcer l'autorité centrale de Nankin face aux puissants apanages militaires (fanwang) confiés aux fils du fondateur le long de la frontière mongole, le nouveau souverain et ses conseillers confucéens (Qi Tai, Huang Zicheng et Fang Xiaoru) entreprennent une politique brutale de démantèlement des principautés (xiaofan).\n\nEn quelques mois, cinq princes impériaux sont arrêtés, destitués ou poussés au suicide. Menacé à son tour, le plus puissant et le plus aguerri d'entre eux — Zhu Di, quatrième fils de Hongwu et prince de Yan, basé à Beiping (Pékin) — décide de prendre les devants :\n\nLe déclenchement du soulèvement (août 1399) : Sous le prétexte légitimiste de « pacifier les troubles » (jingnan, d'où le nom de la guerre) et de « purger les flancs du trône des ministres félons », Zhu Di s'empare de Beiping et élimine les représentants impériaux, s'appuyant sur des troupes aguerries par la lutte contre les Mongols ainsi que sur la cavalerie auxiliaire des Mongols Uriankhai.\n\nL'enlisement dans la plaine du Nord (1399–1401) : Bien que largement inférieures en nombre, les armées de Yan exploitent les erreurs stratégiques et la division du commandement loyaliste dirigé par le général Li Jinglong (batailles de Baigouhe en 1400 et de Dongchang). Le conflit se transforme en une guerre d'usure dévastatrice ravageant le Hebei et le Shandong.\n\nLa percée vers le Yangzi et la chute de Nankin (1402) : Profitant du renseignement fourni par des eunuques mécontents de la cour de Nankin, Zhu Di contourne les places fortes loyalistes du Nord au printemps 1402, franchit le Yangzi et marche directement sur la capitale. Le 13 juillet 1402, la porte de Jinchuan est ouverte de l'intérieur par les partisans de Yan ; le palais impérial est livré aux flammes (le corps de l'empereur Jianwen n'étant jamais formellement identifié, nourrissant une longue légende de fuite sous l'habit d'un moine bouddhiste). Zhu Di monte sur le trône sous le nom d'ère Yongle (« Félicité éternelle ») et fait exécuter les principaux fidèles du régime déchu, dont le célèbre lettré Fang Xiaoru (condamné à l'extermination de ses dix degrés de parenté).\n\nLa guerre civile du Jingnan (1399–1402) constitue la matrice directe du grand redéploiement des Ming au début du XVᵉ siècle. Comme l'ont démontré Frederick W. Mote, Shih-Shan Henry Tsai et Timothy Brook, l'usurpation de Yongle a eu trois conséquences structurelles majeures :\n\nL'affirmation du pouvoir personnel et le rôle des eunuques : Trahi par une partie de l'élite civile confucéenne du Sud, Yongle s'appuya durablement sur les eunuques (notamment Zheng He, l'amiral des grandes expéditions maritimes) et sur la police secrète impériale (Jinyiwei), posant les jalons de l'emprise bureaucratique des eunuques pour toute la suite de la dynastie.\n\nLa réorganisation des fiefs princiers : Paradoxalement, une fois parvenu au pouvoir, Yongle acheva la politique de son neveu déchu en privant définitivement les autres princes Ming de leurs commandements militaires autonomes afin d'éviter une nouvelle guerre civile.\n\nLe basculement géopolitique vers le Nord : Le souvenir traumatique de sa rupture avec les élites de Nankin conduisit Yongle à transférer la capitale impériale vers Pékin (1403–1421) et à y bâtir la Cité interdite (1406–1420), afin de légitimer son règne et de verrouiller directement la frontière des steppes.\n\nL'effacement et la manipulation des archives (Ming Shilu) : Dès son avènement en 1402, Yongle ordonna la saisie et la destruction des documents officiels du règne de Jianwen (allant jusqu'à supprimer purement et simplement son nom d'ère dans les registres officiels en prolongeant fictivement l'ère Hongwu jusqu'en 1402) et fit réécrire les Annales véridiques (Taizong Shilu) pour présenter sa rébellion comme un acte de piété filiale imposé par la tyrannie des conseillers de Nankin. Ce n'est qu'à la fin de la dynastie Ming et sous les Qing (lors de la compilation du Ming Shi) que la légitimité et le nom d'ère de Jianwen furent progressivement réhabilités.",
+    "image": "",
+    "themes": [
+      "politique",
+      "revolte",
+      "guerre"
+    ],
+    "lat": 32.0438,
+    "lng": 118.7789
+  },
+  {
+    "id": 1003,
+    "titre": "Construction de la Cité interdite à Pékin",
+    "date": 1406,
+    "date_fin": 1420,
+    "zones": [
+      "Chine"
+    ],
+    "type": 3,
+    "description": "Ayant décidé dès 1403 de transférer la capitale impériale de Nankin vers son ancien fief septentrional de Pékin, l'empereur Yongle ordonne en 1406 la construction d'un nouveau palais impérial sur l'emplacement remanié de l'ancienne capitale mongole des Yuan (Dadu). Ce chantier, l'un des plus vastes de l'histoire médiévale mondiale, mobilise les ressources humaines, forestières et minérales de tout l'empire pendant quatorze ans :\n\nUne mobilisation logistique sans précédent (1406–1417) : Des bois précieux — notamment le nanmu (sorte de laurier imputrescible) abattu dans les forêts montagneuses du Sichuan, du Yunnan et du Guizhou — sont acheminés par flottage sur le Yangzi puis par le Grand Canal fraîchement restauré (1415). Des blocs de marbre blanc extraits des carrières de Fangshan sont halés en hiver sur des routes verglacées arrosées d'eau, tandis que des fours impériaux à Suzhou produisent les célèbres « briques d'or » (jinzhuan) pour les dallages intérieurs.\n\nL'architecture symbolique et l'axe nord-sud (1417–1420) : Conçu par une équipe d'architectes et de maîtres-charpentiers dirigée notamment par Kuai Xiang, Cai Xin et Ruan An (un eunuque d'origine vietnamienne), le complexe couvre environ 72 hectares ceints d'un mur d'enceinte de 10 mètres et d'une douve de 52 mètres de large. Organisé selon une symétrie axiale rigoureuse, il s'articule en deux grands ensembles : la Cour extérieure (réservée aux cérémonies d'État autour des trois grands pavillons d'audience : Harmonie suprême, Harmonie du milieu et Harmonie préservée) et la Cour intérieure (résidence de l'empereur, de l'impératrice et des concubines).\n\nLe symbolisme cosmologique et la hiérarchie des couleurs : L'ensemble matérialise la centralité du Fils du Ciel : la couleur jaune des tuiles vernissées est strictement réservée à l'empereur, les parois sont peintes en rouge cinabre (couleur de la vitalité et du pouvoir), et le nombre neuf — chiffre impair associé à la plénitude impériale (yang) — commande les proportions des portes, des clous de bronze et de la légende des « 9 999 travées et demie » (le chiffre 10 000 étant réservé à l'Empereur céleste).\n\nla construction de la Cité interdite (1406–1420) remplit une fonction éminemment légitimatrice et cosmologique. Comme l'ont démontré Frederick W. Mote, Shih-Shan Henry Tsai et Nancy Shatzman Steinhardt, Yongle, parvenu au pouvoir par l'usurpation après la guerre civile du Jingnan (1399–1402), devait imposer son autorité symbolique à l'ensemble de l'élite confucéenne comme aux puissances tributaires venues d'Asie.\n\nEn reprenant les canons classiques du Zhouli (Rites des Zhou), la Cité interdite n'est pas seulement une résidence fortifiée : elle fonctionne comme un diagramme architectural de l'ordre cosmique, où l'architecture de bois à consoles (dougong) assure à la fois la majesté horizontale des toitures et une remarquable résistance sismique. L'édifice a ainsi servi de siège à vingt-quatre empereurs successifs des dynasties Ming et Qing jusqu'à l'abdication de Puyi en 1912.\n\nL'évaluation des effectifs mobilisés : Les sources historiographiques traditionnelles évoquent fréquemment un million d'ouvriers et cent mille artisans mobilisés pour le chantier. Les historiens modernes (Shih-Shan Henry Tsai, Timothy Brook) nuancent ces chiffres en distinguant la main-d'œuvre effectivement présente simultanément sur le site de Pékin de l'ensemble de la population mobilisée à l'échelle de l'empire sur quatorze ans pour la coupe du bois, l'extraction de pierre, le transport et la fabrication des briques.\n\nL'état actuel de l'édifice : Si le plan général et les fondations remontent bien à 1406–1420, la quasi-totalité des superstructures en bois visibles aujourd'hui date des reconstructions ultérieures des XVIIᵉ et XVIIIᵉ siècles (sous la dynastie Qing), les pavillons de bois ayant subi de nombreux incendies — à commencer par la destruction par la foudre des trois grands pavillons d'audience dès mai 1421, quelques mois seulement après l'inauguration.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/%E6%99%AF%E5%B1%B1%E5%85%AC%E5%9B%AD_%2820315852831%29-_cropped.jpg/1920px-%E6%99%AF%E5%B1%B1%E5%85%AC%E5%9B%AD_%2820315852831%29-_cropped.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "themes": [
+      "art",
+      "politique"
+    ],
+    "legende": "Admirez la Cité Interdite depuis le parc Jingshan",
+    "lat": 39.9057,
+    "lng": 116.3913
+  },
+  {
+    "id": 1001,
+    "titre": "Le concile de Pise dépose Grégoire XII et Benoît XIII et élit Alexandre V, aggravant le Grand Schisme",
+    "date": 1409,
+    "mois": 6,
+    "zones": [
+      "Papaute"
+    ],
+    "type": 3,
+    "description": "Depuis 1378, le Grand Schisme d'Occident divise la chrétienté latine entre deux obédiences concurrentes : celle de Rome (alors incarnée par Grégoire XII, élu en 1406) et celle d'Avignon (occupée par l'Aragonais Benoît XIII, élu en 1394). Las de l'échec des négociations directes et des tentatives de soustraction d'obédience, un groupe de cardinaux dissidents issus des deux camps — soutenus par l'Université de Paris, la royauté française et plusieurs princes européens — convoque un concile œcuménique à Pise au printemps 1409.\n\nLa déposition de Grégoire XII et Benoît XIII (5 juin 1409) : Réunis dans la cathédrale de Pise, les pères conciliaires déclarent les deux pontifes schismatiques, hérétiques, parjures et notoires fauteurs de scandale, prononçant leur déposition formelle et la vacance du Saint-Siège.\n\nL'élection d'Alexandre V (26 juin 1409) : Le conclave issu du concile élit Pierre de Candie, cardinal archevêque de Milan et ancien maître en théologie franciscain, qui prend le nom d'Alexandre V (r. 1409–1410), s'engageant à convoquer un nouveau concile de réforme avant de mourir subitement à Bologne en mai 1410 (succédé par Jean XXIII, dit l'antipape Jean XXIII).\n\nLe rejet des deux rivaux et la triple obédience : Ni Grégoire XII (appuyé par le roi Ladislas de Naples et le Palatinat) ni Benoît XIII (soutenu par la Couronne d'Aragon et l'Écosse) n'acceptent leur déposition ; loin d'éteindre le schisme, l'assemblée de Pise produit trois papes rivaux simultanés, rendant indispensable la réunion du concile de Constance (1414–1418).\nLe concile de Pise (1409) marque l'affirmation spectaculaire du conciliarisme face à la monarchie pontificale : en s'arrogeant le droit de juger et de déposer des papes en exercice, l'assemblée consacre la thèse selon laquelle l'Église universelle assemblée en concile détient une autorité supérieure à celle du pontife romain en cas de schisme ou d'hérésie.\n\nSur le plan pratique, l'échec canonique de la solution pisane illustre l'impasse d'une réforme dépourvue de consensus géopolitique complet : en traitant Grégoire XII et Benoît XIII comme de simples prétendants déchus plutôt que d'obtenir leur abdication concertée, les pères de Pise ont durci les loyautés dynastiques et retardé de huit ans la réunification effective de Constance (1417).\n\nL'Église catholique contemporaine considère Alexandre V (ainsi que son successeur Jean XXIII) comme des antipapes (Pisae), la légitimité romaine n'ayant été reconnue a posteriori qu'à la lignée de Grégoire XII (dont l'abdication formelle à Constance en 1415 permit l'élection de Martin V en 1417). Les historiens soulignent toutefois que, sur le terrain en 1409–1410, la majorité des universités, des prélats et des cours d'Europe occidentale (France, Angleterre, Florence, Venise, Bohême) tinrent Alexandre V pour le pape légitime.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Pisa%2C_Foresti_Jacopo_Filippo%2C_1540.jpg/1280px-Pisa%2C_Foresti_Jacopo_Filippo%2C_1540.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "themes": [
+      "religion"
+    ],
+    "legende": "Pisa,_Foresti_Jacopo_Filippo,_1540",
+    "lat": 43.4715,
+    "lng": 10.6798
+  },
+  {
+    "id": 1005,
+    "titre": "Alexandre V (Pierre de Candie), premier pape de l'obédience pisane",
+    "date": 1409,
+    "mois": 6,
+    "date_fin": 1410,
+    "mois_fin": 5,
+    "zones": [
+      "Papaute"
+    ],
+    "type": 1,
+    "description": "Né en Crète vénitienne (alors appelée Candie) vers 1339, Pierre Philargis (ou Pierre de Candie) entre jeune dans l'ordre des Frères mineurs (franciscains). Brillant théologien formé à Oxford et à Paris, il enseigne les Sentences avant de devenir l'un des plus proches conseillers diplomatiques de Jean Galéas Visconti, duc de Milan, puis d'accéder à l'archevêché de Milan en 1402 et au cardinalat en 1405 sous le pape romain Innocent VII.\n\nRallié au mouvement conciliaire qui cherche à mettre fin au Grand Schisme d'Occident ouvert en 1378, il est élu à l'unanimité le 26 juin 1409 après la déposition de Grégoire XII et de Benoît XIII :\n\nUn pontificat de consensus intellectuel et franciscain : Issu des ordres mendiants, Alexandre V bénéficie rapidement d'une large reconnaissance en Europe occidentale (royaumes de France et d'Angleterre, une partie de l'Empire, Bohême, Florence, Venise). Il s'illustre notamment par une bulle accordant d'importants privilèges pastoraux aux ordres mendiants (Regnans in excelsis, octobre 1409), suscitant la vive opposition de l'Université de Paris et du clergé séculier.\n\nLa dépendance envers Baldassarre Cossa et la question romaine : Dépourvu d'assise militaire propre, Alexandre V ne parvient pas à s'installer à Rome, alors menacée par le roi Ladislas de Naples ; il réside à Pistoia puis à Bologne, entièrement dépendant du cardinal-légat Baldassarre Cossa (futur Jean XXIII), qui organise la reconquête de Rome au nom de l'obédience pisane.\n\nUne mort prématurée (3 mai 1410) : Avant d'avoir pu convoquer le nouveau concile général de réforme qu'il avait promis lors de son élection, Alexandre V meurt à Bologne le 3 mai 1410, laissant une Église désormais divisée en trois obédiences concurrentes.\n\nLe bref pontificat d'Alexandre V (1409–1410) incarne la première tentative concrète de « papauté conciliaire » : son élection ne résulte pas d'un conclave classique, mais de la volonté collective d'une assemblée épiscopale et universitaire déterminée à dépasser le blocage dynastique entre Rome et Avignon. Comme l'ont montré Noël Valois et Hélène Millet, son profil de théologien érudit et conciliant devait rassurer les cours européennes. Toutefois, son incapacité à obtenir l'abdication de ses deux rivaux (Grégoire XII et Benoît XIII) et sa tutelle de fait exercée par Baldassarre Cossa révèlent dès 1409–1410 les limites structurelles de la voie pisane.\n\nLa légende de l'empoisonnement : Quelques années plus tard, lors du procès de Jean XXIII au concile de Constance (1415), ses adversaires l'accusèrent d'avoir fait empoisonner Alexandre V à Bologne pour accélérer son propre avènement. Les historiens modernes (Noël Valois, Walter Ullmann) rejettent cette accusation comme un lieu commun polémique destiné à noircir la réputation de Baldassarre Cossa.\n\nLe statut canonique : Reconnu comme pape légitime par la majorité de la chrétienté occidentale de son vivant, Alexandre V est aujourd'hui officiellement rangé parmi les antipapes par l'Église catholique romaine, la légitimité de la lignée ayant été rattachée a posteriori à celle de Grégoire XII.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Nuremberg_Chronicle_f_235v_3_Alexander_V.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "themes": [
+      "religion",
+      "politique"
+    ],
+    "legende": "Illustration de la Chronique de Nuremberg (exemplaire latin à São Paulo)",
+    "lat": 43.4715,
+    "lng": 10.6798
+  },
+  {
+    "id": 1006,
+    "titre": "Jean XXIII antipape",
+    "date": 1410,
+    "mois": 5,
+    "date_fin": 1415,
+    "mois_fin": 5,
+    "zones": [
+      "Papaute"
+    ],
+    "type": 1,
+    "description": "Originaire d'une famille noble napolitaine (originaire de l'île d'Ischia), Baldassarre Cossa (vers 1370–1419) étudie le droit canonique à l'université de Bologne avant de devenir un administrateur et chef militaire hors pair au service de la papauté romaine (Boniface IX). Cardinal-légat de Bologne dès 1403, il s'impose comme l'homme fort de la curie pisane et est élu pour succéder à Alexandre V le 17 mai 1410 sous le nom de Jean XXIII.\n\nUn pontife stratège et financier aux prises avec Naples (1410–1413) : Soucieux d'assurer son assise temporelle en Italie centrale, Jean XXIII noue une alliance étroite avec la famille bancaire des Médicis de Florence (qui gère les finances de sa chambre apostolique) et s'installe à Rome en 1411. Mais dès 1413, l'offensive du roi Ladislas de Naples le chasse de la Ville éternelle ; affaibli militairement, Jean XXIII doit solliciter la protection du roi des Romains Sigismond de Luxembourg, qui lui impose en contrepartie la réunion d'un grand concile œcuménique en terre impériale, à Constance.\n\nLe retournement du concile de Constance (novembre 1414 – mars 1415) : Espérant contrôler l'assemblée grâce au grand nombre de prélats italiens acquis à sa cause, Jean XXIII est pris au piège dès février 1415 lorsque le concile adopte le vote par nations (italienne, française, allemande, anglaise, puis espagnole). Sommé d'abdiquer au même titre que Grégoire XII et Benoît XIII pour restaurer l'unité de l'Église, il choisit la fuite dans la nuit du 20 mars 1415, déguisé en palefrenier, pour rejoindre Schaffhouse sous la protection du duc Frédéric IV d'Autriche.\n\nLa déposition solennelle et la soumission finale (1415–1419) : Le concile réplique en proclamant le célèbre décret Haec Sancta (6 avril 1415), qui affirme la supériorité du concile général sur le pape en matière de foi et d'extinction du schisme. Arrêté et ramené à Constance, Jean XXIII est formellement déposé le 29 mai 1415 et incarcéré jusqu'en 1419. Libéré moyennant une forte rançon avancée par les Médicis, il se soumet au pape élu à Constance (Martin V), qui le rétablit comme cardinal-évêque de Tusculum avant sa mort à Florence le 22 décembre 1419.\n\nLe pontificat de Jean XXIII (1410–1415) marque le point de rupture entre la logique financière de la curie romaine et l'idéal réformateur du conciliarisme. Comme l'ont démontré Phillip H. Stump et Walter Ullmann, le comportement pragmatique et militaire de Baldassarre Cossa — efficace pour reconquérir Bologne ou négocier avec les Médicis, mais étranger à l'éthique réformatrice attendue des théologiens — a précipité le sursaut doctrinal de Constance : c'est précisément sa fuite qui a conduit les pères conciliaires à codifier la souveraineté suprême du concile dans Haec Sancta (1415).\n\nLes accusations de Constance (Dietrich von Nieheim) : Le procès de mai 1415 retint plus de cinquante chefs d'accusation contre Jean XXIII (simonie, mœurs dissolues, violence, hérésie, empoisonnement d'Alexandre V). Les historiens modernes soulignent que si son enrichissement fiscal et ses pratiques clientélistes sont largement attestés, les accusations les plus extrêmes (piraterie dans sa jeunesse, meurtre d'Alexandre V) relèvent de la rhétorique de déposition visant à rendre sa condamnation juridiquement inattaquable.\n\nL'enjeu de la numérotation pontificale : Classé parmi les antipapes par l'Église catholique au XXᵉ siècle, Baldassarre Cossa n'interrompt plus la numérotation officielle : c'est pourquoi le cardinal Angelo Giuseppe Roncalli, élu en 1958, a pris le nom de Jean XXIII.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Johannes_XXIII._Gegenpapst_2.jpg/960px-Johannes_XXIII._Gegenpapst_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "themes": [
+      "religion",
+      "politique"
+    ],
+    "legende": "430 Source\tKonstanzer Konzilschronik Auteur\t Ulrich de Richenthal (1360–1437)",
+    "lat": 44.4938,
+    "lng": 11.3426
+  },
+  {
+    "id": 1007,
+    "titre": "Bataille de Grunwald (Tannenberg) , Effondrement de l'hégémonie teutonique",
+    "date": 1410,
+    "mois": 7,
+    "zones": [
+      "St Empire",
+      "Pologne"
+    ],
+    "type": 3,
+    "description": "Depuis le XIIIᵉ siècle, l'ordre Teutonique s'est taillé un puissant État monastique et militaire le long des rives méridionales de la Baltique, menaçant la Pologne et menant des croisades incessantes (Reisen) contre la Lituanie. L'union dynastique de Krewo (1385), qui porte le grand-duc lituanien Jogaila sur le trône de Pologne sous le nom de Ladislas II Jagellon après son baptême, retire toutefois à l'Ordre sa justification missionnaire officielle et crée un bloc polono-lituanien redoutable.\n\nÀ l'été 1410, une révolte en Samogitie (soutenue par le cousin du roi, le grand-duc Vytautas de Lituanie) déclenche la grande guerre :\n\nL'affrontement tactique de Grunwald–Tannenberg (15 juillet 1410) : Face à l'armée teutonique commandée par le grand maître Ulrich von Jungingen — forte de sa chevalerie lourde et soutenue par de nombreux croisés volontaires venus d'Europe occidentale —, les forces alliées de Ladislas II Jagellon et de Vytautas (comprenant des chevaliers polonais, des troupes lituaniennes, ruthènes, tatares et des mercenaires tchèques, dont le futur chef hussite Jan Žižka) s'alignent en lisière des bois. Après un premier choc violent sur l'aile droite où la cavalerie légère lituanienne de Vytautas exécute une retraite simulée (manœuvre tactique héritée de la steppe qui désorganise la poursuite teutonique), les chevaliers polonais soutiennent l'effort central avant que les unités de réserve ne prennent l'ennemi en tenaille.\n\nLa mort du grand maître et la déroute teutonique : Ulrich von Jungingen est tué au combat avec la quasi-totalité des grands dignitaires de l'Ordre (Komture). Des milliers de chevaliers et d'auxiliaires teutoniques périssent ou sont capturés, et leurs étendards sont emportés comme trophées jusqu'à la cathédrale du Wawel à Cracovie.\n\nLe siège infructueux de Marienbourg et la première paix de Toruń (1410–1411) : Bien qu'écrasé en rase campagne, l'ordre Teutonique évite l'anéantissement immédiat grâce à la défense acharnée de sa capitale fortifiée, le Malbork Castle (Marienbourg), sous l'impulsion d'Heinrich von Plauen. La première paix de Toruń (1ᵉʳ février 1411) impose néanmoins de lourdes réparations financières à l'Ordre et la restitution temporaire de la Samogitie à la Lituanie.\n\nLa bataille de Grunwald–Tannenberg (15 juillet 1410) constitue l'un des tournants majeurs de la fin du Moyen Âge. Comme l'ont démontré Sven Ekdahl, Norman Davies, Sylvain Gouguenheim et Eric Christiansen, la défaite n'entraîne pas la disparition immédiate de l'État teutonique (qui se maintient en Prusse jusqu'à sa sécularisation en 1525), mais elle brise définitivement son prestige chevaleresque et son dynamisme expansionniste.\n\nSur le plan idéologique, le conflit s'est prolongé sur la scène diplomatique européenne au concile de Constance (1414–1418), où le juriste polonais Paweł Włodkowic (Paulus Vladimiri) réfuta la légitimité des croisades forcées contre les peuples païens pacifiques, posant l'un des jalons médiévaux du droit international moderne. Enfin, la mémoire de 1410 est devenue dès le XIXᵉ et le XXᵉ siècle un enjeu historiographique et nationaliste majeur entre la Pologne, la Lituanie et l'Allemagne (ce qui explique que le haut commandement allemand ait donné le nom de « bataille de Tannenberg » à sa victoire sur l'armée russe en août 1914 pour symboliquement venger la défaite médiévale).\n\nL'interprétation de la « fuite » lituanienne (Sven Ekdahl) : Longtemps présentée par l'historiographie polonaise traditionnelle (dans le sillage de Długosz) comme une panique réelle des troupes de Vytautas sauvée par l'héroïsme polonais, la manœuvre de l'aile droite lituanienne a été réévaluée de manière décisive par Sven Ekdahl à partir d'une lettre anonyme conservée dans les archives de l'ordre Teutonique (datée de 1413) : il s'agissait très probablement d'une feinte tactique délibérée destinée à rompre la cohésion des bannières teutoniques.\n\nL'évaluation des effectifs : Les chiffres avancés par les chroniqueurs médiévaux (souvent portés à plus de 100 000 hommes) sont aujourd'hui largement revus à la baisse : les historiens militaires s'accordent sur environ 20 000 à 30 000 combattants pour la coalition polono-lituanienne et 15 000 à 20 000 du côté teutonique, ce qui n'en demeure pas moins l'une des plus grandes batailles rangées de l'Europe médiévale.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Jan_Matejko%2C_Bitwa_pod_Grunwaldem.jpg/960px-Jan_Matejko%2C_Bitwa_pod_Grunwaldem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "themes": [
+      "guerre",
+      "politique"
+    ],
+    "legende": "Jan Matejko. « La Bataille de Grunwald » (1878)",
+    "lat": 53.4853,
+    "lng": 20.0915
+  },
+  {
+    "id": 1008,
+    "titre": "Andreï Roublev peint l'icône de la Sainte Trinité",
+    "date": 1411,
+    "zones": [
+      "Russie"
+    ],
+    "type": 4,
+    "description": "Au début du XVᵉ siècle, la principauté de Moscou sort progressivement des crises de la domination mongole (horde de la Golden Horde) et des luttes intestines tout en affirmant son rayonnement spirituel autour des grands foyers monastiques. Formé dans l'orbite du Monastère Andronikov à Moscou et lié au milieu de Serge de Radonège et de son successeur Nikon, le moine Andreï Roublev réalise l'œuvre fondatrice de l'iconographie russe :\n\nUne transposition théologique de l'Hospitalité d'Abraham (Genèse 18) : Là où la tradition byzantine et russe antérieure multipliait les détails narratifs (Abraham, Sarah, le repas abondant, les serviteurs), Roublev épure radicalement la scène : trois anges imberbes et aux traits presque identiques siègent autour d'une table unique sur laquelle repose une coupe eucharistique (contenant la tête d'un veau sacrificiel, figure du Christ immolé).\n\nGéométrie du cercle et dynamique intérieure : L'arbre (chêne de Mambré / arbre de Croix), le rocher (ascèse et révélation) et la maison (Église / demeure divine) sont réduits à des signes architecturaux et paysagers sobres. L'inclinaison convergente des têtes, le rythme des ailes et les drapés composent un cercle parfait qui ramène le regard vers le centre eucharistique tout en ménageant une ouverture symbolique vers le fidèle.\n\nChromatisme et histoire matérielle : Le bleu céleste et l'or des vêtements, les touches de pourpre et de vert (vie nouvelle) traduisent une théologie de la lumière. Recouverte à partir du XVIᵉ siècle de riches rizas (revêtements métalliques offerts notamment sous Ivan le Terrible et Boris Godounov) et de repeints successifs, l'œuvre a été dégagée lors des restaurations du début du XXᵉ siècle (1904–1919), conservée longuement à la Galerie Tretiakov (avec une évacuation à Novossibirsk en 1941), puis remise au centre d'un débat patrimonial et cultuel contemporain autour de son retour au monastère de Serguiev Possad.\n\nLa Trinité de Roublev marque l'apogée de l'école de Moscou et l'intériorisation de l'héritage paléologue byzantin. Comme l'ont souligné Viktor Lazarev, Michel Quenot et Konrad Onasch, l'icône traduit dans le langage visuel de l'hésychasme une unité non pas fusionnelle mais relationnelle (périchorèse) des trois personnes divines, proposant à une société meurtrie par les tributs et les raids un modèle d'harmonie et de concorde.\n\nSur le plan normatif, le concile des Cent Chapitres (Stoglav, 1551) érigera explicitement Roublev en canon de référence pour la peinture d'icônes en Russie, consacrant l'œuvre comme archétype doctrinal bien au-delà de son contexte de commande initial.\n\nAbsence de signature et datation flottante : Aucune source contemporaine incontestable ne fixe avec certitude la date exacte de l'icône (d'où la fourchette large 1411 / 1425–1427). Les Vies de saint Serge et de saint Nikon mentionnent les travaux de décoration du catholicon (1425–1427), tandis que la tradition liturgique et l'histoire moscovite privilégient souvent un lien direct avec la mémoire de Serge.\n\nPalimpseste et restauration (Igor Grabar, Viktor Lazarev) : La surface visible aujourd'hui résulte d'une stratification complexe : vernis anciens, repeints des XVIIᵉ–XIXᵉ siècles et nettoyages successifs (1904–1905, 1918–1919, 1926). L'analyse stylistique doit donc distinguer l'architecture compositionnelle et chromatique de Roublev des retouches qui en altèrent localement la lisibilité.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Angelsatmamre-trinity-rublev-1410.jpg/960px-Angelsatmamre-trinity-rublev-1410.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "themes": [
+      "art"
+    ],
+    "legende": "La célèbre icône de Rublev représentant les trois Anges accueillis par Abraham à Mambré.",
+    "lat": 55.6256,
+    "lng": 37.6064
+  },
+  {
+    "id": 1009,
+    "titre": "Claus de Werve achève le tombeau de Philippe II le Hardi à la chartreuse de Champmol",
+    "date": 1411,
+    "zones": [
+      "France"
+    ],
+    "type": 4,
+    "description": "Commandé dès 1381 par le duc de Bourgogne Philippe II le Hardi pour le chœur de l'église de la nécropole dynastique qu'il venait de fonder à la chartreuse de Champmol, le tombeau ducal est d'abord conçu par l'imagier liégeois Jean de Marville, puis repris et profondément transformé à partir de 1389 par le sculpteur hollandais Claus Sluter. À la mort du duc (avril 1404) puis à celle de Sluter (janvier 1406), le chantier est confié par le nouveau duc Jean sans Peur au neveu de Sluter, Claus de Werve, qui en assure l'exécution finale :\n\nLe cortège des quarante et un Pleurants (1404–1410) : Logées dans une galerie continue d'arcades gothiques en albâtre (finie par Claus de Werve sous la direction de son oncle puis seul), quarante et une statuettes d'environ 40 cm figurent la procession funèbre des prélats, moines chartreux, parents et officiers de la cour de Bourgogne. Claus de Werve porte à son apogée l'art du drapé lourd et l'expressivité contenue : les visages sont tantôt dissimulés sous de profonds capuchons, tantôt saisis sur le vif dans le recueillement ou la douleur.\n\nLe gisant et la polychromie (Jean Malouel) : Sur la dalle de marbre noir de Dinant repose le gisant en albâtre de Philippe II le Hardi — mains jointes, revêtu du manteau ducal, la tête encadrée de deux anges portant son heaume et les pieds appuyés sur un lion. L'ensemble est sublimé par la polychromie et les dorures appliquées par le peintre de la cour Jean Malouel (achevant ainsi la synthèse entre sculpture monumentale et peinture précieuse).\n\nDe Champmol au Musée des Beaux-Arts de Dijon : Épargné en partie lors de la Révolution française (après avoir été démonté en 1792 et reconstitué au XIXᵉ siècle), le tombeau est aujourd'hui conservé dans la salle des Gardes du Musée des Beaux-Arts de Dijon, aux côtés du tombeau de Jean sans Peur et de Marguerite de Bavière (lui-même commandé par Philippe le Bon et achevé plus tardivement par Jean de la Huerta et Antoine Le Moiturier).\n\n'achèvement du tombeau de Philippe le Hardi par Claus de Werve (vers 1410–1411) constitue l'acte de consécration de l'école bourguignonne de sculpture et l'un des chefs-d'œuvre absolus du gothique international. Comme l'ont démontré Henri David, Renée Lindquist, Didier Martens et Erwin Panofsky, la rupture esthétique initiée par Sluter et parachevée par Claus de Werve réside dans la libération du volume sculptural : les pleurants ne sont plus de simples reliefs plaqués contre la cuve funéraire, mais des rondes-bosses autonomes qui circulent librement derrière la claire-voie d'arcades, créant un véritable théâtre de la douleur à échelle réduite.\n\nSur le plan politique, ce monument remplit une fonction essentielle de propagande dynastique : en pérennisant la majesté souveraine du fondateur de la maison Valois de Bourgogne, il ancre la légitimité de Jean sans Peur et des futurs ducs face à la royauté française.\n\nLe partage exact des mains entre Sluter et Claus de Werve : Si la conception d'ensemble et la structure monumentale reviennent indéniablement à Claus Sluter, les quittances et inventaires de 1404–1410 montrent qu'au moment de la mort de Sluter, la grande majorité des pleurants et le gisant lui-même étaient encore inachevés ou à peine épannelés. L'historienne de l'art Sophie Jugie et les spécialistes des ateliers dijonnais soulignent donc le rôle décisif de Claus de Werve dans l'aboutissement plastique des figures, la finesse de l'albâtre et l'unité rythmique du cortège.\n\nL'histoire des restaurations : L'examen matériel du monument oblige à tenir compte du démontage révolutionnaire (1792), de la dispersion temporaire de plusieurs statuettes et de la restauration menée par Claude Saint-Père et Pierre-Paul Darbois dans les années 1818–1827, qui restitua la silhouette générale tout en remplaçant certaines parties mutilées (dont les mains du gisant).",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Dijon_Mus%C3%A9e_tombeau_Philippe3.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "themes": [
+      "art"
+    ],
+    "lat": 47.3216,
+    "lng": 5.0415
+  },
+  {
+    "id": 1010,
+    "titre": "Jean XXIII excommunie Jan Hus à Rome et déclenche la rupture de Prague avec la hiérarchie romaine",
+    "date": 1411,
+    "mois": 2,
+    "zones": [
+      "St Empire",
+      "Papaute",
+      "Europe C. & Or."
+    ],
+    "type": 3,
+    "description": "Maître à l'université de Prague (dont il devient recteur en 1409) et prédicateur enflammé en langue tchèque à la Chapelle de Bethléem depuis 1402, Jan Hus (vers 1370–1415) dénonce avec virulence la simonie, la richesse du haut clergé et les abus du Grand Schisme d'Occident. Influencé par les écrits ecclésiologiques du théologien anglais John Wyclif (qu'il adapte et diffuse en Bohême), il cristallise à la fois un mouvement de réforme morale et l'affirmation identitaire tchèque face à l'emprise allemande au sein de l'université (décret de Kutná Hora, 1409).\n\nL'affrontement avec l'archevêque de Prague Zbyněk Zajíc de Hasenbourg et la curie de l'antipape Jean XXIII (alors réfugié à Bologne et Rome aboutit à une escalade canonique décisive :\n\nL'interdiction de prêcher et la première excommunication (1410–1411) : En juin 1410, l'archevêque fait brûler publiquement plus de deux cents manuscrits de Wyclif et interdit toute prédication dans les chapelles privées (visant directement la chapelle de Bethléem). Jan Hus refuse d'obtempérer et en appelle directement au pape. Sommé de comparaître en personne devant la curie romaine, il refuse par crainte pour sa vie : en février 1411, le cardinal Oddone Colonna le déclare excommunié pour contumace.\n\nLa crise des indulgences et l'excommunication majeure (1412) : En 1412, Jean XXIII fait prêcher à Prague la vente d'indulgences pour financer sa croisade contre le roi Ladislas de Naples. Soutenu initialement par le roi Venceslas IV, le trafic indigne Jan Hus, qui dénonce publiquement la bulle pontificale comme contraire à l'Évangile (provoquant des manifestations et l'exécution de trois jeunes partisans). En octobre 1412, la curie romaine réplique par la sentence d'excommunication aggravée : quiconque accueille ou écoute Hus encourt l'anathème, et la ville de Prague est placée sous interdit tant qu'il y séjourne.\n\nL'appel au Christ et l'exil en Bohême méridionale (1412–1414) : Pour épargner la capitale, Jan Hus quitte Prague à la fin de 1412, après avoir accompli un geste théologique inédit : il en appelle directement à Jésus-Christ, juge suprême au-dessus du pape et du concile. Réfugié dans les châteaux de la noblesse bohémienne acquise à sa cause, il rédige son œuvre majeure, le De Ecclesia (1413), avant d'accepter le sauf-conduit du roi des Romains Sigismond pour se rendre au concile de Constance (1414), où il sera brûlé vif le 6 juillet 1415.\nL'excommunication de Jan Hus (1411–1412) marque le point de non-retour entre la réforme morale intra-ecclésiale et la dissidence hérétique ouverte. Comme l'ont démontré František Šmahel, Thomas A. Fudge et Olivier Marin, la crise de 1412 autour des indulgences opère une triple rupture :\n\nEcclésiologique : En refusant d'obéir à une hiérarchie qu'il juge indigne et en en appelant directement au Christ (Appellatio ad Christum), Hus remet en cause la plénitude de juridiction de la papauté romaine un siècle avant Martin Luther.\n\nPolitique et sociale : Le soutien de la population pragoise, des maîtres tchèques et d'une partie de la noblesse transforme un procès canonique en une cause nationale bohémienne, qui débouchera après son supplice à Constance sur la révolution et les guerres hussites (1419–1434).\n\nDiplomatique : L'excommunication est prononcée par une curie pisane (Jean XXIII) elle-même contestée et affaiblie par le Grand Schisme, ce qui affaiblit considérablement la portée morale de la sanction aux yeux des contemporains.\n\nWyclifisme ou réforme autonome (František Šmahel et Olivier Marin) : Les procureurs romains et les théologiens de Constance ont présenté Jan Hus comme un simple répétiteur des thèses hérétiques de John Wyclif (notamment sur la remanence eucharistique). Or, l'analyse précise des textes montre que Hus n'a jamais rejeté la doctrine orthodoxe de la transsubstantiation : son désaccord fondamental porte avant tout sur la définition de l'Église (communauté invisible des prédestinés dont le Christ est le seul chef, De Ecclesia) et sur la moralité du clergé.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Hus_na_kazatelne.jpg/960px-Hus_na_kazatelne.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "themes": [
+      "religion",
+      "politique"
+    ],
+    "legende": "Jan Hus prêchant, manuscrit tchèque des années 1490.",
+    "lat": 50.0875,
+    "lng": 14.4213
+  },
+  {
+    "id": 1011,
+    "titre": "Florence : Donatello achève la statue de Saint Marc à Orsanmichele, réinventant le contrapposto antique",
+    "date": 1413,
+    "zones": [
+      "Italie"
+    ],
+    "type": 3,
+    "description": "Au début du XVᵉ siècle, l'église et ancien grenier à blé d'Orsanmichele constitue le véritable sanctuaire civique et corporatif de la République florentine. Chaque grande corporation (Arte) s'y voit attribuer une niche extérieure à décorer d'une statue de son saint patron, dans une intense émulation artistique et politique. En 1411, l'Arte dei Linaioli e Rigattieri (corporation relativement modeste des marchands de lin et fripiers) commande au jeune Donatello (alors âgé d'environ vingt-cinq ans) une statue monumentale en marbre de Carrare représentant saint Marc l'Évangéliste.\n\nLa redécouverte du contrapposto classique : Pour la première fois depuis l'Antiquité gréco-romaine, Donatello libère le corps humain de la raideur gothique. Le poids de saint Marc repose entièrement sur la jambe droite (tendue et structurée comme une colonne cannelée par les plis verticaux du manteau), tandis que la jambe gauche est fléchie et légèrement avancée. Cette asymétrie anatomique entraîne un léger déhanchement, une rotation naturelle du buste et un port de tête grave et pensif.\n\nL'autonomie organique du drapé : Contrairement aux statues gothiques tardives où le corps disparaît sous des drapés décoratifs et sinueux (comme chez Lorenzo Ghiberti), le vêtement du Saint Marc épouse et révèle la charpente anatomique sous-jacente — genou fléchi, épaule, cage thoracique — créant l'illusion d'un corps vivant et pesant.\n\nUne statue pensée pour le regard du passant : Donatello conçoit la silhouette en fonction de son emplacement surélevé dans le tabernacle gothique en pierre de l'église : il allonge subtilement les proportions du buste et accentue la profondeur des plis et du visage afin que la figure conserve sa majesté lorsqu'elle est observée depuis la rue en contre-plongée.\n\nLe Saint Marc de Donatello (1411–1413) constitue l'un des manifestes fondateurs de la Première Renaissance (Quattrocento). Comme l'ont démontré H. W. Janson, John Pope-Hennessy et Daniel Arasse, cette œuvre réalise une double rupture :\n\nTechnique et formelle : Elle réintroduit le canon anthropocentrique antique du contrapposto non pas par simple imitation archéologique, mais comme principe dynamique de gravité et d'équilibre intérieur.\n\nPsychologique et civique : Loin de l'icône hiératique médiévale, saint Marc apparaît comme un philosophe stoïcien et un citoyen grave, portant l'Évangile ouvert sur son flanc. La statue incarne l'idéal humaniste florentin du début du XVᵉ siècle — équilibre moral, rigueur civique et maîtrise rationnelle — dans le contexte de l'affirmation républicaine face à la menace des Visconti de Milan.\n\nL'anecdote de l'atelier et du jugement des commanditaires (Giorgio Vasari) : Selon le célèbre récit de Vasari, les consuls de l'Arte dei Linaioli, inspectant la statue posée à terre dans l'atelier, la jugèrent mal proportionnée et faillirent la refuser. Donatello aurait alors obtenu de la hisser dans sa niche en promettant de la retoucher en hauteur ; il se contenta de dresser un voile autour d'elle pendant deux semaines sans y toucher, puis la découvrit : vue en contre-plongée, la statue enthousiasma aussitôt les commanditaires. Bien que cette anecdote appartienne au genre des topoi biographiques valorisant le génie de l'artiste, elle reflète fidèlement la maîtrise réelle de la correction optique chez Donatello.\n\nConservation originale et copie in situ : Pour la protéger de la pollution atmosphérique, l'original en marbre de 1413 a été déposé de sa niche extérieure en 1977 et transféré au musée d'Orsanmichele (à l'étage supérieur du bâtiment), tandis qu'une copie fidèle occupe aujourd'hui le tabernacle sur la façade.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Donatello%2C_san_marco%2C_1411-13%2C_01.JPG/960px-Donatello%2C_san_marco%2C_1411-13%2C_01.JPG?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "themes": [
+      "art"
+    ],
+    "legende": "L’œuvre est actuellement exposée à Florence dans le musée d'Orsanmichele, à l’origine, la statue était dans une niche extérieure de l’église d'Orsanmichele où se trouve aujourd’hui une copie[",
+    "lat": 43.7698,
+    "lng": 11.2556
+  },
+  {
+    "id": 1012,
+    "titre": "Révolte et ordonnance cabochienne",
+    "date": 1413,
+    "mois": 4,
+    "zones": [
+      "France"
+    ],
+    "type": 3,
+    "description": "En pleine guerre civile entre Armagnacs et Bourguignons (ouverte par l'assassinat de Louis d'Orléans en 1407), le royaume de France est financièrement épuisé par les guerres, l'instabilité monétaire et la vénalité croissante des officiers royaux. À l'automne 1412, le duc de Bourgogne Jean sans Peur convoque les États généraux de langue d'oïl à Paris (janvier–mars 1413) pour obtenir de nouveaux subsides. L'assemblée, dominée par les universitaires parisiens et les représentants des bonnes villes, dénonce au contraire les abus de la cour, les pensions abusives et la corruption financière.\n\nProfitant de ce climat explosif, la milice populaire parisienne — emmenée par la puissante et riche corporation des bouchers (les frères Legoix, Saint-Yon) et par l'écorcheur Simon Caboche (qui donne son nom au mouvement cabochien) — se soulève entre avril et mai 1413, envahit l'hôtel Saint-Pol et la Bastille, arrête plusieurs conseillers du dauphin Louis de Guyenne et impose au roi Charles VI la promulgation d'une grande ordonnance de réforme :\n\nUn code administratif exhaustif en 258 articles : Rédigé par une commission mixte réunissant des théologiens et juristes de l'Université de Paris, des conseillers du Parlement et des bourgeois modérés (et non par les émeutiers eux-mêmes), le texte codifie une réforme globale de l'État :\n\nFinances et fiscalité : Réduction drastique des officiers royaux, suppression des pensions abusives, contrôle strict de la Chambre des comptes et interdiction des mutations monétaires arbitraires.\n\nJustice et administration : Suppression de la vénalité des offices judiciaires, recrutement des baillis, sénéchaux et juges par élection au sein du Parlement, et lutte contre les abus de la juridiction prévôtale.\n\nArmée et ordre public : Rétablissement de la discipline militaire et répression des pillages commis par les gens de guerre dans les campagnes.\n\nLa réaction modérée et l'abrogation rapide (août – septembre 1413) : Effrayée par les violences, les exécutions sommaires et les arrestations arbitraires des cabochiens (qui s'en prennent même aux hauts magistrats et à la famille royale), la bourgeoisie parisienne modérée — menée par le prévôt des marchands et soutenue par l'avocat général Jean Juvénal des Ursins — bascule du côté du dauphin et des Armagnacs. En août 1413, Jean sans Peur doit fuir Paris ; le 5 septembre 1413, Charles VI casse solennellement l'ordonnance cabochienne, jugée extorquée par la violence.\n\nL'ordonnance cabochienne (mai 1413) représente l'apogée de l'idéal réformateur médiéval hérité de la Grande Ordonnance de 1357 (Étienne Marcel). Comme l'ont démontré Alfred Coville, Bernard Guenée, Françoise Autrand et Bertrand Schnerb, son paradoxe fondamental réside dans le décalage entre la modération technocratique du texte et la radicalité violente de son contexte d'imposition.\n\nBien que mort-née sur le plan politique dès septembre 1413, l'ordonnance témoigne de la maturité remarquable de l'administration royale française du début du XVᵉ siècle : nombre de ses dispositions techniques (en matière de comptabilité publique, de hiérarchie des juridictions ou de recrutement des officiers) seront reprises de manière apaisée dans les grandes ordonnances de Charles VII (notamment Montils-lès-Tours en 1454) et de Louis XI.\n\nL'étiquette « cabochienne » à nuancer (Alfred Coville) : La tradition historiographique a longtemps associé ce texte à une « loi révolutionnaire » dictée par les bouchers parisiens. Or, Alfred Coville a démontré de manière décisive que les véritables rédacteurs des 258 articles étaient des juristes expérimentés, des maîtres de l'Université de Paris et des officiers du Parlement (dont plusieurs conseillers modérés proches de la couronne), qui ont profité de l'émeute pour faire passer un programme de bonne gouvernance élaboré de longue date.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Vigiles_du_roi_Charles_VII_56.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "themes": [
+      "politique"
+    ],
+    "legende": "Massacre des habitants de Paris en 1413.    Les Vigiles de Charles VII , manuscrit de Martial d'Auvergne, vers 1484, BnF, Manuscrit Français 5054, enluminure du folio 8 verso.",
+    "lat": 48.8589,
+    "lng": 2.32
+  },
+  {
+    "id": 1002,
+    "titre": "L'empereur Yongle transfère la capitale des Ming de Nankin à Pékin et bâtit la Cité interdite",
+    "date": 1421,
+    "mois": 2,
+    "zones": [
+      "Chine"
+    ],
+    "type": 3,
+    "description": "Au terme de la guerre civile du Jingnan (1399–1402), au cours de laquelle Zhu Di (prince de Yan, basé dans le Nord) renverse son neveu l'empereur Jianwen, le nouveau souverain Yongle décide de déplacer le centre de gravité politique de la dynastie Ming loin de Nankin, où demeuraient influentes les élites lettrées et bureaucratiques du bas Yangzi restées fidèles au régime déchu.\n\nLe chantier titanesque de Pékin (1406–1420) : À partir de 1406, des centaines de milliers d'artisans et de corvéables venus de tout l'empire sont mobilisés pour reconstruire l'ancienne capitale yuan (Dadu) à Pékin. L'empereur fait ériger une double enceinte urbaine, le temple du Ciel et surtout le vaste complexe impérial de la Cité interdite (achevé en 1420), ordonné selon un axe nord-sud rigoureux incarnant la médiation cosmique du Fils du Ciel.\n\nLa réhabilitation du Grand Canal pour l'approvisionnement : Pour nourrir cette métropole septentrionale éloignée des greniers à riz du sud, la cour fait draguer, élargir et équiper d'écluses le Grand Canal (achevé en 1415), permettant aux convois fluviaux d'acheminer chaque année des millions de boisseaux de grains depuis la vallée du Yangzi jusqu'à Pékin et rendant obsolètes les transports maritimes côtiers exposés à la piraterie.\n\nLa proclamation officielle et le système des « deux capitales » (1421) : Le 2 février 1421, lors du Nouvel An chinois, Yongle consacre officiellement Pékin comme capitale principale (Jingshi), tandis que Nankin conserve le statut honorifique et administratif de « capitale auxiliaire » (Nanjing, dotée de ses propres ministères miroirs), inaugurant une polarisation géopolitique durable qui définit l'histoire impériale chinoise jusqu'à nos jours.\nLe transfert de la capitale de Nankin à Pékin (1421) répond à une double logique sécuritaire et dynastique. Comme l'ont démontré Jacques Gernet, Timothy Brook, Frederick W. Mote et Shih-Shan Henry Tsai, en installant la cour à quelques dizaines de kilomètres de la frontière des steppes, l'empereur Yongle entendait « garder les portes de l'Empire » face à la menace persistante des confédérations mongoles (Oïrats et Mongols orientaux) contre lesquelles il mena personnellement cinq expéditions militaires.\n\nSur le plan politique intérieur, ce déplacement permettait à l'usurpateur Yongle de rompre définitivement avec l'assise sociale et idéologique du Sud pour s'ancrer dans son fief personnel de Yan, tout en déployant une architecture monumentale — la Cité interdite — conçue pour légitimer sa dynastie aux yeux des lettrés confucéens comme des tributaires étrangers venus de toute l'Asie.\n\nL'évaluation des coûts humains et des résistances bureaucratiques (Timothy Brook et Shih-Shan Henry Tsai) : Si les sources officielles glorifient l'achèvement prodigieux de la Cité interdite en 1420, elles conservent aussi la trace des vives critiques émises par de hauts fonctionnaires confucéens après l'incendie des trois grands pavillons d'audience par la foudre en mai 1421 — interprété par les censeurs comme un présage céleste condamnant la démesure financière et la souffrance imposée aux populations lors du transfert. Un bref projet de retour à Nankin sous l'empereur Hongxi (1424–1425) fut finalement abandonné sous Xuande et définitivement entériné par Zhengtong en 1441.",
+    "image": "",
+    "themes": [
+      "politique"
+    ],
+    "lat": 39.9057,
+    "lng": 116.3913
+  }
+
 ]
